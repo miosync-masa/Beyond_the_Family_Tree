@@ -1,0 +1,995 @@
+key,is_isolate,lat,level,lon,name
+east2431,,14.829396333333333,family,-0.1388743333333333,Eastern Songhay
+huam1250,,22.08951666666667,family,103.16649999999998,Far Western Miao
+maor1246,false,-38.2881,language,176.541,Maori
+midd1352,,30.784314854397945,family,52.57603450137418,Middle-Modern Persian
+samo1298,,64.56590949855988,family,85.8487141909512,Samoyedic
+macr1272,,22.083461083333333,family,58.956254,Macro-Portuguese
+nort2748,,28.5309,family,109.713,North Hmongic
+mand1433,,9.375973955180855,family,-10.750601913770296,Manding-Vai
+saba1282,,-5.2648472119137315,family,39.845863775780074,Sabaki-Swahili
+qion1239,,20.277646997110207,family,110.340198965398,Leiqiong
+mand1434,,10.891327910361712,family,-10.377403827540594,Manding-Mokole
+viet1250,,18.934379944444448,family,105.23998183333333,Vietic
+baye1239,,46.968450000000004,family,12.28275,Bairisch
+kanj1262,,15.550016666666663,family,-91.88831666666667,Kanjobalan
+nucl1643,false,35.0,language,135.0,Japanese
+imba1240,false,0.31776,language,-78.3729,Imbabura Highland Quichua
+mapu1245,false,-38.7392,language,-71.277,Mapudungun
+ngar1235,false,-15.4661,language,130.651,Ngarinman
+west2376,,48.1968,dialect,20.3129,West Slovakian Romani
+guia1246,false,4.94804,language,-52.7336,Guianese Creole French
+west2714,,9.782127627235491,family,9.153283277268336,West Chadic A
+sorb1249,,51.45119999999999,family,14.17525,Sorbian
+slov1269,false,48.545705,language,18.78479,Slovak
+aben1250,,45.574650000000005,family,-70.65639999999999,Abenaki
+sydn1235,,-33.321982905,family,150.42214235,Sydney-Hawkesbury
+oldr1238,false,54.813,language,31.827,Old Russian
+oldm1245,,32.15721332779894,family,88.20751418944546,Early Old Tibetan
+cari1283,,-1.2291176503322443,family,-59.19739291034483,Cariban
+chew1245,false,3.83331,language,102.081,Chewong
+czec1258,false,49.873398,language,15.10437,Czech
+mace1252,,42.48015,family,23.420099999999998,Macedo-Bulgarian
+otom1299,,16.74515934758395,family,-94.92819268907601,Otomanguean
+bebo1243,,6.640999010416666,family,10.487528552083333,Beboid
+west2956,,-15.309873088506514,family,166.7960437102713,West Santo
+tokh1241,,42.31499999999999,family,86.04,Tokharian
+youn1235,false,25.7638,language,110.474,Younuo Bunu
+oriy1254,,21.82236835888999,family,85.91634314115602,Oriya-Gauda-Kamrupa
+homu1234,,23.4948,family,86.48440000000001,Ho-Mundari
+macr1270,,51.90484375,family,4.995483125,Macro-Dutch
+cari1281,,6.237275865416753,family,-68.47893410787955,Caribbean Arawakan
+east2280,,55.98450400000001,family,24.134609,Eastern Baltic
+anda1287,false,36.54,language,-5.2,Andalusian Arabic
+zarm1240,,12.261800000000001,family,2.95141,Zarma-Kaado-Dendi
+momb1256,,-6.221433333333334,family,34.555099999999996,Mombasa-Lamu-Inland Swahili
+iran1269,,35.23583205933293,family,63.728053218029174,Iranian
+mina1268,false,-0.896,language,100.44,Minangkabau
+sout3152,,2.989994098955263,family,13.87423860843608,Southern Bantoid
+nort3282,,64.70986166666667,family,27.88231722222222,North Finnic
+nyam1276,false,-5.08559,language,32.94452,Nyamwezi
+mala1538,,-2.566582940999922,family,106.83326256600003,Malayic
+shto1241,,44.15,dialect,18.81,Shtokavski
+west2874,,-4.797861760416667,family,12.274867166666667,West Kikongo
+nucl1417,false,4.62705,language,7.23441,Igbo
+tong1324,,-19.71217213299991,family,-174.25519771999993,Tongic
+mala1537,,-20.326260416666663,family,46.604015625,Malagasic
+nort3428,,26.55105,family,108.5625,Northeastern Qiandongic Miao
+laot1235,,14.020520099987465,family,101.85073496748187,Lao-Thai
+garu1249,,-5.1239300000000005,family,145.719,Garuh-Foran
+clas1255,,31.901283292337105,family,110.8601649415637,Classical-Middle-Modern Sinitic
+klce1234,,-5.0746124284396705,family,18.147285803819443,KLC Extended
+kand1307,,-4.266045830999929,family,152.69214928500003,Kandas-Duke of York
+iraq1241,false,-4.19948,language,35.2939,Iraqw
+ukra1257,,49.256550000000004,family,26.45145,Ukrainian-Rusyn
+turk1311,,49.344955933083156,family,64.80072820688179,Turkic
+tokh1243,false,41.65,language,82.9,Tokharian B
+amha1245,false,11.708182,language,39.543456,Amharic
+ayma1253,,-14.90046725,family,-72.6417635,Aymaran
+yuec1235,false,23.0,language,113.0,Yue Chinese
+kiko1235,,-4.987212285319011,family,16.666057411458333,Kikongo Language Cluster
+roma1327,false,46.3913,language,24.2256,Romanian
+daic1238,,21.019924221000053,family,107.85279381600003,Daic-Beic
+nucl1235,false,40.0,language,45.0,Eastern Armenian
+west3017,,24.4377887004894,family,-6.023126509288515,Western Middle Arabic
+tupi1276,,-9.37966500327941,family,-54.52997405616621,Tupi-Guarani
+occi1240,,42.37710195500006,family,8.549082879000082,Occitanic
+tsez1239,,42.215199999999996,family,45.97814166666667,Tsezic
+nort3277,,-3.912290666666667,family,34.92030333333333,North-Central Datooga
+nunu1247,,24.1025,dialect,107.711,Nunu
+dull1239,,5.344195,family,37.0938,Dullay
+midl1245,,25.60070169475084,family,75.90521795438104,Midlands Indo-Aryan
+tosk1239,false,41.0,language,20.0,Northern Tosk Albanian
+daic1237,,21.232719439731984,family,105.45475853486735,Daic
+mada1298,,-5.207571589782755,family,145.32228382544156,Madang
+tzot1262,false,16.64,language,-92.74,"Tzotzil, Chamula"
+tama1365,false,14.2038,language,-2.41269,Tamasheq
+quic1275,,14.8004,family,-90.76044999999999,Quiche-Achi
+east2755,,0.06010882875001273,family,116.58878829775,East Borneo Malay
+kipc1239,,48.25085732449605,family,50.981384990121974,Kipchak
+nucl1301,false,39.8667,language,32.8667,Turkish
+nort3417,,53.25382657220578,family,128.82852066943252,Northeastern Tungusic
+nucl1305,false,13.5878,language,76.1198,Kannada
+nort3201,,20.183500000000002,family,-99.8357,Northwestern Otomi
+sout3383,,-21.93718840899993,family,-157.94245357999992,Southern East Polynesian Proximal
+plat1254,false,-19.5907,language,47.1211,Plateau Malagasy
+makh1264,false,-14.8509,language,38.8052,Makhuwa
+mien1243,,22.820233333333334,family,106.55433333333335,Mien-Mun
+sout2760,,-34.48309185196143,family,137.90814348718612,Southern Thura-Yura
+east1426,,53.87689338326347,family,34.06467017635395,East Slavic
+guru1260,,28.271313333333335,family,84.65919666666667,Gurungic
+fonn1241,false,7.15484,language,1.66495,Fon
+impe1234,,41.74544038666667,family,12.491271491000012,Imperial Latin
+tokh1242,false,42.98,language,89.18,Tokharian A
+tupi1282,,-25.531372499999996,family,-54.278616666666665,Tupi-Guarani Subgroup I.A
+iran1271,,35.267453612999795,family,67.44867210901458,Iranian-Nuristani
+alba1267,,40.99952028050002,family,20.791828239250023,Albanian
+osse1243,,42.98,family,44.61,Modern Ossetic
+chol1287,,17.32754033333333,family,-90.16342166666666,Cholan
+chad1250,,10.434045143979906,family,13.96024088160475,Chadic
+ngum1257,,-16.2495,family,130.515,Ngumpit
+comm1245,,46.61066636616631,family,84.65534941376359,Common Turkic
+uppe1464,,49.74797499999999,family,11.454074999999998,Upper Franconian
+nort3165,,33.96800709014438,family,35.68015535940023,Northwest Semitic
+jion1236,false,23.8692,language,110.007,Jiongnai Bunu
+mode1265,,54.42610618600004,family,-6.211917948999964,Modern Goidelic
+anti1247,,8.901281096250258,family,-67.68139932363866,Antillean Arawakan
+fris1239,,53.66347033333333,family,7.341602833333332,Frisian
+yuin1243,,-34.4348333072132,family,150.3148235524764,Yuin-Kuri
+east2369,,25.2957,family,108.02325,East Hmongic
+yaku1245,false,61.69744,language,133.98031,Sakha
+oldf1241,false,53.35,language,6.8,Old Frisian
+quec1387,,-8.890636658639423,family,-75.82663489653162,Quechuan
+sans1269,false,20.0,language,77.0,Sanskrit
+solo1260,,-12.48951588299991,family,177.0058699880001,Solomons Northern Outlier Polynesian-East Polynesian
+sout3354,,-6.587275666666667,family,16.795481,Southern Kikongo
+hakk1236,false,25.0,language,116.0,Hakka Chinese
+mezq1235,false,20.2274,language,-99.5564,Mezquital Otomi
+araw1281,,-3.1102292773127544,family,-63.45763454743985,Arawakan
+sout3237,,41.866366666666664,family,-72.94024999999999,Southern New England Algonquian
+tupi1287,,-8.591916,family,-60.218112999999995,Tupi-Guarani Subgroup III
+merc1242,,52.29986666666666,family,-2.9196000000000004,Middle-Modern English
+guya1252,,,family,,Guyanic Creole French
+angl1265,,52.58606399850004,family,-2.2754780919999567,Anglic
+oldm1242,false,14.83,language,100.5,Old Mon
+mawe1252,,-7.259887250819852,family,-55.41792951404155,Maweti-Guarani
+midd1343,false,48.254,language,10.599,Middle High German
+sout2686,,3.035666666666666,family,102.261,South Aslian
+tahi1242,false,-17.6485,language,-149.45,Tahitian
+miri1274,,-15.9191,family,129.0225,Miriwunic
+tung1282,,49.22572248573526,family,127.52378684964415,Tungusic
+yaoi1234,,-11.684145000000001,family,37.05745,Yaoic
+kild1236,false,68.2158,language,35.8348,Kildin Saami
+rufi1235,,-10.341844791666666,family,37.522949374999996,Rufiji-Ruvuma
+nort3388,,-1.40045365824671,family,102.98466146221388,Northern Sumatra Malay
+nucl1804,,-5.019229570638021,family,15.533614822916665,Nuclear KLC
+minn1241,false,24.5,language,118.17,Min Nan Chinese
+moni1258,,15.404946666666666,family,100.04582166666668,Monic
+tojo1241,false,16.2572,language,-91.7825,Tojolabal
+lech1241,,52.56811666666667,family,16.8012,Lechitic
+nili1235,,24.332259708958677,family,102.01449355790137,Ni-Li-Kazhouish
+walm1241,false,-19.7229,language,126.113,Walmajarri-Juwaliny
+vili1240,,-3.55588528125,family,11.3217015,Vilic
+mala1545,,6.186509507000039,family,124.24577884200005,Malayo-Polynesian
+tami1294,,11.588407086282082,family,77.40384131781217,Tamil-Irula
+arme1241,,39.343582999999995,family,43.044185999999996,Armenic
+miji1240,,-6.377618096999925,family,39.57406660200007,Mijikenda-Pokomo-Comorian
+west2505,,15.23672475,family,14.133415708333331,Western Saharan
+sout3138,,12.694714663021639,family,76.10707918940632,South Dravidian I
+uban1244,,4.800422612572488,family,25.136145226666684,Ubangi
+east2698,,0.057389423611111094,family,-70.14980529166667,Eastern Tucanoan
+tari1263,false,34.916974,language,-3.430616,Tarifiyt-Beni-Iznasen-Eastern Middle Atlas Berber
+lati1261,false,41.9026,language,12.4502,Latin
+sout3405,,24.04035,family,107.48400000000001,South Qiandongic Miao
+kann1255,,13.4159,family,75.9699,Nuclear Kannaoid
+marq1246,,-8.954196872999944,family,-139.6167699859999,Marquesan
+west2718,,10.17797,family,8.139855,West Chadic A.1
+sout3157,,31.392157427198974,family,53.28801725068709,Southwestern Iranian
+tami1297,,11.268714172564165,family,76.55683763562433,Tamil-Kodagu
+uncl1493,,,family,,Unclassifiable
+aran1266,,-27.71985330996517,family,135.09134800292114,Arandic-Thura-Yura
+fran1264,,52.896,dialect,9.98388,Old Frankish
+khal1273,,47.61544116666666,family,99.01951783333334,Khalkha-Buriat
+biao1254,false,25.5309,language,111.344,Biao-Jiao Mien
+tong1325,false,-21.17,language,-175.25,Tonga (Tonga Islands)
+cent2021,,5.151829583948063,family,19.37597638847632,Central Bandaic
+mund1335,,20.892080247751274,family,83.64064806308129,Mundaic
+numa1251,false,25.44992,language,108.06107,Numao
+croi1234,,-4.933930439656287,family,145.49967541615328,Croisilles
+mexi1248,,40.4414,dialect,-1.11788,Mexican Spanish
+pali1273,false,24.5271,language,82.251,Pali
+geda1237,false,-5.18175,language,145.781,Gedaged
+para1319,,-25.043944999999997,family,-55.84623333333333,Paraguay-Brazil Guarani
+bodi1257,,29.73367713602452,family,91.01906420227829,Bodish
+clas1257,,42.60796399351775,family,44.81013566267516,Classical Indo-European
+dato1239,false,-4.4131,language,35.2321,Barabayiiga-Gisamjanga
+hong1247,,23.9625,family,109.125,Hongshui He
+lolo1265,,23.479388000891944,family,101.37800474597911,Lolo-Burmese
+nort3160,,59.15017691111117,family,11.263580200333392,North Germanic
+oldm1247,,52.291,family,-4.0445,Old-Modern Welsh
+indo1320,,32.28737198714973,family,70.520684239964,Indo-Iranian
+sout1528,false,44.15,language,18.81,Serbian-Croatian-Bosnian
+kurd1259,,35.18386666666667,family,45.13510000000001,Kurdish
+kauk1241,,43.2825,family,44.6303,Kaukasus Kipchak
+mirn1241,,-16.53545,family,133.23866666666666,Mirndi
+cont1248,,21.949501323380524,family,77.23249440989659,Continental Indo-Aryan
+pahe1240,,25.384900000000002,family,107.819,Paheng
+nucl1510,,-5.059174259684999,family,145.77811216077836,Western Bel
+pilb1234,,-22.757193043986337,family,116.47092238900723,Pilbara
+nyoa1234,,5.619391233898907,family,-4.033920826570442,Nyo
+puel1244,true,-42.223,language,-68.666,Puelche
+tami1293,,11.50340354314104,family,77.2103206589061,Tamil-Toda
+cent2022,,6.346029167896124,family,22.161252776952644,Core Central Bandaic
+nger1241,,-5.722370776745782,family,148.34516304316938,Ngero-Vitiaz linkage
+chol1282,false,17.4897,language,-92.4698,Chol
+nort3206,,-4.930376009316826,family,145.0510820904205,North New Guinea linkage
+otop1242,,20.60896795343474,family,-99.90960768212116,Otopamean
+ital1284,,42.99937193700613,family,6.166917340757963,Italic
+vili1238,false,-4.06716,language,11.3804,Vili
+port1283,false,39.91,language,-8.1,Portuguese
+viet1252,false,20.681188,language,105.774071,Vietnamese
+bava1246,false,47.9232,language,13.246,Bavarian
+ngum1256,,-18.100524999999998,family,129.61196666666666,Ngumpin
+lezg1248,,41.8383185,family,47.24270383333334,Lezgic
+tequ1244,,16.179875,family,-95.68445,Tequistlatecan
+core1251,,14.986966176852766,family,-91.17653175835103,Core Quichean
+thur1253,,-32.433799274595344,family,135.81101231701274,Thura-Yura
+kunm1234,,25.049711,dialect,102.72274,Kunming Chinese
+sout3263,,15.038266666666669,family,3.2461766666666665,Southern Tuareg
+nort3180,,23.232984237180798,family,107.5565617756559,Northern Daic
+jaru1254,false,-18.3288,language,128.262,Jaru
+east2702,,0.584605625,family,-69.810456125,Eastern Eastern Tucanoan
+lati1262,,42.06163784666667,family,12.417401122750004,Latino-Faliscan
+east2718,,15.0528,family,13.117866666666666,East Kanuri
+algo1257,,45.48941608333464,family,-86.67354583816773,Algonquian
+finn1317,,58.710251010000015,family,25.901738705000042,Finnic
+cent2060,,-16.67815520599993,family,177.57992597700002,Central Pacific linkage
+hung1287,,47.1834292857,family,19.322763571449997,Hungaric
+mong1349,,42.9470043223832,family,106.42138010513067,Mongolic-Khitan
+yuca1252,,16.90795375,family,-89.5495225,Yucatecan
+mari1452,,43.76365520833333,family,-70.56023124999999,Maritimes-Southern New England Algonquian
+cent2287,,-6.7582933333333335,family,38.272983333333336,Central East Ruvu
+wail1242,false,-15.5656,language,166.902,Ale
+nucl1844,,17.4626075,family,-90.031745,Nuclear Yucatecan
+tokp1240,false,-9.41971,language,147.303,Tok Pisin
+grea1305,,-4.414524375,family,35.49088125,Greater West Rift South Cushitic
+cent1394,false,25.60046,language,106.39604,Central Mashan Hmong
+hokk1250,,45.52521393400008,family,148.7265731130001,Hokkaido-Kuril Ainu
+west3005,,-19.691599999999998,family,127.80193333333334,Western Ngumpin
+ital1285,,42.386704820000034,family,8.55209394600007,Italo-Western Romance
+mina1280,,0.05565049451958949,family,101.22248660928318,Minangkabauic
+nort3175,,52.684903698833374,family,5.783266881833379,North Sea Germanic
+nort3246,,-0.547539971999925,family,166.916351759,Northern Outlier Polynesian-East Polynesian
+amer1254,,40.4414,dialect,-1.11788,Latin American Spanish
+shau1239,,28.34249553732247,family,71.7034754340826,Shaurasenic
+midd1316,,48.0,dialect,2.0,Middle French
+east2269,,43.098625,family,23.13215,Eastern South Slavic
+cent2346,,28.499340054674093,family,87.5137602387664,Central Tibetan
+kiko1234,,-4.163984141276042,family,13.792929645833333,Kikongoic
+geor1252,,41.8670025,family,42.657285,Georgian-Zan
+east2678,,34.449,family,40.449,East Semitic
+wand1281,,11.54345,family,13.7548,Wandala-Malgwa
+east2832,,50.96974500000001,family,15.435775,East Middle German
+warl1254,false,-20.1008,language,131.05,Warlpiri
+ugar1239,,36.12335846600007,family,29.67237389400009,Ugarito-Phoenician
+midd1354,,29.71256658467421,family,112.67032988312737,Middle-Modern Sinitic
+warl1256,false,-22.2909,language,138.738,Warluwara
+burm1265,,27.21717803885861,family,104.31348865429972,Burmo-Qiangic
+mand1431,,8.823964661064274,family,-9.78873388505462,Manding-Kpelle
+narr1281,,-5.5500992988492515,family,20.644617035118763,Narrow Bantu
+cana1267,,34.65216705900008,family,32.66578209700009,Canaanite
+tibe1276,,33.12598331673014,family,95.42075756833637,Middle Old Tibetan
+oroq1238,false,50.6319,language,125.017,Oroqen
+core1254,,16.178369694999212,family,-90.68939763934365,Core Mayan
+sham1280,false,-4.8,language,38.29,Shambala
+algi1248,,42.61785268055577,family,-115.5557576396946,Algic
+guan1279,,23.1253503,dialect,112.9476548,Guangzhou
+mala1464,false,9.59208,language,76.7651,Malayalam
+bata1289,false,2.35498,language,99.1761,Batak Toba
+mant1266,,-24.0579764410875,family,116.36067393129,Mantharta
+puka1245,,-11.05250416499996,family,-171.07282467399992,Pukapukic
+azer1255,,38.745689999999996,family,47.45195,Central Oghuz
+cahi1243,,28.1984,family,-109.83099999999999,Cahitan
+lowg1239,,52.675131666666665,family,10.368006666666666,Low German
+bond1249,,-4.953745,family,38.39895,Bondei-Shambala
+bali1277,,-8.492586531140534,family,116.03708804896756,Bali-Sasak-Sumbawa
+cent2262,,6.385861085136124,family,-2.137281558519525,Central Tano
+luso1234,,12.1891435,family,107.8999795,Luso-Asian Creole
+iraq1240,,-4.217615,family,35.54675,Iraqwoid
+basa1291,,-0.33693461726854923,family,114.72613789196025,Basap-Greater Barito
+minn1248,,25.766414187319388,family,117.81257618533738,Min
+gaud1237,,24.602910770688055,family,89.19862603428847,Gauda-Kamrupa
+tahi1244,,-17.869073174999926,family,-149.19029700399992,Tahitian-Austral
+jion1235,,24.26052975,family,111.23117175000002,Jiongnai-Ho Ne
+jarr1235,,-16.74745,family,128.20725,Jarrakan
+late1254,,54.11212799700007,family,-3.240956183999913,Later Anglic
+nort2749,false,26.3259,language,107.102,Northern Huishui Hmong
+midd1347,,51.6496875,family,4.79096625,Middle-Modern Dutch
+west3011,,23.825,family,108.5,Western Hongshui He
+powh1243,false,36.99422,language,-77.20752,Powhatan
+guai1250,,-27.621225000000003,family,-60.86783750000001,Guaicuru del Sur
+nort3191,,26.132562900163133,family,14.573491163570496,North African Arabic
+bada1263,,13.287076880516041,family,77.09117976150557,Badaga-Kannada
+mudb1240,false,-16.7694,language,132.329,Mudburra
+west2999,,41.530100000000004,family,-72.77495,Western Southern New England Algonquian
+nort3151,,22.627667387105298,family,81.96336257155909,North Munda
+yuep1234,,23.557250000000003,family,111.03450000000001,Yue-Pinghua
+amha1244,,11.183891,family,39.649727999999996,Amharic-Argobba
+grae1234,,39.222034684750014,family,27.26803501000002,Graeco-Phrygian
+neva1234,,61.83748083333333,family,27.552033611111113,Neva
+avar1256,false,41.7047,language,46.558,Avar
+swah1253,false,-8.25605,language,37.624,Swahili
+east2756,,-6.628337777777777,family,38.106294444444444,East Ruvu
+chuj1251,false,,language,,"Chuj, Ixtatán"
+wamb1258,false,-17.496,language,135.683,Wambayan
+roma1329,,48.71264771043614,family,14.802397418316678,Romani
+miri1266,false,-16.3596,language,128.889,Miriwung
+nort3196,,-16.535233333333334,family,47.211000000000006,North-Central Malagasic
+sout3136,,25.625656143106767,family,-106.64183426331907,Southern Uto-Aztecan
+sout3424,,22.388823498555105,family,114.255099482699,Southern Min
+sput1235,,15.829059216668732,family,102.64417581699092,Southwestern Thai PH
+nucl1769,,35.64222446422921,family,46.8264446704243,Nuclear Oghuz
+serb1264,,44.3238,dialect,21.9192,Serbian Standard
+minz1235,false,26.0686,language,117.376,Min Zhong Chinese
+midd1349,,48.184933,family,10.823182166666665,Middle-Modern High German
+nort3177,,34.334918025434405,family,54.283573521596686,Northwestern Iranian
+gall1280,,47.04160416666667,family,7.811004666666667,Gallo-Rhaetian
+macr1275,,26.723574999999997,family,102.598441625,Macro-Bai
+nzad1235,,-4.2390289663491405,family,19.891060676372327,Nzadic
+mand1435,,12.078362487390091,family,-9.455940988414522,Manding
+phoe1238,,35.30776601800005,family,23.518239780000044,Phoenician-Punic
+mabu1247,,-5.175153615311363,family,145.56594191678394,Mabuso
+glob1241,,52.0,family,5.0,Global Dutch
+wich1264,false,-23.1633,language,-62.1757,Güisnay
+russ1263,false,59.0,language,50.0,Russian
+sout2919,,-12.126560153999947,family,96.82154381600003,Southeast Barito
+ukra1253,false,49.796,language,29.945,Ukrainian
+barg1252,false,-4.8723,language,145.756,Bargam
+gali1263,,35.811428127000056,family,14.472666863000086,Galician Romance
+indo1323,,21.052014179444996,family,84.08752990391136,Indo-Aryan Eastern zone
+shin1269,,-12.37281666499996,family,44.52295983200008,Shindzwani-Shimaore
+drav1251,,22.000694930590036,family,79.45764897410312,Dravidian
+saha1256,,15.656912375000001,family,19.389857854166664,Saharan
+mand1471,,36.39766666666666,family,102.289774,Mandarinic
+tebu1238,,16.8892,family,15.311699999999998,Tebu
+hain1237,,20.043869,dialect,110.329399,Fucheng
+mana1287,,28.70437,family,84.14001,Manangba-Nar-Phu
+akan1251,,6.603196666666666,family,-1.9985699999999997,Akanic
+arab1395,,28.293689418964068,family,35.871537655605096,Arabic
+kuri1270,,-33.0632589525,family,151.096708675,Kuri
+cent2318,,35.572459012717204,family,60.56678676079834,Central Iranian PB
+east2324,,67.93397317848274,family,33.22670297840456,Eastern Saami
+yoru1245,false,7.15345,language,3.67225,Yoruba
+sout3147,,43.61277527398009,family,19.619339239610333,South Slavic
+west2785,,10.441837317080275,family,9.618240973623562,West Chadic
+hind1270,,20.558666666666667,family,78.91266666666667,Hindustani
+east2707,,0.5048725000000001,family,-69.962425,Eastern Eastern Tucanoan I
+east2699,,2.823452098857646,family,40.458993283808006,East Cushitic
+west2499,,13.283907777766668,family,-12.448929444455555,West Manding
+nort2696,,56.094207499999996,family,62.700885,North Kipchak
+luop1235,false,26.8183,language,107.158,Luopohe Hmong
+uppe1400,false,51.152,language,12.692,Central East Middle German
+urdu1245,false,25.0,language,67.0,Urdu
+tzel1253,,16.6373,family,-92.5087,Tzeltalan
+wenm1239,,21.71263885508047,family,104.33240969714679,Wenma-Southwestern Tai
+indo1316,false,-7.33458,language,109.716,Standard Indonesian
+mala1554,,2.091209766108871,family,104.04091381294842,Malayo-Chamic
+zena1250,,33.638850571046454,family,3.2322158214686265,Zenatic
+hmon1333,false,21.5461,language,103.164,Hmong Daw
+coas1318,,24.939705874638776,family,117.98377487067475,Coastal Min
+bant1294,,5.882859381943421,family,12.020473747372213,Bantoid
+west2804,,44.126925547960184,family,16.10652847922067,Western South Slavic
+tran1283,,2.9064125,family,37.097300000000004,Transversal Lowland East Cushitic
+magh1239,,30.585577400978803,family,2.0637469814229696,Maghrebi
+kich1262,false,14.5278,language,-91.1696,K'iche'
+nort3209,,-5.4057089190864,family,38.20201746312349,Northeast Coastal Bantu
+oldc1244,false,36.12,language,114.32,Old Chinese
+nige1262,,,family,,Nigerian-Ghanaian Krio
+dutc1256,false,52.0,language,5.0,Dutch
+sran1240,false,5.83,language,-55.33,Sranan Tongo
+band1344,false,6.21563,language,20.9827,Banda-Bambari
+nhen1239,false,1.04503,language,-66.9646,Nhengatu
+ghal1247,,28.282652222222225,family,84.87757027777778,Ghale-Tamangic
+bash1267,,54.696315,family,52.83757,Bashkiric
+nucl1747,,6.825424999999999,family,5.132135,Nuclear Yoruba
+main1283,,4.781202729986523,family,38.536933415557115,Mainstream Lowland East Cushitic
+gree1276,,38.83106936950003,family,23.25607002000004,Greek
+tami1292,,11.500601771570519,family,77.07451032945305,Tamil-Kota
+kann1259,,15.264753761032082,family,77.58495952301116,Kannadoid
+poli1262,,51.40475,family,17.787300000000002,Polish-Silesian
+mand1472,,11.122987222222221,family,13.886874444444445,Mandaraic
+mode1251,,-10.603692315999922,family,121.56495201900009,Modern Javanese
+viwa1234,,-17.99195728999996,family,178.7114363940001,Viwa-Lomaiviti-East Viti Levu
+alts1234,,52.63878291666667,family,9.869501666666668,Altsächsisch
+poto1254,,5.684023591640194,family,-3.3169820397139755,Potou-Tano
+chan1326,,28.85032,dialect,112.943344,Changsha
+monn1252,false,15.49394,language,98.122465,Mon
+cent2047,,9.702996613795214,family,-9.965309853442573,Central Mande
+kore1280,false,37.54,language,126.98,Korean
+fiji1243,false,-18.0,language,178.33,Fijian
+tibe1272,false,28.3681,language,90.1872,Tibetan
+nada1235,,-0.5473300000000001,family,-67.43222499999999,Naduhup
+gaol1235,,23.0,dialect,113.0,Gaoyang
+hone1239,,24.6518595,family,112.45534350000001,Ho Neic
+noon1245,,6.454575625,family,10.521342624999997,Nooni-Ncane
+utes1238,false,40.0965,language,-110.305,Ute-Southern Paiute
+sout3166,,2.4255199999999997,family,99.185735,Central-Southern Batak
+czec1260,,49.2095515,family,16.944580000000002,Czech-Slovak
+kons1242,,5.5341525,family,37.416075,Konsoid
+lwer1234,,-4.375849932698281,family,19.587659352744648,Lweric
+nucl1667,,-17.07085,family,-69.4221,Central-Southern Aymara
+ramo1244,false,-4.17306,language,152.451,Ramoaaina
+west2720,,-4.82161875,family,35.7989625,West Rift South Cushitic
+oldi1245,false,53.0,language,-8.0,Early Irish
+nort3155,,37.613033333333334,family,106.783887,Northern Chinese
+samo1310,,-11.06031666499996,family,-171.0865372389999,Samoan-Tokelauan
+maku1279,,-14.840138827426355,family,38.082719867149656,Makua-Lomwe
+nort3205,,-14.956231377999927,family,167.15739993600005,Northern Vanuatu
+east2896,,1.70970286700009,family,-157.2241104809999,East Polynesian Proximal
+perm1256,,58.80292166666667,family,53.90072333333333,Permian
+chua1248,,25.29433444444445,family,104.74136833333333,Chuanqiandian
+sout2968,,38.07515,family,-114.492,Southern Numic
+tupi1277,,-23.781208172412896,family,-57.29482139977912,Tupi-Guarani Subgroup I
+patp1244,,-4.122165622999944,family,152.47291100400003,Patpatar-Minigir-Tolai
+belr1234,,-5.729824860333309,family,146.5198310116667,Bel-Roinji-Nenaya
+mend1266,false,7.90935,language,-10.9926,Mende (Sierra Leone)
+assy1242,,33.1,dialect,44.1,Assyrian
+arau1255,,-39.4043,family,-72.02199999999999,Araucanian
+akan1250,false,6.34756,language,-1.33254,Akan
+kett1243,false,63.7551,language,87.5466,Ket
+ainu1252,,46.374701239000046,family,143.62574303500003,Ainu
+chen1267,,30.605768,dialect,103.970947,Chengdu Mandarin
+slav1255,,49.52198601537749,family,23.219228694210322,Slavic
+nung1291,false,-14.9109,language,131.641,Nungali
+nort2688,,66.40286,family,114.136945,Sakha-Dolgan
+pila1245,false,-25.0058,language,-60.1537,Pilagá
+koon1244,false,-5.57722,language,14.4771,South-Central Koongo
+guil1241,,25.266667,dialect,110.283333,Guilin Pinghua
+defo1239,,7.477684791666666,family,5.84630011574074,Defoid
+west1472,,47.2078144469763,family,36.392814274065124,West Kipchak
+angl1258,,48.0,dialect,2.0,Anglo-Norman
+stge1234,,-5.137465101999908,family,154.5356551440001,St George linkage
+ngar1290,,-18.2421736525,family,137.0408832375,Ngarna
+wels1247,false,52.0,language,-4.0,Welsh
+nucl1714,,25.383679660172387,family,109.69219712607867,Nuclear Hmongic-Ho Ne
+east2544,false,45.0112,language,-68.6617,Eastern Abenaki
+teda1241,false,18.0426,language,14.7717,Tedaga
+djam1255,false,-15.0558,language,130.06,Jaminjung-Ngaliwurru
+hebr1246,,31.654466666666668,family,35.213033333333335,Hebrewic
+banj1241,,-1.0016925,family,115.715,Banjar-Bukit Malay
+oldd1237,false,52.16,language,5.2,Old Dutch-Old Frankish
+shif1234,,43.09084111400006,family,6.37537147200004,Shifted Western Romance
+cent2142,false,-17.0,language,-68.5,Central Aymara
+nort3195,,-15.46103280999995,family,167.6787215500001,North and Central Vanuatu
+guai1249,,-23.6717125,family,-59.22491875,Guaicuruan
+cent2417,,5.757212098656591,family,7.1548915468929035,Central-Northern Igbo
+colo1257,,-1.5229335416666667,family,-78.55846069444445,Colombia-Ecuador Quechua
+macr1273,,48.0,family,2.0,Macro-French
+illy1234,false,43.0,language,18.0,Illyrian
+ethi1244,,12.25718701025647,family,39.59195321061531,Ethiosemitic
+zigu1242,,-5.61864,dialect,38.4114,Zigula
+nort2697,false,40.97768,language,46.4737,North Azerbaijani
+kawi1241,false,-7.0,language,111.0,Kawi
+west2838,,39.867173570000034,family,4.337087436000047,West Ibero-Romance
+mata1289,,-23.2972875,family,-61.1590125,Mataguayan
+west2812,,24.413256690434203,family,75.9511701473745,Western Hindi
+osse1245,,45.774514,family,41.921735999999996,Ossetic
+tuca1253,,-0.08783435069444442,family,-72.42886514583333,Tucanoan
+lith1251,false,55.1429,language,23.9601,Lithuanian
+suma1277,,-0.398044528999947,family,99.91944420700003,Sumatran
+otop1241,,19.13630229314716,family,-98.15937157296798,Otopame-Chinantecan
+barb1265,,0.2712833333333334,family,-78.11014300000002,Barbacoan
+east2370,false,26.4966,language,109.046,Eastern Qiandong Miao
+garu1247,,-5.1589566666666675,family,145.64933333333332,Garuhic
+glob1243,,48.649,family,12.4676,Global German
+tuca1252,false,0.579755,language,-69.5763,Tucano
+nucl1709,,-5.612586657219984,family,142.78555640996763,Nuclear Trans New Guinea
+high1286,,50.0924665,family,10.411591083333333,Upper German
+sino1245,,28.197479980927472,family,97.67902458642129,Sino-Tibetan
+east2712,,-4.809258721999925,family,146.258148634,Eastern Malayo-Polynesian
+bemb1258,false,-10.0,language,28.08,Bemba (Democratic Republic of Congo)
+yang1307,,21.7895612,dialect,111.966667,Yangjiang
+west2846,,-6.3154775,family,36.87568166666667,West Ruvu
+iumi1238,false,20.83,language,101.17,Iu Mien
+newi1242,,-4.201267184999949,family,152.45240319100003,New Ireland-Northwest Solomonic linkage
+bolg1249,,52.0792455,family,44.946107,Bolgar
+ruvu1235,,-6.4419517592592594,family,37.345125370370376,Ruvu
+oldl1240,,55.1429,dialect,23.9601,Old Lithuanian
+liuq1235,false,24.1,language,109.75,Liuqian Zhuang
+sout3249,,-5.3582497968750005,family,14.211303833333332,Central-Southern Kikongo
+viet1251,,19.956018999999998,family,105.66653550000001,Viet-Muong
+lado1234,,61.97491000000001,family,31.036061111111106,Ladogan
+geme1247,,-4.906145333333334,family,34.61015166666667,Gemein Datooga
+west2813,,41.63200640411417,family,2.7358282019247366,Western Romance
+chao1239,,24.5,dialect,118.17,Chaoshan
+kwav1236,,6.476149734799921,family,-0.6343672930106334,Kwa Volta-Congo
+guia1242,,0.7664303403761971,family,-61.12117104545396,Guianan
+sapa1255,,20.154393508258952,family,103.13149523663759,Sapa-Southwestern Tai
+fars1254,,37.24538474190638,family,50.26938429326292,Farsic-Caucasian Tat
+west2650,false,12.4771,language,104.026,Western Cham
+otom1300,,20.032483333333335,family,-98.92757777777778,Otomi
+chol1283,false,15.5,language,-89.0,Cholti
+nort3156,,10.964709140081244,family,14.427040976722282,North Biu-Mandara
+tata1255,false,55.79592,language,49.11577,Tatar
+samo1305,false,-13.92,language,-171.83,Samoan
+saam1281,,66.85222408924136,family,25.62257648920228,Saami
+dong1287,,24.1025,dialect,107.711,Dongnu
+yuet1238,,24.3522958,dialect,115.8903375,Meixian
+ndyu1242,false,4.3126,language,-54.6419,Aukan
+sout3184,,18.013787016517902,family,102.45799047327517,Southwestern Tai
+akka1240,false,33.1,language,44.1,Akkadian
+east2910,,26.4683,family,108.963,Eastern Qiandongic Miao
+norm1245,,49.081,dialect,-0.6591,Normand
+pahe1239,,25.57435,family,109.1465,Paheng-Younuo
+mend1264,,8.4754325,family,-10.786125000000002,Mende-Bandi
+gbee1241,,6.838748361330236,family,1.7477326008681058,Gbe
+fula1264,,12.238092491213768,family,-1.393895113632461,Fula
+kher1245,,23.419534774210593,family,86.37262514311817,Kherwarian
+kutu1267,,-7.05747,family,38.39405,Kutu-Zaramo
+ital1286,,43.48978407352603,family,13.63919858149966,Italo-Dalmatian
+east2821,,44.15,dialect,18.81,Eastern Herzegovinian Shtokavian
+nort3324,,48.1968,dialect,20.3129,North Central Romani
+numi1242,,37.90402777777778,family,-115.18905555555556,Numic
+ryuk1243,,26.355292059000078,family,126.70362389400009,Ryukyuan
+laki1246,,34.59708333333333,family,46.53745000000001,Laki-Kurdish
+mand1469,,10.18832735276607,family,-5.295664348867822,Mande
+west2803,,25.69388871103431,family,106.72341750647203,West Hmongic
+nort3326,,20.3443921185904,family,106.17178088782795,Northern Daic-Sek
+ngum1251,,-18.8127125,family,131.03398333333334,Ngumpin-Yapa
+cora1261,,19.96154074616573,family,-100.8913058566527,Corachol-Aztecan
+bali1278,false,-8.35714,language,115.075,Balinese
+mode1266,,38.32113968793081,family,28.72814951721943,Modern Koineic Greek
+suri1275,,,family,,Surinamese Creole English
+mund1320,false,23.03,language,85.85,Mundari
+huis1239,,26.121233333333336,family,106.83166666666666,Huishui
+como1260,,-12.282391769948562,family,43.75598946772647,Comorian Bantu
+macr1271,,53.0,family,-1.0,Macro-English
+indo1319,,41.836725358943056,family,33.20682024440928,Indo-European
+jahh1242,false,3.67619,language,102.291,Jah Hut
+krio1252,false,-18.135,language,137.669,Kriol
+chol1286,,16.982420166666664,family,-91.33606083333333,Cholan-Tzeltalan
+sout3135,,-31.54191370144085,family,148.04652560140272,Southeastern Pama-Nyungan
+east2371,false,28.7318,language,109.756,Eastern Xiangxi Miao
+cent2404,,39.78766510600008,family,25.34896894600007,Central Greek
+wolo1247,,14.5109097108,family,-16.342562666666666,Wolofic
+midd1344,false,34.27,language,108.9,Middle Chinese
+west2406,,41.89712148600006,family,28.04656009200005,West Oghuz
+coas1331,,,family,,Coastal Nigerian Krio
+mand1436,false,12.8165233333,language,-15.6539466667,Mandinka
+utoa1244,,30.701589379368123,family,-110.94985150016294,Uto-Aztecan
+kekc1242,false,15.3788,language,-89.2452,Q'eqchi'
+midd1345,,52.90756583333334,family,10.019003333333334,Middle-Modern Low German
+insu1254,,51.91693756700005,family,-5.288929816999939,Insular Celtic
+sese1246,false,-4.62314,language,55.4503,Seselwa Creole French
+guda1245,,-17.458,family,135.2065,Ngurlun
+alba1268,,39.682040561000036,family,20.19995647850004,Albanian-Tosk
+ainu1240,false,43.633654,language,142.46167,Hokkaido Ainu
+madu1247,,-7.62757317201745,family,112.92544720248424,Maduresic
+high1289,,50.29285075,family,10.704947729166665,High German
+halh1238,false,48.32397,language,106.28874,Halh Mongolian
+kons1243,false,5.39111,language,37.53,Konso
+mixe1286,,16.662185928320202,family,-94.37850141796119,Mixe
+tami1289,false,10.520219,language,78.825989,Tamil
+nsar1239,,6.5423278125,family,10.560321312499998,Nsari-Nooni-Ncane
+mong1331,,45.77047900000001,family,87.25413566666667,Mongolian
+moch1257,false,15.4538,language,-92.1734,Mocho
+xina1239,,40.0209,dialect,116.228,Southwestern Guanhua
+celt1248,,43.946744717741865,family,2.018654080112989,Celtic
+xian1251,false,27.66847,language,111.47112,Xiang Chinese
+kanu1281,,14.3049,family,11.909433333333332,Kanuric
+atla1278,,9.740651528353272,family,-8.642391653270476,Atlantic-Congo
+cent2382,,-21.195349999999998,family,47.47055000000001,Central-Eastern Malagasic
+maon1239,,24.90587,family,107.78006833333333,Maonan-Mak-Sui
+east2291,,53.115373,family,12.391439,Greater East Low German
+yoru1244,,7.388089375,family,5.628965347222222,Yoruboid
+mana1288,false,28.6416,language,84.0515,Manange
+asli1243,,3.691146258257101,family,102.02469507843531,Aslian
+xian1255,,22.422645,dialect,114.098396,Hong Kong
+east2700,,39.83048793900562,family,-74.56201251990085,Eastern Algonquian
+maor1244,false,-12.830306,language,45.154942,Maore Comorian
+sout2923,,-2.746953818277742,family,119.49001051483334,Greater South Sulawesi
+berb1260,,25.94570960218301,family,1.4534005733607511,Berber
+kaur1267,false,-34.34966141,language,138.4800794,Kaurna
+zaom1234,,23.6523,family,111.9616,Zaominic
+seut1234,,-5.3308675,family,38.222895,Seuta
+japa1256,,34.75983933861491,family,134.51985706236343,Japanesic
+slov1268,false,46.2543,language,14.7766,Slovenian
+oldp1253,false,43.5,language,0.6,Old Provençal
+kalm1243,false,46.566667,language,45.316667,Oirad-Kalmyk-Darkhat
+croa1245,,45.555,dialect,15.982,Croatian Standard
+hung1274,false,46.9068585714,language,19.6555271429,Hungarian
+oldh1241,false,52.0,language,10.0,Old High German (ca. 750-1050)
+pahn1237,false,22.8049,language,105.165,Pa-Hng
+east2363,false,23.7,language,109.0,Eastern Hongshuihe Zhuang
+phoe1239,false,34.12,language,35.65,Phoenician
+mien1242,,24.001144444444446,family,109.9533111111111,Mienic
+stan1318,false,27.9625,language,43.8525,Standard Arabic
+cent2260,,-8.289968137384593,family,20.99901263404154,Central-Western Bantu
+benu1247,,7.305870011485402,family,8.141292923119005,Benue-Congo
+sand1270,,24.0488,dialect,106.563,Sandong
+meso1253,,-4.921734059492623,family,151.12020544371188,Meso Melanesian linkage
+kila1239,,-4.869076565104168,family,14.069868583333331,Kilaadic Kikongo
+bium1280,,11.072396006740734,family,14.041707762967047,Biu-Mandara
+peni1240,,67.7308,family,37.17045,Peninsular Eastern Saami
+sich1238,false,28.1947,language,102.121,Sichuan Yi
+kams1241,,25.48211947629214,family,108.41267326240478,Kam-Sui
+keri1253,,-0.9405147527402052,family,101.3127433046416,Kerinci-Minangkabau
+laoo1244,false,19.0,language,102.46,Lao
+east2865,,43.75435,family,23.3019,Eastern Romanian
+gaud1238,,23.24937841637611,family,88.37077931857691,Gauda-Banga
+ngar1288,false,-21.0231,language,129.0308,Ngardi
+nilo1247,,3.0381395153538513,family,33.47151992925147,Nilotic
+tato1241,,-3.125077666666667,family,35.11987583333333,Tatoga-Omotik
+yany1243,false,-15.7621,language,136.055,Yanyuwa
+cent2317,,39.3678955063586,family,56.87165238039917,Central Iranian PBS
+cham1327,,6.860825914000088,family,101.52295983200003,Aceh-Chamic
+east2738,,7.337604166666667,family,2.9779458333333335,Eastern Ede
+sout2766,,-20.722247305,family,138.026766475,Southern Ngarna
+cent2283,,49.141549999999995,family,2.625425,Central Oil
+arch1244,false,42.3239,language,46.8267,Archi
+kanu1279,,13.5842495,family,12.955131416666665,Kanuri-Kanembu
+java1254,false,-7.001,language,109.287,Javanese
+firs1234,,24.03866888888889,family,104.38273666666667,First Vernacular Hmong
+nort3424,,51.65101097348815,family,49.546849637032565,Northwest Kipchak
+oila1234,,47.529408333333336,family,5.693889333333334,Oil
+goth1244,false,46.9304,language,29.9786,Gothic
+nucl1302,false,41.850397,language,43.78613,Georgian
+fior1236,,43.0464,dialect,12.6489,Old Italian
+kare1335,false,65.1691,language,30.8655,Karelian
+koon1247,,-4.009923333333333,family,15.3989,Koongo-Kituba
+yang1287,,-15.2253,family,132.501,Yangmanic
+sout2849,,1.8073199999999996,family,99.46316999999999,Southern Batak
+lowe1385,false,51.6621,language,13.9407,Lower Sorbian
+late1253,,30.95121996679362,family,90.87832180333942,Late Old Tibetan
+sout3055,,3.843807614993262,family,37.81711670777856,Southern Lowland East Cushitic
+ecua1249,,-2.0179370833333334,family,-78.61488805555557,Ecuadorian Quechua B
+shee1238,false,23.0399,language,114.814,She
+nort3268,false,25.218,language,110.045,Northern Pinghua
+coas1317,,-5.838962497999944,family,39.36182701900009,Coastal NEC Bantu
+kimm1245,false,22.9856,language,105.024,Kim Mun
+tano1248,,6.011602183280389,family,-2.7659190794279516,Tano
+tami1291,,12.393839326043281,family,77.0828450454793,Tamil-Kannada
+buna1280,,24.828036666666662,family,107.79393666666665,Bu-Nao-Bunu
+maya1287,,17.359612188269193,family,-92.79742046263694,Mayan
+east2549,,0.14982999999999996,family,-68.55765,Eastern Naduhup
+chol1281,,17.8305,family,-92.60324999999999,Chol-Chontal
+djin1251,false,-17.165,language,133.659,Jingulu
+djam1254,,-14.98335,family,130.8505,Yirram
+west2786,,18.34948622130325,family,44.09177380950542,West Semitic
+fran1268,,50.493235000000006,family,10.998304375,Middle German
+mata1291,,-22.660775,family,-62.753025,Mataguayo II
+puni1241,false,36.527295,language,10.356444,Punic
+cush1243,,5.285464970452549,family,37.767811302936,Cushitic
+cham1330,,13.207074879418624,family,108.11577734775992,Chamic
+kama1376,,57.505449999999996,family,88.5652,Kamas-Selkup
+nucl1347,false,15.2534,language,-15.383,Wolof
+pica1241,false,50.2831,language,3.25085,Picard
+mand1415,false,40.0209,language,116.228,Mandarin Chinese
+banj1239,false,0.747105,language,115.79,Banjar
+larg1235,false,27.8682,language,104.06,Diandongbei-Large Flowery Miao
+ward1246,false,-15.4155,language,132.604,Wardaman
+oldi1246,,53.0,dialect,-8.0,Old Irish (8-9th century)
+mala1541,,10.515690285400485,family,76.47284905483298,Malayalamoid
+wira1262,false,-34.0742,language,145.994,Wiradhuri
+earl1243,,,family,,Early Melanesian Pidgin
+yaoo1241,false,-13.6119,language,35.2387,Yao
+vlax1238,false,46.09,language,18.16,Vlax Romani
+nupo1239,,9.244137117783431,family,6.15523370657787,Nupoid
+nucl1460,false,-7.0,language,113.0,Madurese
+balt1263,,52.63349667179249,family,20.703612564736773,Balto-Slavic
+kumy1244,false,43.0,language,47.0,Kumyk
+west2793,,51.62753273294446,family,7.161232578666682,West Germanic
+nort2682,,4.753363799542608,family,101.71573297061187,North Aslian
+gugu1255,false,-14.9424,language,144.831,Guugu Yimidhirr
+even1259,false,61.972,language,94.689,Evenki
+otom1297,,19.833794444444443,family,-99.57170925925925,Otomian
+scot1245,false,56.7574,language,-5.24366,Scottish Gaelic
+nucl1701,,5.9631065625,family,37.928634375,Oromoid
+para1311,false,-25.60551,language,-57.08816,Paraguayan Guaraní
+lolo1267,,23.9465,family,101.30702777777776,Loloish
+uppe1395,false,51.2403,language,14.4098,Upper Sorbian
+east2714,,42.6048375,family,19.975475,Eastern Romance
+baic1239,,26.383899999999997,family,99.82655,Baic
+sout3212,,23.867987947379437,family,103.36133606689042,Southeastern Ngwi
+algo1256,,47.27815804166732,family,-99.89127291908386,Algonquian-Blackfoot
+taki1248,false,-4.69057,language,145.975,Takia
+nort3146,,12.471951571349926,family,-13.464885814865813,North-Central Atlantic
+azte1234,,17.66605649233146,family,-97.45986171330541,Aztec
+oldk1249,false,13.4125,language,103.866667,Old Khmer
+zigu1243,,-5.70799,family,38.04684,Zigua-Nguu
+sout3134,,-28.542414633733433,family,117.82099423084506,South-West Pama-Nyungan
+chuj1249,,16.04855,family,-91.77125000000002,Chujean
+yeni1252,,58.412930540630605,family,91.70673254821108,Yeniseian
+mala1533,false,2.188087,language,102.262059,Malacca-Batavia Portuguese Creole
+oldp1254,false,32.0,language,54.0,Old Persian (ca. 600-400 B.C.)
+sydn1236,false,-33.52925837,language,150.3490464,Sydney
+guiy1235,,26.71691,family,106.638336,Guiyang
+west2851,,,family,,West African Creole English
+avar1255,,42.15164062806241,family,46.244367694698234,Avar-Andic-Tsezic
+wuha1234,,30.624086,dialect,114.305649,Wuhan Mandarin
+chor1273,false,14.818,language,-89.2363,Ch'orti'
+stan1327,,-2.12281,family,105.7075,Standard Malay-Indonesian
+came1255,,7.853176603061483,family,16.37486006221546,Cameroun-Ubangian
+indo1322,,35.862016862992775,family,49.462501319868636,Indo-Aryan Central zone
+gaww1239,false,5.37869,language,37.2737,Ale-Gawwada
+kaik1248,,28.567826111111113,family,84.00798513888888,Kaike-Ghale-Tamangic
+indo1327,,14.15123975,family,77.0687825,Indo-Portuguesic
+twii1234,,6.34756,dialect,-1.33254,Twi
+lati1263,,41.823275693333336,family,12.489802245500005,Latinic
+stan1290,false,48.0,language,2.0,French
+lowl1267,,8.666428807496631,family,39.298133353889284,Lowland East Cushitic
+toba1265,,2.558018333333333,family,98.64398416666666,Batakic
+indo1318,,,,,
+hmon1336,,24.740079637265318,family,109.68632983707522,Hmong-Mien
+sout2830,,-1.8250255000000002,family,35.38231291666666,Southern Nilotic
+cham1328,,13.194689999999998,family,106.91598,Cham
+nort3414,,45.66094375,family,-68.1802125,Northern Eastern Algonquian
+ruvu1234,,-10.980224166666666,family,38.35664166666667,Ruvuma
+viti1243,,-5.793715101999908,family,148.43718509200005,Vitiaz linkage
+isle1246,,,family,,Isle-de-France Creole
+nucl1485,,-12.26726653399993,family,168.82292728000004,Nuclear Polynesian
+ital1287,,42.73502798723784,family,12.8730367385009,Italian Romance
+midd1375,,20.444460742057917,family,77.36913439144055,Middle-Modern Indo-Aryan
+sena1271,,-15.398452078652806,family,32.74987463198037,Sena-Nyanja
+quec1389,,-16.063137222222224,family,-70.60509055555555,Southern Quechua
+indo1321,,29.307290361299675,family,73.5926963709134,Indo-Aryan
+cent2236,,26.148795044319918,family,39.671438979067595,Central Semitic
+guri1247,false,-17.0329,language,130.379,Gurindji
+coas1319,,59.57050202000005,family,24.803477410000085,Coastal Finnic
+norw1259,,61.112,dialect,8.886,Norwegian Bokmål
+niso1234,,24.98714003167126,family,102.41801159040216,Nisoid
+tgbc1234,,47.63897887096742,family,4.2096163204519526,Core Celtic
+bryt1239,,51.23321802734619,family,-3.914735667148819,Brythonic
+tupi1275,,-10.120533444535539,family,-59.8234726774861,Tupian
+qomm1235,,-26.24245,family,-60.735675,Qom
+sogd1247,,43.163332,family,53.176517999999994,Sogdic-Ossetic
+maku1247,,-15.981492352122787,family,38.048066390286294,North Mozambique Bantu
+lind1250,,5.901402309406678,family,21.49142939928155,Lindaic
+sena1270,,-17.394106235958418,family,34.115873895941114,Senaic
+sout2842,,7.944932708333334,family,-9.612157916666668,Southwest Mande
+mand1432,,9.217763227590428,family,-7.607419706885148,Manding-Jogo
+stan1306,false,3.08896,language,101.699,Standard Malay
+tzel1254,false,16.6384,language,-92.2786,Tzeltal
+waru1265,false,-20.6479,language,134.375,Warumungu
+sini1245,,30.42265755715704,family,113.88624317254835,Sinitic
+buru1296,true,36.2161,language,74.8236,Burushaski
+cent2009,false,23.95,language,108.0,Central Hongshuihe Zhuang
+uban1245,,5.312257978411068,family,25.16655600880284,Ubangi Ka
+copt1239,false,29.472,language,31.2053,Coptic
+bodi1256,,29.299340787146576,family,86.41638480805531,Bodic
+sout3271,,-15.834946946359853,family,-60.055792022148594,Southern Tupi-Guarani
+braz1247,,39.91,family,-8.1,Brazil-Portugal Portuguese
+nort3189,,24.3489527115424,family,107.69468532696767,Northern Tai
+hebr1245,false,31.1056,language,35.0179,Modern Hebrew
+itza1241,false,17.0269,language,-89.8734,Itza'
+noon1243,false,6.37256,language,10.5707,Noone
+grea1298,,-4.706045584421239,family,145.63455448885588,Greater Northern Adelbert
+imba1241,,0.12284875000000003,family,-77.58595416666668,Imbabura-Colombia-Oriente Quechua
+west2792,,51.076289388888895,family,15.97367666666667,West Slavic
+dhar1247,false,-24.0601,language,114.847,Dhargari
+haus1257,false,11.1513,language,8.7804,Hausa
+moro1292,false,32.5,language,-7.5,Moroccan Arabic
+nucl1806,,-3.231052341999941,family,108.06413821700005,Nuclear Malayic
+sout3250,false,23.011,language,108.093,Southern Pinghua
+peul1234,,13.066096245606884,family,-8.89274755681623,Fula-Sereer
+west2845,,-15.60165,family,166.8345,Southwest Santo
+sand1273,true,-5.26918,language,35.4808,Sandawe
+oghu1243,,35.593962232114606,family,74.82272233521215,Oghuz
+cent2050,false,11.8,language,13.13,Central Kanuri
+nann1239,,22.848716,dialect,108.366165,Nanning Pinghua
+aust1307,,18.021904113884965,family,122.05700483729152,Austronesian
+nort2746,,62.31645,family,88.64724999999999,Northern Yeniseian
+dend1243,false,11.6682,language,3.49109,Dendi (Benin)
+indi1255,,53.0,dialect,-1.0,Indian English
+java1253,,-8.801846157999961,family,116.28247600950006,Javanesic
+nucl1715,,46.61448943548372,family,6.567308160225977,Nuclear Celtic
+swah1254,,-2.554823166666667,family,39.291045499999996,Swahili (G.40)
+mohe1244,false,41.8581,language,-72.1701,Mohegan-Montauk-Narragansett
+book1242,,,family,,Bookkeeping
+nakh1245,,42.27952944913645,family,46.28465264311167,Nakh-Daghestanian
+deba1238,,22.529454666666666,family,105.14306266666668,Debao-Jingxi-Nung
+ngal1294,,-15.78944,dialect,130.8759,Ngaliwurru
+oira1260,,48.307720583333335,family,108.00975891666667,Eastern Mongolic
+fong1244,,7.0335802519721184,family,2.0747034078129545,Fongbeic
+nort3152,,55.34983654801853,family,9.600437593000024,Northwest Germanic
+medi1250,,41.9026,dialect,12.4502,Medieval Latin
+stan1293,false,53.0,language,-1.0,English
+east2805,,46.14935944200005,family,32.16627037900008,East Germanic
+ngar1289,,-19.524900000000002,family,132.45600000000002,Yapa
+nupe1252,,9.062701058891715,family,6.580746853288935,Macro-Nupoid
+core1260,,-32.867598549190696,family,137.62202463402548,Core Thura Yura
+goid1240,,53.71305309300002,family,-7.105958974499982,Goidelic
+cent1987,,4.346625849847536,family,101.78839015687062,Central-Northern Aslian
+hupd1244,false,0.58622,language,-69.8359,Hup
+ural1272,,59.50461133886791,family,43.63839663309835,Uralic
+nort2845,false,-8.89412,language,-140.108,North Marquesan
+mode1259,,31.50862970879589,family,52.45206900274837,Modern Southwestern Iranian
+nyun1247,false,-33.1199,language,118.151,Nyunga
+buna1273,false,24.1025,language,107.711,Bunu
+huas1256,false,21.34901,language,-98.22951,"Huastec, Southeastern"
+tzot1259,false,16.6362,language,-92.7388,Tzotzil
+wira1261,,-31.541999999999998,family,147.239,Wiradhuric
+suii1243,false,24.0488,language,106.563,Sui
+lakk1252,false,42.1328,language,47.0809,Lak
+geor1253,,41.727355,family,43.42382,Georgic
+guri1250,,-16.50945,family,131.422,Eastern Ngumpin
+japa1258,,29.902329820000034,family,129.527679884,Japan-Taiwan Japanese
+mini1257,,-4.339803888163231,family,152.36332320911956,Minigir-Tolai
+mode1248,false,38.36,language,23.13,Modern Greek
+inla1267,,26.5931225,family,117.64137749999999,Inland Min
+east2368,,42.100699999999996,family,46.08505,East Tsezic
+nort3147,,58.47655314441157,family,123.03480883886506,Northern Tungusic
+late1252,,41.9026,dialect,12.4502,Late Latin
+mash1238,,25.586666666666666,family,106.32000000000002,Mashan
+sout3421,,23.87941174927755,family,116.4675497413495,Southern Min-Pu-Xian
+semi1276,,29.16949540710109,family,41.753591269835134,Semitic
+chao1238,,23.666667,dialect,116.633333,Chaozhou
+dzao1238,false,24.9754,language,112.326,Dzao Min
+tami1298,,10.70994251769249,family,76.95371290687304,Tamil-Malayalam
+cent2427,,42.31872803200008,family,10.92333095500004,Central Italian Romance
+quic1274,,15.23630358499765,family,-90.93574833469764,Quichean-Mamean
+daur1238,false,48.0,language,124.0,Dagur
+mopa1243,false,16.3533,language,-89.0673,Mopan
+koin1234,,39.66751434396541,family,28.841852758609715,Koineic Greek
+tami1300,,10.3036095,family,78.0061445,Tamil-Paliyan
+cent1989,false,12.0515,language,105.015,Central Khmer
+fars1255,,32.95448091829967,family,53.56736349278558,Farsic
+germ1287,,50.74959799500929,family,20.883353986000053,Germanic
+sout3183,,40.06460195500006,family,4.170502149000072,Southwestern Shifted Romance
+west2369,false,32.9,language,53.3,Western Farsi
+nobo1238,false,-5.06952,language,145.712,Nobonob
+ding1244,,-4.3669498653965615,family,18.543918705489297,Dingic
+hans1243,,-5.049289327120835,family,145.6456722660668,Hanseman
+pila1244,,-24.387900000000002,family,-61.05685,Pilaga-Toba
+cast1243,,40.72890859600005,family,8.133799675000091,Castilic
+sout3353,,-5.918637833333333,family,16.147740499999998,Southeastern Kikongo
+kore1284,,35.46025,family,126.7677,Koreanic
+east2895,,-18.545668226999908,family,-136.3047582669999,East Polynesian Distal
+east2446,,-17.794040622999944,family,179.43083743600005,Eastern Fijian
+nort3361,,44.593675000000005,family,18.75095,Northern Romanian
+igbo1259,,5.350370699552197,family,6.853450515630969,Nuclear Igboid
+hawa1245,false,19.6297,language,-155.43,Hawaiian
+east2445,,-17.351739190999922,family,178.27271569100003,Tokalau Fijian
+sund1252,false,-6.89708,language,107.106,Sundanese
+nucl1396,false,-19.7933,language,34.9829,Sena
+wand1278,false,11.3169,language,13.8996,Wandala
+biha1245,,26.400703082307974,family,83.55787498237916,Bihari
+mikm1235,false,46.0,language,-64.0,Mi'kmaq
+wich1261,,-23.123400000000004,family,-62.5615,Wichi
+oldf1239,false,48.8,language,1.11,Old French (842-ca. 1400)
+edea1234,,9.046877499999997,family,2.570181388888889,Ede
+poly1242,,-16.676853122999944,family,177.56072024800005,Polynesian
+wask1241,false,-4.57978,language,145.979,Waskia
+east2768,,40.09485,family,44.74195,Eastern-Western Armenian
+geez1241,false,10.1342,language,40.6821,Geez
+nort3203,,-4.669256907505835,family,34.37778250549081,Northeast Savanna Bantu
+west2780,,10.867717018032138,family,-7.5305089737773105,Western Mande
+east2878,,16.17485,family,-95.6388,Eastern Tequistlatecan
+sara1340,false,4.54729,language,-54.0238,Saramaccan
+sout3054,,-4.2106571875,family,36.177840625,South Cushitic
+ocea1241,,-7.59343840899993,family,158.75171959700003,Oceanic
+kitj1240,false,-17.5758,language,127.392,Kitja
+gali1262,false,5.83772,language,-56.8323,Galibi Carib
+nyam1286,,-5.6353599999999995,family,32.90043333333334,Nyamwezic
+east2798,,38.679388739000046,family,24.073090040000068,South Greek
+yueh1236,,23.0,dialect,113.0,Yuehai
+wari1270,,-24.20655,family,115.887,Wariyangga-Dhargari
+sout3186,,6.893448333333333,family,3.474611666666667,Southeastern Ede
+lucu1239,,7.15345,family,3.67225,Lucumi-Yoruba
+kipc1240,,43.82013324558136,family,58.26046874506099,Kipchak-Turkestan
+mend1265,,8.513865,family,-11.575450000000002,Mende-Loko
+tain1254,false,18.2836,language,-66.8042,Taino
+occi1239,false,44.1415,language,6.82979,Occitan
+tami1299,,12.019428267676986,family,77.90271666578616,Tamiloid
+elam1244,true,31.1833,language,48.2333,Elamite
+grea1276,,15.2098821699953,family,-90.36012166939527,Greater Quichean
+wand1280,,11.338425,family,13.81,Wandala-Malgwa-Glavda
+edek1238,,7.4329287499999985,family,4.078190694444444,Edekiri
+yimi1234,,-16.155023333333332,family,145.20427222222222,Yimidhirr-Yalanji-Yidinic
+sout3078,,9.409664777777778,family,39.17225211111111,South Ethiopic
+midd1321,false,51.656,language,5.34,Middle Dutch
+kart1248,,42.390201250000004,family,42.6243925,Kartvelian
+sout2754,false,25.6618,language,108.533,Southern Qiandong Miao
+kanj1261,,15.799283333333332,family,-91.82978333333335,Kanjobalan-Chujean
+east2449,,-11.401462497999944,family,-151.79792232999992,East Polynesian
+nort3164,,-4.4295475,family,35.634925,Northern West Rift South Cushitic
+tumb1253,,-13.552051039326406,family,33.23371231599019,Tumbuka-Sena-Nyanja
+ping1245,,24.114500000000003,family,109.06900000000002,Pinghua
+yaqu1251,false,29.9446,language,-110.681,Yaqui
+gadj1243,false,-15.4786,language,129.156,Gajirrabeng
+east2731,,-12.34811632600344,family,31.06249446957863,East Bantu
+mode1257,,51.64337499999999,family,4.2419325,Modern Dutch
+awet1245,,-10.880804501639703,family,-53.96095902808311,Aweti-Guarani
+mund1336,,22.92796954842119,family,85.11191695290304,Mundaric
+lowl1260,false,15.9497,language,-95.6876,Lowland Oaxaca Chontal
+cent2298,,-13.208916924999926,family,-176.15546627499992,Central Northern Outlier Polynesian-East Polynesian
+nort2724,false,26.925,language,99.656,Northern Bai
+nort2627,false,53.115373,language,12.391439,Eastern Low German
+zigu1244,false,-5.61864,language,38.41138,Zigula-Mushungulu
+paci1280,,,family,,Pacific Creole English
+angl1264,,52.73102448100008,family,1.69703209700009,Anglo-Frisian
+grea1296,,31.40952903552323,family,11.989564660734313,Greater Zenatic
+band1341,,6.146160763991343,family,23.303491898079386,Bandaic
+west2968,,-4.16859448317457,family,19.70198033818616,West-Coastal Bantu
+bezh1248,false,42.1206,language,46.0332,Bezhta
+tama1367,,28.290104444444452,family,84.84511555555555,Tamangic
+taik1256,,21.870315182800983,family,107.89775505385055,Tai-Kadai
+nucl1823,,-17.00554778399993,family,178.72087649800005,Nuclear Eastern Fijian
+nort3149,,8.196588219154787,family,9.076721308162636,North Volta-Congo
+loan1238,,-4.290859730793122,family,17.699737410978596,Loange-Atlantic
+bulg1262,false,43.3646,language,25.047,Bulgarian
+espi1234,,-15.350870904599446,family,166.9550088888899,Espiritu Santo
+kowa1247,,-4.639765819672698,family,145.884271173533,Kowan
+igbo1258,,5.208760349776099,family,6.693535257815484,Igboid
+afro1255,,18.798147391507207,family,24.740099624194006,Afro-Asiatic
+marg1267,,10.853520792086796,family,13.6372958436054,Margi-Mandara-Mofu
+news1235,,-30.60671279462662,family,149.9209954341588,New South Wales Pama-Nyungan
+suri1272,,,family,,Ndyuka
+glob1245,,-14.277764580999929,family,136.951508009,Global Javanese
+selk1253,false,59.9409,language,82.3004,Selkup
+suku1274,,-4.554354999999999,family,32.42306666666667,Sukuma-Nyamwezi (F.20)
+volt1241,,7.122989761660819,family,2.565813480548525,Volta-Congo
+pahl1241,false,30.06,language,52.7,Pahlavi
+chan1316,,27.66847,dialect,111.47112,Changyi
+nort3208,,45.680177503379106,family,8.8280667936999,Northwestern Shifted Romance
+beng1280,false,24.0,language,90.0,Bengali
+egyp1245,,28.926867500000004,family,31.020129500000003,Egyptian
+tuar1240,,18.814533333333337,family,5.988933333333334,Tuareg
+buri1258,,49.46040333333334,family,110.7849,Buriat
+micm1234,,45.7472375,family,-65.704025,Micmacic
+cusc1236,false,-14.0853,language,-71.7663,Cusco Quechua
+khme1253,,13.310466666666667,family,104.24822233333333,Khmeric
+poli1260,false,51.8439,language,18.6255,Polish
+kamt1241,,23.47900512131962,family,109.19012235946826,Kam-Tai
+japo1237,,32.72064850500004,family,133.02800540500004,Japonic
+wolo1248,,13.679972594856842,family,-15.994271261910976,Wolof-BKK
+east2909,,-8.000914083606617,family,-54.7567742824583,Eastern Tupian
+sout3133,,15.573964934220934,family,78.6346485534452,South Dravidian
+zara1247,false,-6.87705,language,38.9258,Zaramo
+nucl1797,,4.542321527982687,family,19.756983796158774,Nuclear Bandaic
+thaw1238,,-21.65873461,family,138.44733295,Thawa
+nige1257,false,9.65873,language,4.21068,Nigerian Pidgin
+stan1295,false,48.649,language,12.4676,German
+circ1240,,,family,,Circum-Caribbean French
+west2865,,16.390851749999996,family,-91.58292208333334,Western Mayan
+cant1236,,23.0118,dialect,113.2021,Cantonese
+nucl1720,,26.506829570344774,family,108.15322250215732,Nuclear Hmongic
+hupy1235,,0.41735999999999995,family,-69.8219,Hup-Yuhup
+nupe1254,false,9.18404,language,5.40031,Nupe-Nupe-Tako
+tuol1234,,26.925,dialect,99.656,Tuoluo Bai
+west2430,false,28.33,language,109.67,Western Xiangxi Miao
+pand1262,,24.0488,dialect,106.563,Pandong
+cusc1235,,-14.28956666666667,family,-71.54776666666666,Cuscan Quechua
+grea1283,,-2.0879192345370985,family,111.51027578392055,Greater Barito linkage
+ital1282,false,43.0464,language,12.6489,Italian
+kuan1248,false,-4.30986,language,152.114,Kuanua
+news1236,,44.15,dialect,18.81,New Shtokavian
+aust1305,,15.339585679000038,family,97.72641035200007,Austroasiatic
+midd1318,false,53.14,language,9.67,Middle Low German
+arab1394,,28.668844709482034,family,37.82376882780255,Arabian
+mixe1284,,16.98819357527121,family,-94.21965307009171,Mixe-Zoque
+dagh1238,,41.81625889827289,family,47.26480528622333,Daghestanian
+nucl1736,,6.392060624999999,family,38.44119375,Nuclear Oromo
+west2783,,17.02071376142875,family,-95.3826325470944,Western Otomanguean
+carp1235,false,48.1968,language,20.3129,Central Romani
+nucl1739,,26.147277345013784,family,102.58955802120641,Nuclear Nisoid
+cent2251,,22.12104676087357,family,104.73773618190674,Central-Southwestern Tai
+sran1241,,,family,,Eastern Maroons
+nasu1236,,27.046832035041344,family,102.46267406361925,Nasu-Nosu
+mong1329,,41.5167086447664,family,96.85676021026134,Mongolic
+roma1334,,41.588280773333345,family,12.532342982000023,Romance
+stan1288,false,40.4414,language,-1.11788,Spanish
+maor1247,,-43.80120208099993,family,-176.84028072799993,Maoric
+east2711,,6.6717506395462625,family,2.1850361359376516,Eastern Gbe
+east2734,,55.63361237200007,family,-4.808745897999927,Eastern Goidelic
+raro1241,false,-21.23,language,-159.78,Southern Cook Island Maori
+glob1239,,48.0,family,2.0,Global French
+song1307,,16.661174876606953,family,-0.40664483064927603,Songhay
+banj1240,,0.39070765750002545,family,116.88057659550002,Banjar-Berau-Brunei Malay
+elli1239,,-13.208916924999926,family,-176.15546627499992,Ellicean
+hain1238,false,19.78383,language,110.68759,Hainanese
+then1235,,25.288785,family,107.54453416666666,Then-MMS
+vulg1234,,41.9026,dialect,12.4502,Vulgar Latin
+mace1250,false,41.5957,language,21.7932,Macedonian
+nort2953,,35.77752261562948,family,-115.2578687370068,Northern Uto-Aztecan
+mend1263,,8.32237875,family,-10.155102500000002,Mende-Loma
+komi1267,,61.47663333333334,family,55.16596666666667,Komi
+west2805,,61.84162018400008,family,4.803233269000089,West Scandinavian
+west2818,,-6.161716403999947,family,149.05290774800005,Western Oceanic linkage
+guin1259,,,family,,Guinea Coast Creole English
+chor1272,,15.159,family,-89.11815,Chorti-Cholti
+dese1234,,-20.877404965429445,family,128.37344758644258,Desert Nyungic
+hmon1337,,25.479014830086193,family,109.41934856303934,Hmongic
+thai1261,false,14.192,language,100.671,Thai
+mode1258,,48.115866000000004,family,11.047364333333332,Modern High German
+nucl1783,,36.42755768400008,family,27.296885613000086,Nuclear Modern Greek
+pama1250,,-24.94825463739871,family,137.80340501238103,Pama-Nyungan
+wall1255,false,50.2235,language,5.14509,Walloon
+nort2747,false,26.6338,language,108.162,Northern Qiandong Miao
+grea1295,,26.55974075540196,family,105.6528983462774,Greater Chuanqiandian
+bell1262,,-5.465264580999929,family,145.96949303500003,Bel
+kamb1321,,-4.369018282552084,family,13.485859291666666,Kambakunyic Kikongo
+ebir1244,,8.608930529445857,family,6.821288426644467,Ebira-Nupoid
+norw1258,false,59.92,language,10.71,Norwegian
+east2730,,6.532028020833332,family,10.441757104166665,Eastern Beboid
+nepa1252,,,,,

@@ -1,0 +1,19 @@
+node:Audiencia	14
+node:Concept	1876
+node:Doculect	97
+node:Form	81384
+node:Languoid	994
+node:LegacyCorridor	8
+node:Region	14
+node:SourceForm	16170
+node:XenologCluster	610
+rel:BORROWED_FROM	22276
+rel:CHILD_OF	941
+rel:EXPRESSES (from nodes_Form)	81384
+rel:GOVERNED_BY	14
+rel:IN_CLUSTER	7320
+rel:IN_LANGUOID	16205
+rel:IN_LEGACY_CORRIDOR	37
+rel:IN_REGION	48
+rel:OF_DOCULECT (from nodes_Form)	81384
+rel:SAME_AS	1389

@@ -1,0 +1,15 @@
+key,criteria_tag,founded,lat,lon,seat
+santo_domingo,corridor-criteria-v1,1511,18.47,-69.89,Santo Domingo
+mexico,corridor-criteria-v1,1527,19.43,-99.13,Mexico City
+panama,corridor-criteria-v1,1538,9.01,-79.48,Panamá
+guatemala,corridor-criteria-v1,1543,14.56,-90.73,Santiago de los Caballeros (Antigua)
+lima,corridor-criteria-v1,1543,-12.05,-77.04,Lima
+guadalajara,corridor-criteria-v1,1548,20.67,-103.35,"Compostela (1548), Guadalajara (from 1560)"
+santa_fe_bogota,corridor-criteria-v1,1548,4.71,-74.07,Santa Fe de Bogotá
+charcas,corridor-criteria-v1,1559,-19.05,-65.26,La Plata (Sucre)
+quito,corridor-criteria-v1,1563,-0.22,-78.51,Quito
+concepcion,corridor-criteria-v1,1565,-36.74,-72.99,Concepción (Penco site)
+santiago_chile,corridor-criteria-v1,1609,-33.45,-70.67,Santiago
+buenos_aires,corridor-criteria-v1,1661,-34.61,-58.38,Buenos Aires
+caracas,corridor-criteria-v1,1786,10.49,-66.88,Caracas
+cusco,corridor-criteria-v1,1787,-13.53,-71.97,Cusco

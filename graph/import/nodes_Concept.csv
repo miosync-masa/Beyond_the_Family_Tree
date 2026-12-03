@@ -1,0 +1,1877 @@
+key,activity,gloss,wold_field
+cid:965,,WORLD,The physical world
+cid:626,,LAND,The physical world
+cid:1228,,EARTH (SOIL),The physical world
+cid:2,,DUST,The physical world
+cid:640,,MUD,The physical world
+cid:671,,SAND,The physical world
+cid:2118,,MOUNTAIN OR HILL,The physical world
+cid:618,,PRECIPICE,The physical world
+cid:652,,PLAIN,The physical world
+cid:921,,VALLEY,The physical world
+cid:622,,ISLAND,The physical world
+cid:166,,MAINLAND,The physical world
+cid:113,,SHORE,The physical world
+cid:1155,,CAVE,The physical world
+cid:948,,WATER,The physical world
+cid:1474,,SEA,The physical world
+cid:258,,CALM,The physical world
+cid:259,,ROUGH (OF SEA),The physical world
+cid:1768,,FOAM,The physical world
+cid:645,,OCEAN,The physical world
+cid:624,,LAKE,The physical world
+cid:663,,BAY,The physical world
+cid:623,,LAGOON,The physical world
+cid:660,,REEF,The physical world
+cid:1662,,CAPE,The physical world
+cid:978,,WAVE,The physical world
+cid:891,,TIDE,The physical world
+cid:1026,,LOW TIDE,The physical world
+cid:613,,HIGH TIDE,The physical world
+cid:3311,,FLOWING BODY OF WATER,The physical world
+cid:1982,,WHIRLPOOL,The physical world
+cid:2144,,SPRING OR WELL,The physical world
+cid:1145,,SWAMP,The physical world
+cid:943,,WATERFALL,The physical world
+cid:420,,FOREST,The physical world
+cid:1803,,WOOD,The physical world
+cid:2125,,STONE OR ROCK,The physical world
+cid:6,,EARTHQUAKE,The physical world
+cid:1732,,SKY,The physical world
+cid:1343,,SUN,The physical world
+cid:1313,,MOON,The physical world
+cid:1430,,STAR,The physical world
+cid:1654,,LIGHTNING,The physical world
+cid:1150,,THUNDER,The physical world
+cid:2007,,BOLT (OF LIGHTNING),The physical world
+cid:858,,STORM,The physical world
+cid:1733,,RAINBOW,The physical world
+cid:630,,LIGHT (RADIATION),The physical world
+cid:11,,DARKNESS,The physical world
+cid:1388,,SHADE,The physical world
+cid:1977,,DEW,The physical world
+cid:27,,AIR,The physical world
+cid:960,,WIND,The physical world
+cid:1489,,CLOUD,The physical world
+cid:249,,FOG,The physical world
+cid:658,,RAIN (PRECIPITATION),The physical world
+cid:784,,SNOW,The physical world
+cid:617,,ICE,The physical world
+cid:952,,WEATHER,The physical world
+cid:221,,FIRE,The physical world
+cid:889,,FLAME,The physical world
+cid:778,,SMOKE (EXHAUST),The physical world
+cid:646,,ASH,The physical world
+cid:67,,EMBERS,The physical world
+cid:141,,BURN (SOMETHING),The physical world
+cid:1428,,BURNING,The physical world
+cid:737,,LIGHT (IGNITE),The physical world
+cid:127,,EXTINGUISH,The physical world
+cid:1133,,MATCH,The physical world
+cid:10,,FIREWOOD,The physical world
+cid:1188,,CHARCOAL,The physical world
+cid:683,love,PERSON,Kinship
+cid:1554,love,MAN,Kinship
+cid:962,love,WOMAN,Kinship
+cid:2261,love,MALE (OF PERSON),Kinship
+cid:2260,love,FEMALE (OF PERSON),Kinship
+cid:1366,love,BOY,Kinship
+cid:76,love,YOUNG MAN,Kinship
+cid:1646,love,GIRL,Kinship
+cid:77,love,YOUNG WOMAN,Kinship
+cid:1304,love,CHILD (YOUNG HUMAN),Kinship
+cid:1289,love,BABY,Kinship
+cid:1200,love,HUSBAND,Kinship
+cid:1199,love,WIFE,Kinship
+cid:203,love,MARRY,Kinship
+cid:1259,love,WEDDING,Kinship
+cid:1134,love,DIVORCE,Kinship
+cid:1217,love,FATHER,Kinship
+cid:1216,love,MOTHER,Kinship
+cid:505,love,PARENTS,Kinship
+cid:424,love,MARRIED MAN,Kinship
+cid:426,love,MARRIED WOMAN,Kinship
+cid:1620,love,SON,Kinship
+cid:1357,love,DAUGHTER,Kinship
+cid:1479,,DOLPHIN,Animals
+cid:1801,love,CHILD (DESCENDANT),Kinship
+cid:1262,love,BROTHER,Kinship
+cid:1759,love,OLDER BROTHER,Kinship
+cid:1760,love,YOUNGER BROTHER,Kinship
+cid:1263,love,SISTER,Kinship
+cid:1758,love,OLDER SISTER,Kinship
+cid:1761,love,YOUNGER SISTER,Kinship
+cid:1640,love,SIBLING,Kinship
+cid:1005,love,TWINS,Kinship
+cid:1383,love,GRANDFATHER,Kinship
+cid:406,love,OLD MAN,Kinship
+cid:1496,love,GRANDMOTHER,Kinship
+cid:907,love,OLD WOMAN,Kinship
+cid:1618,love,GRANDSON,Kinship
+cid:1619,love,GRANDDAUGHTER,Kinship
+cid:1327,love,UNCLE,Kinship
+cid:2692,love,MATERNAL UNCLE (MOTHER'S BROTHER),Kinship
+cid:1985,love,PATERNAL UNCLE (FATHER'S BROTHER),Kinship
+cid:1272,love,AUNT,Kinship
+cid:2693,love,MATERNAL AUNT (MOTHER'S SISTER),Kinship
+cid:2691,love,PATERNAL AUNT (FATHER'S SISTER),Kinship
+cid:1063,love,NEPHEW,Kinship
+cid:1642,love,NIECE,Kinship
+cid:1643,love,COUSIN,Kinship
+cid:1669,love,ANCESTORS,Kinship
+cid:490,love,DESCENDANTS,Kinship
+cid:2255,love,FATHER-IN-LAW (OF MAN),Kinship
+cid:2254,love,FATHER-IN-LAW (OF WOMAN),Kinship
+cid:2257,love,MOTHER-IN-LAW (OF MAN),Kinship
+cid:2256,love,MOTHER-IN-LAW (OF WOMAN),Kinship
+cid:2267,love,SON-IN-LAW (OF MAN),Kinship
+cid:2266,love,SON-IN-LAW (OF WOMAN),Kinship
+cid:2265,love,DAUGHTER-IN-LAW (OF MAN),Kinship
+cid:2264,love,DAUGHTER-IN-LAW (OF WOMAN),Kinship
+cid:237,love,STEPFATHER,Kinship
+cid:236,love,STEPMOTHER,Kinship
+cid:1059,love,STEPSON,Kinship
+cid:1058,love,STEPDAUGHTER,Kinship
+cid:1149,love,ORPHAN,Kinship
+cid:1756,love,WIDOW,Kinship
+cid:1981,love,WIDOWER,Kinship
+cid:1644,love,RELATIVES,Kinship
+cid:194,love,FAMILY,Kinship
+cid:1209,love,I,Kinship
+cid:1215,love,THOU,Kinship
+cid:262,love,HE OR SHE OR IT,Kinship
+cid:1212,love,WE,Kinship
+cid:1131,love,WE (INCLUSIVE),Kinship
+cid:1130,love,WE (EXCLUSIVE),Kinship
+cid:1213,love,YOU,Kinship
+cid:817,love,THEY,Kinship
+cid:619,,ANIMAL,Animals
+cid:2263,,MALE (OF ANIMAL),Animals
+cid:2262,,FEMALE (OF ANIMAL),Animals
+cid:631,,LIVESTOCK,Animals
+cid:649,,PASTURE,Animals
+cid:263,,HERDSMAN,Animals
+cid:851,,STABLE,Animals
+cid:1153,,CATTLE,Animals
+cid:1008,,BULL,Animals
+cid:1169,,OX,Animals
+cid:1007,,COW,Animals
+cid:1989,,CALF,Animals
+cid:1331,,SHEEP,Animals
+cid:1344,,RAM,Animals
+cid:1345,,EWE,Animals
+cid:820,,LAMB,Animals
+cid:1348,,BOAR (MALE PIG),Animals
+cid:1351,,SOW (FEMALE PIG),Animals
+cid:1337,,PIG,Animals
+cid:1502,,GOAT,Animals
+cid:2475,,MALE GOAT,Animals
+cid:1972,,YOUNG GOAT (KID),Animals
+cid:615,,HORSE,Animals
+cid:936,,STALLION,Animals
+cid:938,,MARE,Animals
+cid:1647,,FOAL,Animals
+cid:1862,,DONKEY,Animals
+cid:890,,MULE,Animals
+cid:265,,FOWL,Animals
+cid:1511,,ROOSTER,Animals
+cid:1514,,HEN,Animals
+cid:1318,,CHICKEN,Animals
+cid:1187,,GOOSE,Animals
+cid:1360,,DUCK,Animals
+cid:539,,NEST,Animals
+cid:937,,BIRD,Animals
+cid:950,,SEAGULL,Animals
+cid:758,,HERON,Animals
+cid:1905,,EAGLE,Animals
+cid:307,,HAWK,Animals
+cid:1185,,VULTURE,Animals
+cid:1793,,BAT,Animals
+cid:882,,PARROT,Animals
+cid:913,,CROW,Animals
+cid:1853,,DOVE,Animals
+cid:735,,OWL,Animals
+cid:2009,,DOG,Animals
+cid:1136,,RABBIT,Animals
+cid:1208,,CAT,Animals
+cid:309,,OPOSSUM,Animals
+cid:2139,,MUROID (MOUSE OR RAT),Animals
+cid:227,,FISH,Animals
+cid:213,,FIN,Animals
+cid:266,,SCALE,Animals
+cid:1916,,GILL,Animals
+cid:598,,SHELL,Animals
+cid:1110,,SHARK,Animals
+cid:957,,WHALE,Animals
+cid:1910,,STINGRAY,Animals
+cid:1013,,FRESHWATER EEL,Animals
+cid:522,,WOLF,Animals
+cid:1386,,LION,Animals
+cid:1820,,BEAR,Animals
+cid:1312,,FOX,Animals
+cid:1936,,DEER,Animals
+cid:1350,,MONKEY,Animals
+cid:1290,,ELEPHANT,Animals
+cid:1871,,CAMEL,Animals
+cid:620,,INSECT,Animals
+cid:310,,HEAD LOUSE,Animals
+cid:267,,NIT,Animals
+cid:232,,FLEA,Animals
+cid:1974,,CENTIPEDE,Animals
+cid:1538,,SCORPION,Animals
+cid:1575,,COCKROACH,Animals
+cid:587,,ANT,Animals
+cid:843,,SPIDER,Animals
+cid:1065,,SPIDER WEB,Animals
+cid:665,,BEE,Animals
+cid:1931,,BEESWAX,Animals
+cid:88,,BEEHIVE,Animals
+cid:1517,,WASP,Animals
+cid:1504,,FLY (INSECT),Animals
+cid:95,,SANDFLY,Animals
+cid:1509,,MOSQUITO,Animals
+cid:1219,,WORM,Animals
+cid:730,,SNAKE,Animals
+cid:206,,FIREFLY,Animals
+cid:1791,,BUTTERFLY,Animals
+cid:607,,GRASSHOPPER,Animals
+cid:1543,,SNAIL,Animals
+cid:503,,FROG,Animals
+cid:632,,LIZARD,Animals
+cid:1857,,CROCODILE,Animals
+cid:112,,TURTLE,Animals
+cid:1480,,BODY,The body
+cid:763,,SKIN,The body
+cid:2259,,FLESH,The body
+cid:2648,,HAIR (HEAD),The body
+cid:678,,BEARD,The body
+cid:189,,HAIR (BODY),The body
+cid:36,,PUBIC HAIR,The body
+cid:576,,DANDRUFF,The body
+cid:946,,BLOOD,The body
+cid:525,,BLOOD VESSEL,The body
+cid:1394,,BONE,The body
+cid:801,,RIB,The body
+cid:1393,,HORN (ANATOMY),The body
+cid:1220,,TAIL,The body
+cid:1291,,BACK,The body
+cid:805,,SPINE,The body
+cid:1256,,HEAD,The body
+cid:1604,,TEMPLES,The body
+cid:1605,,SKULL,The body
+cid:1583,,BRAIN,The body
+cid:1560,,FACE,The body
+cid:123,,FOREHEAD,The body
+cid:798,,JAW,The body
+cid:1730,,CHEEK,The body
+cid:1510,,CHIN,The body
+cid:1248,,EYE,The body
+cid:1173,,EYEBROW,The body
+cid:17,,EYELID,The body
+cid:1540,,EYELASH,The body
+cid:1655,,BLINK,The body
+cid:1247,,EAR,The body
+cid:18,,EARLOBE,The body
+cid:32,,EARWAX,The body
+cid:1221,,NOSE,The body
+cid:1178,,NOSTRIL,The body
+cid:208,,NASAL MUCUS (SNOT),The body
+cid:674,,MOUTH,The body
+cid:73,,BEAK,The body
+cid:478,,LIP,The body
+cid:1205,,TONGUE,The body
+cid:1380,,TOOTH,The body
+cid:139,,GUMS,The body
+cid:1049,,MOLAR TOOTH,The body
+cid:1333,,NECK,The body
+cid:1347,,NAPE (OF NECK),The body
+cid:1346,,THROAT,The body
+cid:1482,,SHOULDER,The body
+cid:172,,SHOULDERBLADE,The body
+cid:1994,,COLLARBONE,The body
+cid:1673,,ARM,The body
+cid:1886,,ARMPIT,The body
+cid:981,,ELBOW,The body
+cid:799,,WRIST,The body
+cid:1277,,HAND,The body
+cid:1183,,PALM OF HAND,The body
+cid:1303,,FINGER,The body
+cid:1781,,THUMB,The body
+cid:1258,,FINGERNAIL,The body
+cid:72,,CLAW,The body
+cid:1297,,LEG,The body
+cid:471,,UPPER LEG (THIGH),The body
+cid:498,,CALF OF LEG,The body
+cid:1371,,KNEE,The body
+cid:1301,,FOOT,The body
+cid:803,,ANKLE,The body
+cid:980,,HEEL,The body
+cid:318,,FOOTPRINT,The body
+cid:1389,,TOE,The body
+cid:1257,,WING,The body
+cid:1201,,FEATHER,The body
+cid:1592,,CHEST,The body
+cid:1402,,BREAST,The body
+cid:796,,NIPPLE,The body
+cid:154,,UDDER,The body
+cid:1838,,NAVEL,The body
+cid:1223,,HEART,The body
+cid:688,,LUNG,The body
+cid:1224,,LIVER,The body
+cid:489,,KIDNEY,The body
+cid:1744,,SPLEEN,The body
+cid:819,,STOMACH,The body
+cid:1991,,INTESTINES,The body
+cid:1681,,WAIST,The body
+cid:1745,,HIP,The body
+cid:834,,BUTTOCKS,The body
+cid:804,,WOMB,The body
+cid:797,,TESTICLES,The body
+cid:1222,,PENIS,The body
+cid:1407,,BREATHE,The body
+cid:1028,,YAWN,The body
+cid:162,,HICCOUGH,The body
+cid:879,,COUGH,The body
+cid:1621,,SNEEZE,The body
+cid:126,,SWEAT (PERSPIRE),The body
+cid:1440,,SPIT,The body
+cid:1278,,VOMIT,The body
+cid:1403,,BITE,The body
+cid:319,,LICK,The body
+cid:268,,DRIBBLE,The body
+cid:1585,,SLEEP,The body
+cid:1983,,SNORE,The body
+cid:1920,,DREAM (SOMETHING),The body
+cid:1602,,WAKE UP,The body
+cid:1159,,FART,The body
+cid:592,,PISS,The body
+cid:676,,SHIT (DEFECATE),The body
+cid:549,,COPULATE,The body
+cid:52,,SHIVER,The body
+cid:138,,BATHE,The body
+cid:1152,,BEGET,The body
+cid:1090,,BE BORN,The body
+cid:1123,,PREGNANT,The body
+cid:1087,,CONCEIVE,The body
+cid:1422,,BE ALIVE,The body
+cid:1494,,DIE,The body
+cid:1904,,DROWN,The body
+cid:1417,,KILL,The body
+cid:767,,CORPSE,The body
+cid:1719,,BURY,The body
+cid:1773,,GRAVE,The body
+cid:785,,STRONG,The body
+cid:1601,,WEAK,The body
+cid:1364,,HEALTHY,The body
+cid:1847,,SICK,The body
+cid:1534,,FEVER,The body
+cid:1957,,GOITER,The body
+cid:102,,COMMON COLD (DISEASE),The body
+cid:1109,,WOUND,The body
+cid:1148,,BRUISE,The body
+cid:1903,,SWELLING,The body
+cid:148,,ITCH,The body
+cid:1584,,BLISTER,The body
+cid:793,,BOIL (OF SKIN),The body
+cid:1808,,PUS,The body
+cid:497,,SCAR,The body
+cid:499,,CURE,The body
+cid:597,,PHYSICIAN,The body
+cid:1372,,MEDICINE,The body
+cid:655,,POISON,The body
+cid:1757,,TIRED,The body
+cid:168,,REST,The body
+cid:1564,,LAZY,The body
+cid:1125,,BALD,The body
+cid:320,,LAME,The body
+cid:996,,DEAF,The body
+cid:1666,,MUTE,The body
+cid:1653,,BLIND,The body
+cid:1463,,DRUNK,The body
+cid:590,,NAKED,The body
+cid:1336,eat,EAT,Food and drink
+cid:256,eat,FOOD,Food and drink
+cid:269,eat,COOKED,Food and drink
+cid:1959,eat,RAW,Food and drink
+cid:178,eat,RIPE,Food and drink
+cid:1958,eat,UNRIPE,Food and drink
+cid:1728,eat,ROTTEN,Food and drink
+cid:1401,eat,DRINK,Food and drink
+cid:1533,eat,BE HUNGRY,Food and drink
+cid:199,eat,FAMINE,Food and drink
+cid:3474,eat,BE THIRSTY,Food and drink
+cid:1421,eat,SUCK,Food and drink
+cid:321,eat,CHEW,Food and drink
+cid:897,eat,SWALLOW,Food and drink
+cid:129,eat,CHOKE,Food and drink
+cid:1100,eat,COOK (SOMETHING),Food and drink
+cid:792,eat,BOIL (OF LIQUID),Food and drink
+cid:2146,eat,ROAST OR FRY,Food and drink
+cid:183,eat,BAKE,Food and drink
+cid:1143,eat,OVEN,Food and drink
+cid:1462,eat,POT,Food and drink
+cid:854,eat,KETTLE,Food and drink
+cid:31,eat,PAN,Food and drink
+cid:481,eat,DISH,Food and drink
+cid:480,eat,PLATE,Food and drink
+cid:1530,eat,BOWL,Food and drink
+cid:270,eat,JUG,Food and drink
+cid:476,eat,CUP,Food and drink
+cid:271,eat,SAUCER,Food and drink
+cid:1378,eat,SPOON,Food and drink
+cid:3210,eat,KNIFE (FOR EATING),Food and drink
+cid:1302,eat,FORK,Food and drink
+cid:272,eat,TONGS,Food and drink
+cid:1526,eat,MEAL,Food and drink
+cid:1322,eat,BREAKFAST,Food and drink
+cid:768,eat,LUNCH,Food and drink
+cid:1833,eat,DINNER (SUPPER),Food and drink
+cid:275,eat,PEEL,Food and drink
+cid:3448,eat,SIEVE OR STRAIN,Food and drink
+cid:1767,eat,SCRAPE,Food and drink
+cid:2017,eat,MIX,Food and drink
+cid:1368,eat,BREAD,Food and drink
+cid:273,eat,DOUGH,Food and drink
+cid:274,eat,KNEAD,Food and drink
+cid:1594,eat,FLOUR,Food and drink
+cid:1033,eat,GRIND,Food and drink
+cid:636,eat,MILL,Food and drink
+cid:224,eat,MORTAR,Food and drink
+cid:225,eat,PESTLE,Food and drink
+cid:634,eat,MEAT,Food and drink
+cid:1874,eat,SAUSAGE,Food and drink
+cid:1547,eat,SOUP,Food and drink
+cid:924,eat,VEGETABLES,Food and drink
+cid:832,eat,BEAN,Food and drink
+cid:593,eat,POTATO,Food and drink
+cid:1507,eat,FRUIT,Food and drink
+cid:1966,eat,BUNCH,Food and drink
+cid:322,eat,FIG,Food and drink
+cid:920,eat,GRAPE,Food and drink
+cid:191,eat,NUT,Food and drink
+cid:1154,eat,OLIVE,Food and drink
+cid:1484,eat,OIL (ORGANIC SUBSTANCE),Food and drink
+cid:323,eat,FAT (ORGANIC SUBSTANCE),Food and drink
+cid:1274,eat,SALT,Food and drink
+cid:1385,eat,PEPPER,Food and drink
+cid:919,eat,CHILI PEPPER,Food and drink
+cid:942,eat,HONEY,Food and drink
+cid:862,eat,SUGAR,Food and drink
+cid:635,eat,MILK,Food and drink
+cid:93,eat,DRAW MILK,Food and drink
+cid:1569,eat,CHEESE,Food and drink
+cid:1245,eat,BUTTER,Food and drink
+cid:731,eat,BEVERAGE,Food and drink
+cid:941,eat,MEAD,Food and drink
+cid:1524,eat,WINE,Food and drink
+cid:1639,eat,BEER,Food and drink
+cid:404,eat,ALCOHOL (FERMENTED DRINK),Food and drink
+cid:744,eat,EGG,Food and drink
+cid:1556,eat,YOLK,Food and drink
+cid:158,wear,PUT ON,Clothing and grooming
+cid:1895,wear,CLOTHES,Clothing and grooming
+cid:881,wear,TAILOR,Clothing and grooming
+cid:1616,wear,CLOTH,Clothing and grooming
+cid:964,wear,WOOL,Clothing and grooming
+cid:916,wear,LINEN,Clothing and grooming
+cid:1850,wear,COTTON,Clothing and grooming
+cid:1641,wear,SILK,Clothing and grooming
+cid:325,wear,FELT,Clothing and grooming
+cid:580,wear,FUR,Clothing and grooming
+cid:629,wear,LEATHER,Clothing and grooming
+cid:121,wear,SPIN,Clothing and grooming
+cid:277,wear,SPINDLE,Clothing and grooming
+cid:133,wear,WEAVE,Clothing and grooming
+cid:1787,wear,LOOM,Clothing and grooming
+cid:1457,wear,SEW,Clothing and grooming
+cid:1382,wear,NEEDLE (FOR SEWING),Clothing and grooming
+cid:278,wear,AWL,Clothing and grooming
+cid:1161,wear,THREAD,Clothing and grooming
+cid:157,wear,DYE,Clothing and grooming
+cid:326,wear,CLOAK,Clothing and grooming
+cid:327,wear,PONCHO,Clothing and grooming
+cid:1464,dwell,LADDER,The house
+cid:474,wear,DRESS,Clothing and grooming
+cid:603,wear,COAT,Clothing and grooming
+cid:1622,wear,SHIRT,Clothing and grooming
+cid:2012,wear,COLLAR,Clothing and grooming
+cid:1600,wear,SKIRT,Clothing and grooming
+cid:328,wear,GRASS-SKIRT,Clothing and grooming
+cid:809,wear,TROUSERS,Clothing and grooming
+cid:329,wear,STOCKING,Clothing and grooming
+cid:1381,wear,SHOE,Clothing and grooming
+cid:585,wear,BOOT,Clothing and grooming
+cid:875,wear,SHOEMAKER,Clothing and grooming
+cid:2130,wear,HEADGEAR,Clothing and grooming
+cid:772,wear,BELT,Clothing and grooming
+cid:867,wear,GLOVE,Clothing and grooming
+cid:1151,wear,VEIL,Clothing and grooming
+cid:1851,wear,POCKET,Clothing and grooming
+cid:757,wear,BUTTON,Clothing and grooming
+cid:64,wear,PIN,Clothing and grooming
+cid:917,wear,ORNAMENT,Clothing and grooming
+cid:1029,wear,JEWEL,Clothing and grooming
+cid:1374,wear,RING,Clothing and grooming
+cid:1754,wear,BRACELET,Clothing and grooming
+cid:1961,wear,NECKLACE,Clothing and grooming
+cid:1860,wear,BEAD,Clothing and grooming
+cid:770,wear,EARRING,Clothing and grooming
+cid:3457,wear,HEADBAND OR HEADDRESS,Clothing and grooming
+cid:68,wear,TATTOO,Clothing and grooming
+cid:332,wear,RAG,Clothing and grooming
+cid:1021,wear,TOWEL,Clothing and grooming
+cid:1475,wear,COMB,Clothing and grooming
+cid:1821,wear,BRUSH,Clothing and grooming
+cid:1043,wear,BRAID,Clothing and grooming
+cid:151,wear,RAZOR,Clothing and grooming
+cid:1926,wear,OINTMENT,Clothing and grooming
+cid:788,wear,SOAP,Clothing and grooming
+cid:1171,wear,MIRROR,Clothing and grooming
+cid:363,dwell,"DWELL (LIVE, RESIDE)",The house
+cid:1252,dwell,HOUSE,The house
+cid:1678,dwell,HUT,The house
+cid:403,dwell,GARDEN-HOUSE,The house
+cid:1316,dwell,TENT,The house
+cid:736,dwell,YARD,The house
+cid:408,dwell,MEN'S HOUSE,The house
+cid:334,dwell,COOKHOUSE,The house
+cid:335,dwell,MEETING HOUSE,The house
+cid:1450,dwell,ROOM,The house
+cid:1567,dwell,DOOR,The house
+cid:80,dwell,DOORPOST,The house
+cid:1596,dwell,LOCK,The house
+cid:1012,dwell,LATCH,The house
+cid:1472,dwell,KEY,The house
+cid:1375,dwell,WINDOW,The house
+cid:1632,dwell,FLOOR,The house
+cid:933,dwell,WALL (OF HOUSE),The house
+cid:185,dwell,FIREPLACE,The house
+cid:859,dwell,STOVE,The house
+cid:1305,dwell,CHIMNEY,The house
+cid:1663,dwell,BED,The house
+cid:1044,dwell,PILLOW,The house
+cid:806,dwell,BLANKET,The house
+cid:1476,dwell,CHAIR,The house
+cid:1775,dwell,TABLE,The house
+cid:2131,dwell,TORCH OR LAMP,The house
+cid:1273,dwell,CANDLE,The house
+cid:745,dwell,SHELF,The house
+cid:205,dwell,TROUGH,The house
+cid:769,dwell,ROOF,The house
+cid:279,dwell,THATCH,The house
+cid:280,dwell,RIDGEPOLE,The house
+cid:829,dwell,RAFTER,The house
+cid:1132,dwell,BEAM,The house
+cid:281,dwell,POST,The house
+cid:1227,dwell,BOARD,The house
+cid:876,dwell,ARCH,The house
+cid:877,dwell,MASON,The house
+cid:1006,dwell,BRICK,The house
+cid:1731,dwell,MORTAR BINDER,The house
+cid:901,dwell,ADOBE,The house
+cid:979,,FARMER,Agriculture and vegetation
+cid:212,,FIELD,Agriculture and vegetation
+cid:586,,GARDEN,Agriculture and vegetation
+cid:1541,,CULTIVATE,Agriculture and vegetation
+cid:1690,,FENCE,Agriculture and vegetation
+cid:2002,,DITCH,Agriculture and vegetation
+cid:1921,,PLOUGH,Agriculture and vegetation
+cid:1794,,FURROW,Agriculture and vegetation
+cid:1418,,DIG,Agriculture and vegetation
+cid:1176,,SPADE,Agriculture and vegetation
+cid:1901,,SHOVEL,Agriculture and vegetation
+cid:284,,HOE,Agriculture and vegetation
+cid:337,,PITCHFORK,Agriculture and vegetation
+cid:338,,RAKE,Agriculture and vegetation
+cid:748,,SOW SEEDS,Agriculture and vegetation
+cid:714,,SEED,Agriculture and vegetation
+cid:190,,MOW,Agriculture and vegetation
+cid:2132,,SICKLE OR SCYTHE,Agriculture and vegetation
+cid:285,,THRESH,Agriculture and vegetation
+cid:223,,THRESHING-FLOOR,Agriculture and vegetation
+cid:3541,,HARVEST OR HARVEST SEASON,Agriculture and vegetation
+cid:605,,GRAIN,Agriculture and vegetation
+cid:1077,,WHEAT,Agriculture and vegetation
+cid:932,,BARLEY,Agriculture and vegetation
+cid:23,,RYE,Agriculture and vegetation
+cid:60,,OAT,Agriculture and vegetation
+cid:506,,MAIZE,Agriculture and vegetation
+cid:926,,RICE,Agriculture and vegetation
+cid:606,,GRASS,Agriculture and vegetation
+cid:342,,HAY,Agriculture and vegetation
+cid:653,,PLANT (VEGETATION),Agriculture and vegetation
+cid:1486,,PLANT (SOMETHING),Agriculture and vegetation
+cid:670,,ROOT,Agriculture and vegetation
+cid:3223,,BRANCH OR TWIG,Agriculture and vegetation
+cid:628,,LEAF,Agriculture and vegetation
+cid:239,,FLOWER,Agriculture and vegetation
+cid:906,,TREE,Agriculture and vegetation
+cid:644,,OAK,Agriculture and vegetation
+cid:1950,,BEECH,Agriculture and vegetation
+cid:1855,,BIRCH,Agriculture and vegetation
+cid:1740,,PINE,Agriculture and vegetation
+cid:1915,,FIR,Agriculture and vegetation
+cid:968,,ACORN,Agriculture and vegetation
+cid:343,,VINE,Agriculture and vegetation
+cid:974,,TOBACCO,Agriculture and vegetation
+cid:1689,,SMOKE (INHALE),Agriculture and vegetation
+cid:1124,,PIPE,Agriculture and vegetation
+cid:241,,TREE STUMP,Agriculture and vegetation
+cid:344,,TREE TRUNK,Agriculture and vegetation
+cid:409,,FORKED BRANCH,Agriculture and vegetation
+cid:1204,,BARK,Agriculture and vegetation
+cid:345,,SAP,Agriculture and vegetation
+cid:1181,,PALM TREE,Agriculture and vegetation
+cid:970,,COCONUT,Agriculture and vegetation
+cid:1126,,CITRUS FRUIT,Agriculture and vegetation
+cid:868,,BANANA,Agriculture and vegetation
+cid:346,,BANYAN,Agriculture and vegetation
+cid:159,,SWEET POTATO,Agriculture and vegetation
+cid:410,,YAM,Agriculture and vegetation
+cid:925,,CASSAVA,Agriculture and vegetation
+cid:411,,GOURD,Agriculture and vegetation
+cid:864,,PUMPKIN,Agriculture and vegetation
+cid:1927,,BAMBOO,Agriculture and vegetation
+cid:146,,SUGAR CANE,Agriculture and vegetation
+cid:348,,FISH POISON,Agriculture and vegetation
+cid:33,,NETTLE,Agriculture and vegetation
+cid:641,,MUSHROOM,Agriculture and vegetation
+cid:813,,DO,Basic actions and technology
+cid:984,,WORK (LABOUR),Basic actions and technology
+cid:2004,,BEND,Basic actions and technology
+cid:1470,,FOLD,Basic actions and technology
+cid:1917,,TIE,Basic actions and technology
+cid:352,,UNTIE,Basic actions and technology
+cid:1627,,CHAIN,Basic actions and technology
+cid:1218,,ROPE,Basic actions and technology
+cid:760,,KNOT,Basic actions and technology
+cid:2133,,STRIKE OR BEAT,Basic actions and technology
+cid:354,,POUND,Basic actions and technology
+cid:1432,,CUT,Basic actions and technology
+cid:355,,CUT DOWN,Basic actions and technology
+cid:155,,CHOP,Basic actions and technology
+cid:3189,,STAB TO DEATH,Basic actions and technology
+cid:1352,,KNIFE,Basic actions and technology
+cid:356,,SHEARS,Basic actions and technology
+cid:677,,AXE,Basic actions and technology
+cid:290,,ADZE,Basic actions and technology
+cid:680,,BREAK (DESTROY OR GET DESTROYED),Basic actions and technology
+cid:3190,,BROKEN (NOT WORKING),Basic actions and technology
+cid:1437,,SPLIT,Basic actions and technology
+cid:1735,,TEAR (SHRED),Basic actions and technology
+cid:1002,,STATUE,Basic actions and technology
+cid:291,,PULL OFF (SKIN),Basic actions and technology
+cid:1449,,RUB,Basic actions and technology
+cid:214,,STRETCH,Basic actions and technology
+cid:1455,,PULL,Basic actions and technology
+cid:38,,SPREAD OUT,Basic actions and technology
+cid:357,,HANG UP,Basic actions and technology
+cid:1913,,PRESS,Basic actions and technology
+cid:1414,,SQUEEZE,Basic actions and technology
+cid:1487,,POUR,Basic actions and technology
+cid:1453,,WASH,Basic actions and technology
+cid:230,,SWEEP,Basic actions and technology
+cid:245,,BROOM,Basic actions and technology
+cid:1361,,TOOL,Basic actions and technology
+cid:1042,,CARPENTER,Basic actions and technology
+cid:1840,,BUILD,Basic actions and technology
+cid:1501,,BORE,Basic actions and technology
+cid:46,,HOLLOW OUT,Basic actions and technology
+cid:1948,,SAW,Basic actions and technology
+cid:1481,,HAMMER,Basic actions and technology
+cid:502,,NAIL (TOOL),Basic actions and technology
+cid:1069,,GLUE,Basic actions and technology
+cid:1001,,BLACKSMITH,Basic actions and technology
+cid:288,,FORGE,Basic actions and technology
+cid:1648,,ANVIL,Basic actions and technology
+cid:211,,CAST,Basic actions and technology
+cid:1369,,GOLD,Basic actions and technology
+cid:759,,SILVER,Basic actions and technology
+cid:1825,,COPPER,Basic actions and technology
+cid:621,,IRON,Basic actions and technology
+cid:627,,LEAD (CHEMICAL ELEMENT),Basic actions and technology
+cid:3217,,TIN OR TINPLATE,Basic actions and technology
+cid:359,,POTTER,Basic actions and technology
+cid:289,,MOLD,Basic actions and technology
+cid:1399,,CLAY,Basic actions and technology
+cid:604,,GLASS,Basic actions and technology
+cid:3294,,BRAID (VERB) OR WEAVE (BASKET),Basic actions and technology
+cid:1539,,BASKET,Basic actions and technology
+cid:195,,MAT,Basic actions and technology
+cid:292,,RUG,Basic actions and technology
+cid:293,,NETBAG,Basic actions and technology
+cid:1971,,FAN (OBJECT),Basic actions and technology
+cid:360,,FAN (ACTION),Basic actions and technology
+cid:228,,CARVE,Basic actions and technology
+cid:914,,SCULPTOR,Basic actions and technology
+wold:1-99901,,the beach,The physical world
+cid:1979,,CHISEL,Basic actions and technology
+cid:647,,PAINT (PIGMENTS),Basic actions and technology
+cid:2001,,PAINTING,Basic actions and technology
+cid:765,,MOVE,Motion
+wold:10-12,,to turn,Motion
+cid:1444,,TURN AROUND,Motion
+cid:1113,,WRAP,Motion
+cid:827,,ROLL,Motion
+cid:2866,,DROP (SOMETHING),Motion
+cid:3199,,TWIST (AROUND),Motion
+cid:568,,RISE (MOVE UPWARDS),Motion
+cid:501,,LIFT,Motion
+cid:1280,,FALL,Motion
+cid:2253,,DRIP (EMIT LIQUID),Motion
+cid:1456,,THROW,Motion
+cid:702,,CATCH,Motion
+cid:1909,,SHAKE,Motion
+cid:2003,,FLOW,Motion
+cid:1088,,SINK (DESCEND),Motion
+cid:1574,,FLOAT,Motion
+cid:1439,,SWIM,Motion
+cid:119,,DIVE,Motion
+cid:365,,SPLASH,Motion
+cid:787,,SAIL,Motion
+cid:1441,,FLY (MOVE THROUGH AIR),Motion
+cid:175,,BLOW (OF WIND),Motion
+cid:3456,,CRAWL OR CREEP,Motion
+cid:66,,KNEEL,Motion
+cid:296,,CROUCH,Motion
+cid:1324,,SLIP,Motion
+cid:1829,,JUMP,Motion
+cid:1135,,KICK,Motion
+cid:1879,,DANCE,Motion
+cid:1443,,WALK,Motion
+cid:366,,LIMP,Motion
+cid:1519,,RUN,Motion
+cid:695,,GO,Motion
+cid:705,,GO UP (ASCEND),Motion
+cid:1102,,CLIMB,Motion
+cid:2014,,GO DOWN (DESCEND),Motion
+cid:1107,,GO OUT,Motion
+cid:1446,,COME,Motion
+cid:581,,COME BACK,Motion
+cid:1752,,LEAVE,Motion
+cid:485,,DISAPPEAR,Motion
+cid:956,,FLEE,Motion
+cid:1085,,FOLLOW,Motion
+cid:1047,,PURSUE,Motion
+cid:1387,,ARRIVE,Motion
+cid:1778,,APPROACH,Motion
+cid:749,,ENTER,Motion
+cid:700,,CARRY,Motion
+cid:412,,CARRY IN HAND,Motion
+cid:413,,CARRY ON SHOULDER,Motion
+cid:414,,CARRY ON HEAD,Motion
+cid:415,,CARRY UNDER ARM,Motion
+cid:692,,BRING,Motion
+cid:1127,,SEND,Motion
+cid:43,,LEAD (GUIDE),Motion
+cid:741,,DRIVE,Motion
+cid:367,,RIDE,Motion
+cid:1452,,PUSH,Motion
+cid:667,,ROAD,Motion
+cid:2252,,PATH,Motion
+cid:1011,,BRIDGE,Motion
+cid:122,,CART,Motion
+cid:710,,WHEEL,Motion
+cid:1769,,AXLE,Motion
+cid:14,,YOKE,Motion
+cid:740,,SHIP,Motion
+cid:1844,,BOAT,Motion
+cid:1970,,CANOE,Motion
+cid:416,,OUTRIGGER,Motion
+cid:1664,,RAFT,Motion
+cid:3137,,OAR,Motion
+cid:234,,PADDLE,Motion
+cid:1849,,ROW,Motion
+cid:108,,RUDDER,Motion
+cid:184,,MAST,Motion
+cid:786,,SAILCLOTH,Motion
+cid:1870,,ANCHOR,Motion
+cid:610,,PORT,Motion
+cid:1922,,LAND (DESCEND),Motion
+cid:773,,HAVE,Possession
+cid:684,,OWN,Possession
+cid:1749,,TAKE,Possession
+cid:855,,SEIZE,Possession
+cid:1448,,HOLD,Possession
+cid:694,,GET,Possession
+cid:1477,,KEEP,Possession
+cid:738,,THING,Possession
+cid:1447,,GIVE,Possession
+cid:85,,GIVE BACK,Possession
+cid:1997,,PRESERVE,Possession
+wold:1-99903,,the coal,The physical world
+cid:2008,,RESCUE,Possession
+cid:681,,DESTROY,Possession
+cid:44,,INJURE,Possession
+cid:1468,,LOOK FOR,Possession
+cid:719,,FIND,Possession
+cid:3072,,MISPLACE,Possession
+cid:1095,,LET GO OR SET FREE,Possession
+cid:1559,,MONEY,Possession
+cid:1867,,COIN,Possession
+cid:712,,RICH,Possession
+cid:1674,,POOR,Possession
+cid:1934,,BEGGAR,Possession
+cid:1774,,STINGY,Possession
+cid:582,,LEND,Possession
+cid:1823,,BORROW,Possession
+cid:369,,OWE,Possession
+cid:1914,,DEBT,Possession
+cid:718,,PAY,Possession
+cid:1081,,BILL,Possession
+cid:873,,TAX,Possession
+cid:856,,HIRE,Possession
+cid:1122,,WAGES,Possession
+cid:733,,EARN,Possession
+cid:1869,,BUY,Possession
+cid:1571,,SELL,Possession
+cid:2135,,TRADE OR BARTER,Possession
+cid:1082,,MERCHANT,Possession
+cid:633,,MARKET,Possession
+cid:752,,STORE,Possession
+cid:657,,PRICE,Possession
+cid:1426,,EXPENSIVE,Possession
+cid:1887,,CHEAP,Possession
+cid:884,,SHARE,Possession
+cid:1098,,WEIGH,Possession
+cid:1685,,AFTER,Spatial relations
+cid:1686,,BEHIND,Spatial relations
+cid:1816,,BESIDE,Spatial relations
+cid:1326,,DOWN,Spatial relations
+cid:1882,,BEFORE,Spatial relations
+cid:1883,,IN FRONT OF,Spatial relations
+cid:1606,,INSIDE,Spatial relations
+cid:762,,OUTSIDE,Spatial relations
+cid:1485,,BELOW OR UNDER,Spatial relations
+cid:1591,,UP,Spatial relations
+cid:723,,PLACE (POSITION),Spatial relations
+wold:1-99904,,the constellation,The physical world
+cid:998,,PUT,Spatial relations
+cid:1416,,SIT,Spatial relations
+cid:215,,LIE DOWN,Spatial relations
+cid:1442,,STAND,Spatial relations
+cid:987,,REMAIN,Spatial relations
+cid:838,,REMAINS,Spatial relations
+cid:7,,GATHER,Spatial relations
+cid:371,,PICK UP,Spatial relations
+cid:1576,,PILE UP,Spatial relations
+cid:1743,,JOIN,Spatial relations
+cid:1359,,SEPARATE,Spatial relations
+cid:1119,,DIVIDE,Spatial relations
+cid:1156,,OPEN,Spatial relations
+cid:1046,,SHUT,Spatial relations
+cid:761,,COVER,Spatial relations
+cid:602,,HIDE (CONCEAL),Spatial relations
+cid:1265,,HIGH,Spatial relations
+cid:721,,LOW,Spatial relations
+cid:1753,,TOP,Spatial relations
+cid:690,,BOTTOM,Spatial relations
+cid:742,,END (OF SPACE),Spatial relations
+cid:372,,POINTED,Spatial relations
+cid:863,,EDGE,Spatial relations
+cid:682,,SIDE,Spatial relations
+cid:1093,,MIDDLE,Spatial relations
+cid:1019,,RIGHT,Spatial relations
+cid:244,,LEFT,Spatial relations
+cid:1942,,NEAR,Spatial relations
+cid:1406,,FAR,Spatial relations
+cid:1877,,EAST,Spatial relations
+cid:1817,,WEST,Spatial relations
+cid:1598,,NORTH,Spatial relations
+cid:1595,,SOUTH,Spatial relations
+cid:479,,GROW,Spatial relations
+cid:1506,,MEASURE,Spatial relations
+cid:81,,FATHOM,Spatial relations
+cid:1202,,BIG,Spatial relations
+cid:1246,,SMALL,Spatial relations
+cid:1203,,LONG,Spatial relations
+cid:711,,TALL,Spatial relations
+cid:1645,,SHORT,Spatial relations
+cid:1243,,WIDE,Spatial relations
+cid:1267,,NARROW,Spatial relations
+cid:1244,,THICK,Spatial relations
+cid:2249,,THIN (OF SHAPE OF OBJECT),Spatial relations
+cid:1593,,DEEP,Spatial relations
+cid:193,,SHALLOW,Spatial relations
+cid:1633,,FLAT,Spatial relations
+cid:1404,,STRAIGHT,Spatial relations
+cid:297,,CROOKED,Spatial relations
+cid:1071,,HOOK,Spatial relations
+cid:192,,CORNER,Spatial relations
+cid:1367,,CROSS,Spatial relations
+cid:850,,SQUARE,Spatial relations
+cid:1395,,ROUND,Spatial relations
+cid:1467,,CIRCLE,Spatial relations
+cid:1845,,BALL,Spatial relations
+cid:1048,,LINE,Spatial relations
+cid:1667,,HOLE,Spatial relations
+cid:1558,,SIMILAR,Spatial relations
+cid:1264,,CHANGE,Spatial relations
+cid:1294,,ZERO,Quantity
+cid:1493,,ONE,Quantity
+cid:1498,,TWO,Quantity
+cid:492,,THREE,Quantity
+cid:1500,,FOUR,Quantity
+cid:493,,FIVE,Quantity
+cid:1703,,SIX,Quantity
+cid:1704,,SEVEN,Quantity
+cid:1705,,EIGHT,Quantity
+cid:1483,,NINE,Quantity
+cid:1515,,TEN,Quantity
+cid:1706,,ELEVEN,Quantity
+cid:1707,,TWELVE,Quantity
+cid:1709,,FIFTEEN,Quantity
+cid:1710,,TWENTY,Quantity
+cid:1634,,HUNDRED,Quantity
+cid:1843,,THOUSAND,Quantity
+cid:1420,,COUNT,Quantity
+cid:98,,ALL,Quantity
+cid:1198,,MANY,Quantity
+cid:1992,,MORE,Quantity
+cid:1242,,FEW,Quantity
+cid:1881,,ENOUGH,Quantity
+cid:1241,,SOME,Quantity
+cid:2023,,CROWD,Quantity
+cid:1429,,FULL,Quantity
+cid:1624,,EMPTY,Quantity
+cid:779,,PART,Quantity
+cid:816,,HALF,Quantity
+cid:1580,,ONLY,Quantity
+cid:728,,FIRST,Quantity
+cid:1529,,LAST (FINAL),Quantity
+cid:1384,,SECOND,Quantity
+cid:1888,,PAIR,Quantity
+cid:1546,,TWICE,Quantity
+cid:1859,,THIRD,Quantity
+cid:417,,THREE TIMES,Quantity
+cid:892,,TIME,Time
+cid:1789,,AGE,Time
+cid:1231,,NEW,Time
+cid:1207,,YOUNG,Time
+cid:1229,,OLD,Time
+cid:672,,EARLY,Time
+cid:477,,LATE,Time
+cid:1376,,NOW,Time
+cid:1963,,IMMEDIATELY,Time
+cid:1631,,FAST,Time
+cid:701,,SLOW,Time
+cid:754,,HURRY,Time
+cid:425,,BE LATE,Time
+cid:1806,,BEGIN,Time
+cid:1186,,LAST (ENDURE),Time
+cid:743,,END (OF TIME),Time
+cid:1766,,FINISH,Time
+cid:1928,,CEASE,Time
+cid:790,,READY,Time
+cid:1676,,ALWAYS,Time
+cid:1852,,OFTEN,Time
+cid:1544,,SOMETIMES,Time
+cid:703,,SOON,Time
+cid:418,,FOR A LONG TIME,Time
+cid:1656,,NEVER,Time
+cid:204,,AGAIN,Time
+cid:1260,,DAY (24 HOURS),Time
+cid:1233,,NIGHT,Time
+cid:729,,DAWN,Time
+cid:1339,,MORNING,Time
+cid:12,,MIDDAY,Time
+cid:1807,,AFTERNOON,Time
+cid:1629,,EVENING,Time
+cid:1283,,TODAY,Time
+cid:1329,,TOMORROW,Time
+cid:1179,,DAY AFTER TOMORROW,Time
+cid:1174,,YESTERDAY,Time
+cid:1180,,DAY BEFORE YESTERDAY,Time
+cid:1353,,HOUR,Time
+cid:1323,,CLOCK,Time
+cid:1469,,WEEK,Time
+cid:1699,,SUNDAY,Time
+cid:1697,,MONDAY,Time
+cid:1695,,TUESDAY,Time
+cid:1694,,WEDNESDAY,Time
+cid:1693,,THURSDAY,Time
+cid:1692,,FRIDAY,Time
+cid:1700,,SATURDAY,Time
+cid:1370,,MONTH,Time
+cid:1226,,YEAR,Time
+cid:1471,,WINTER,Time
+cid:1537,,SPRINGTIME,Time
+cid:1342,,SUMMER,Time
+cid:1276,,AUTUMN,Time
+cid:691,,SEASON,Time
+cid:1587,,SMELL (STINK),Sense perception
+cid:380,,WRINKLED,Sense perception
+cid:375,,SNIFF,Sense perception
+cid:1586,,SMELL (PERCEIVE),Sense perception
+cid:376,,FRAGRANT,Sense perception
+cid:42,,STINKING,Sense perception
+cid:21,,TASTE (SOMETHING),Sense perception
+cid:717,,SWEET,Sense perception
+cid:1091,,SALTY,Sense perception
+cid:887,,BITTER,Sense perception
+cid:1906,,SOUR,Sense perception
+cid:70,,BRACKISH,Sense perception
+cid:1408,,HEAR,Sense perception
+cid:1608,,LISTEN,Sense perception
+cid:1811,,SOUND OR NOISE,Sense perception
+cid:377,,LOUD,Sense perception
+cid:1314,,QUIET,Sense perception
+cid:1409,,SEE,Sense perception
+cid:1819,,LOOK,Sense perception
+cid:1039,,SHOW,Sense perception
+cid:708,,SHINE,Sense perception
+cid:679,,BRIGHT,Sense perception
+cid:1613,,COLOR,Sense perception
+cid:250,,LIGHT (COLOR),Sense perception
+cid:706,,DARK,Sense perception
+cid:1335,,WHITE,Sense perception
+cid:163,,BLACK,Sense perception
+cid:156,,RED,Sense perception
+cid:837,,BLUE,Sense perception
+cid:1425,,GREEN,Sense perception
+cid:1424,,YELLOW,Sense perception
+cid:1892,,TOUCH,Sense perception
+cid:378,,PINCH,Sense perception
+cid:1079,,FEEL,Sense perception
+cid:1884,,HARD,Sense perception
+cid:1856,,SOFT,Sense perception
+cid:1923,,ROUGH,Sense perception
+cid:1234,,SMOOTH,Sense perception
+cid:1396,,SHARP,Sense perception
+cid:379,,BLUNT,Sense perception
+cid:1210,,HEAVY,Sense perception
+cid:1052,,LIGHT (WEIGHT),Sense perception
+cid:1726,,WET,Sense perception
+cid:1398,,DRY,Sense perception
+cid:1286,,HOT,Sense perception
+cid:1232,,WARM,Sense perception
+cid:1287,,COLD,Sense perception
+cid:704,,CLEAN,Sense perception
+cid:1230,,DIRTY,Sense perception
+cid:811,love,SOUL,Emotions and values
+cid:1572,love,SURPRISED,Emotions and values
+cid:720,love,GOOD LUCK,Emotions and values
+cid:56,love,BAD LUCK,Emotions and values
+cid:1495,love,HAPPY,Emotions and values
+cid:1355,love,LAUGH,Emotions and values
+cid:1451,love,SMILE,Emotions and values
+cid:1413,love,PLAY,Emotions and values
+cid:923,love,LOVE,Emotions and values
+cid:578,love,KISS,Emotions and values
+cid:928,love,EMBRACE,Emotions and values
+cid:1783,love,PAIN,Emotions and values
+cid:1668,love,GRIEF,Emotions and values
+cid:1000,love,ANXIETY,Emotions and values
+cid:1875,love,REGRET,Emotions and values
+cid:1141,love,PITY,Emotions and values
+cid:1839,love,CRY,Emotions and values
+cid:1651,love,TEAR (OF EYE),Emotions and values
+cid:716,love,GROAN,Emotions and values
+cid:1607,love,HATE,Emotions and values
+cid:82,love,ANGER,Emotions and values
+cid:40,love,ENVY,Emotions and values
+cid:1776,love,SHAME,Emotions and values
+cid:174,love,PROUD,Emotions and values
+cid:1779,love,DARE,Emotions and values
+cid:3,love,BRAVE,Emotions and values
+cid:781,love,FEAR (FRIGHT),Emotions and values
+cid:1810,love,DANGER,Emotions and values
+cid:1784,love,WANT,Emotions and values
+cid:1750,love,CHOOSE,Emotions and values
+cid:3212,love,HOPE (SOMETHING),Emotions and values
+cid:100,love,FAITHFUL,Emotions and values
+cid:1657,love,TRUE,Emotions and values
+cid:601,love,LIE (MISLEAD),Emotions and values
+cid:13,love,DECEIT,Emotions and values
+cid:1528,love,FORGIVE,Emotions and values
+cid:1035,love,GOOD,Emotions and values
+cid:1292,love,BAD,Emotions and values
+cid:1725,love,CORRECT (RIGHT),Emotions and values
+cid:1390,love,WRONG,Emotions and values
+cid:134,love,FAULT,Emotions and values
+cid:1293,love,MISTAKE,Emotions and values
+cid:381,love,BLAME,Emotions and values
+cid:1687,love,PRAISE,Emotions and values
+cid:1427,love,BEAUTIFUL,Emotions and values
+cid:1548,love,UGLY,Emotions and values
+cid:2018,love,GREEDY,Emotions and values
+cid:1310,love,CLEVER,Emotions and values
+cid:1562,,MIND,Cognition
+cid:1415,,THINK (REFLECT),Cognition
+cid:1513,,THINK (BELIEVE),Cognition
+cid:1890,,BELIEVE,Cognition
+cid:1536,,UNDERSTAND,Cognition
+cid:1410,,KNOW (SOMETHING),Cognition
+cid:1932,,GUESS,Cognition
+cid:117,,IMITATE,Cognition
+cid:1521,,SEEM,Cognition
+cid:1609,,IDEA,Cognition
+cid:698,,WISE,Cognition
+cid:1518,,STUPID,Cognition
+cid:1899,,MAD,Cognition
+cid:504,,LEARN,Cognition
+cid:1929,,STUDY,Cognition
+cid:709,,TEACH,Cognition
+cid:753,,PUPIL (STUDENT),Cognition
+cid:1038,,TEACHER,Cognition
+cid:673,,SCHOOL,Cognition
+cid:707,,REMEMBER,Cognition
+cid:1523,,FORGET,Cognition
+cid:989,,CLEAR,Cognition
+cid:1764,,OBSCURE,Cognition
+cid:1121,,SECRET,Cognition
+cid:509,,CERTAIN,Cognition
+cid:1626,,EXPLAIN,Cognition
+cid:1162,,INTENTION,Cognition
+cid:860,,CAUSE,Cognition
+cid:1308,,DOUBT,Cognition
+cid:1841,,SUSPECT,Cognition
+cid:1902,,BETRAY,Cognition
+cid:643,,NEED (NOUN),Cognition
+cid:686,,EASY,Cognition
+cid:584,,DIFFICULT,Cognition
+cid:1812,,TRY,Cognition
+cid:488,,MANNER,Cognition
+cid:1577,,AND,Cognition
+cid:1157,,BECAUSE,Cognition
+cid:1459,,IF,Cognition
+cid:1014,,OR,Cognition
+cid:1268,,YES,Cognition
+cid:1269,,NO,Cognition
+cid:1239,,HOW,Cognition
+cid:3450,,HOW MANY PIECES,Cognition
+cid:531,,HOW MUCH,Cognition
+cid:1236,,WHAT,Cognition
+cid:1238,,WHEN,Cognition
+cid:1237,,WHERE,Cognition
+cid:727,,WHICH,Cognition
+cid:1235,,WHO,Cognition
+cid:1270,,WHY,Cognition
+cid:1363,,VOICE,Speech and language
+cid:1261,,SING,Speech and language
+cid:715,,SHOUT,Speech and language
+cid:55,,WHISPER,Speech and language
+cid:128,,MUMBLE,Speech and language
+cid:1025,,WHISTLE,Speech and language
+cid:298,,SHRIEK,Speech and language
+cid:526,,HOWL,Speech and language
+cid:1623,,SPEAK,Speech and language
+cid:1866,,STUTTER,Speech and language
+cid:1458,,SAY,Speech and language
+cid:1711,,TELL,Speech and language
+cid:1115,,SPEECH,Speech and language
+cid:48,,BE SILENT,Speech and language
+cid:1307,,LANGUAGE,Speech and language
+cid:1599,,WORD,Speech and language
+cid:1405,,NAME,Speech and language
+cid:1309,,ASK (INQUIRE),Speech and language
+cid:1275,,ANSWER,Speech and language
+cid:2022,,ADMIT,Speech and language
+cid:755,,DENY,Speech and language
+cid:1828,,ASK (REQUEST),Speech and language
+cid:1675,,PROMISE,Speech and language
+cid:49,,REFUSE,Speech and language
+cid:83,,FORBID,Speech and language
+cid:299,,SCOLD,Speech and language
+cid:1084,,CALL,Speech and language
+cid:180,,CALL BY NAME,Speech and language
+cid:9,,ANNOUNCE,Speech and language
+cid:1192,,THREATEN,Speech and language
+cid:101,,BOAST,Speech and language
+cid:1672,,WRITE,Speech and language
+cid:724,,READ,Speech and language
+cid:648,,PAPER,Speech and language
+cid:794,,PEN,Speech and language
+cid:963,,BOOK,Speech and language
+cid:1045,,POET,Speech and language
+cid:777,,FLUTE,Speech and language
+cid:908,,DRUM,Speech and language
+cid:2136,,BRASS INSTRUMENT (HORN OR TRUMPET),Speech and language
+cid:300,,RATTLE,Speech and language
+cid:1300,,COUNTRY,Social and political relations
+cid:89,,NATIVE COUNTRY,Social and political relations
+cid:1391,,TOWN,Social and political relations
+cid:930,,VILLAGE,Social and political relations
+cid:1010,,BOUNDARY,Social and political relations
+cid:789,,PEOPLE,Social and political relations
+cid:302,,CLAN,Social and political relations
+cid:301,,CHIEFTAIN,Social and political relations
+cid:1296,,WALKING STICK,Social and political relations
+cid:1846,,RULE,Social and political relations
+cid:1508,,KING,Social and political relations
+cid:1306,,QUEEN,Social and political relations
+cid:482,,NOBLE,Social and political relations
+cid:1032,,CITIZEN,Social and political relations
+cid:383,,MASTER,Social and political relations
+cid:812,,SLAVE,Social and political relations
+cid:255,,SERVANT,Social and political relations
+cid:384,,FREEMAN,Social and political relations
+cid:1998,,COMMAND,Social and political relations
+cid:1635,,OBEY,Social and political relations
+cid:1003,,PERMIT,Social and political relations
+cid:1325,,FRIEND,Social and political relations
+cid:1358,,ENEMY,Social and political relations
+cid:1332,,NEIGHBOUR,Social and political relations
+cid:791,,STRANGER,Social and political relations
+cid:1782,,GUEST,Social and political relations
+cid:1545,,HOST,Social and political relations
+cid:1897,,HELP,Social and political relations
+cid:1550,,PREVENT,Social and political relations
+cid:1747,,CUSTOM,Social and political relations
+cid:1848,,QUARREL,Social and political relations
+cid:2024,,PLOT,Social and political relations
+cid:1831,,MEET,Social and political relations
+cid:1610,,PROSTITUTE,Social and political relations
+cid:1423,,FIGHT,Warfare and hunting
+cid:579,,BATTLE,Warfare and hunting
+cid:1338,,PEACE,Warfare and hunting
+cid:1561,,ARMY,Warfare and hunting
+cid:1941,,SOLDIER,Warfare and hunting
+cid:951,,WEAPONS,Warfare and hunting
+cid:1763,,CLUB,Warfare and hunting
+cid:386,,BATTLE-AXE,Warfare and hunting
+cid:387,,SLING,Warfare and hunting
+cid:994,,BOW,Warfare and hunting
+cid:977,,ARROW,Warfare and hunting
+cid:945,,SPEAR,Warfare and hunting
+cid:1535,,SWORD,Warfare and hunting
+cid:1566,,GUN,Warfare and hunting
+cid:1061,,ARMOUR,Warfare and hunting
+cid:1680,,HELMET,Warfare and hunting
+cid:1064,,SHIELD,Warfare and hunting
+cid:1938,,FORTRESS,Warfare and hunting
+cid:1671,,TOWER,Warfare and hunting
+cid:783,,VICTORY,Warfare and hunting
+cid:782,,DEFEAT,Warfare and hunting
+cid:722,,ATTACK,Warfare and hunting
+cid:1330,,DEFEND,Warfare and hunting
+cid:421,,RETREAT,Warfare and hunting
+cid:1696,,SURRENDER,Warfare and hunting
+cid:1072,,PRISONER,Warfare and hunting
+cid:1940,,GUARD,Warfare and hunting
+cid:1022,,BOOTY,Warfare and hunting
+cid:65,,AMBUSH,Warfare and hunting
+cid:1858,,FISHERMAN,Warfare and hunting
+cid:1074,,FISHHOOK,Warfare and hunting
+cid:19,,FISHING LINE,Warfare and hunting
+cid:388,,FISHNET,Warfare and hunting
+cid:389,,FISH TRAP,Warfare and hunting
+cid:2013,,BAIT,Warfare and hunting
+cid:1435,,HUNT,Warfare and hunting
+cid:1172,,SHOOT,Warfare and hunting
+cid:161,,MISS (A TARGET),Warfare and hunting
+cid:1075,,TRAP (PITFALL),Warfare and hunting
+cid:1170,,TRAP (CATCH),Warfare and hunting
+cid:1062,,LAW,Law
+cid:1068,,COURT,Law
+cid:1461,,AT,Spatial relations
+cid:1818,,ADJUDICATE,Law
+cid:1067,,JUDGMENT,Law
+cid:861,,JUDGE,Law
+cid:2020,,PLAINTIFF,Law
+cid:1034,,DEFENDANT,Law
+cid:1144,,WITNESS,Law
+cid:1939,,SWEAR,Law
+cid:1712,,OATH,Law
+cid:1814,,ACCUSE,Law
+cid:484,,CONDEMN,Law
+cid:983,,CONVICT,Law
+cid:988,,ACQUIT,Law
+cid:1682,,GUILTY,Law
+cid:90,,INNOCENT,Law
+cid:390,,PUNISHMENT,Law
+cid:218,,FINE (PENALTY),Law
+cid:1281,,PRISON,Law
+cid:845,,MURDER,Law
+cid:902,,ADULTERY,Law
+cid:953,,RAPE,Law
+cid:1889,,ARSON,Law
+cid:1792,,PERJURY,Law
+cid:713,,STEAL,Law
+cid:1160,,THIEF,Law
+cid:661,pray,RELIGION,Religion and belief
+cid:3231,pray,DEITY,Religion and belief
+cid:911,pray,TEMPLE,Religion and belief
+cid:853,pray,ALTAR,Religion and belief
+cid:1103,pray,SACRIFICE,Religion and belief
+cid:257,pray,WORSHIP,Religion and belief
+cid:24,pray,PRAY,Religion and belief
+cid:852,pray,PRIEST,Religion and belief
+cid:1702,pray,HOLY,Religion and belief
+cid:304,pray,PREACH,Religion and belief
+cid:391,pray,BLESS,Religion and belief
+cid:8,pray,CURSE,Religion and belief
+cid:303,pray,ABSTAIN FROM FOOD,Religion and belief
+cid:1565,pray,HEAVEN,Religion and belief
+cid:878,pray,HELL,Religion and belief
+cid:1973,pray,DEMON,Religion and belief
+cid:1945,pray,IDOL,Religion and belief
+cid:392,pray,MAGIC,Religion and belief
+cid:2137,pray,MAGICIAN,Religion and belief
+cid:3206,pray,ELF OR FAIRY,Religion and belief
+cid:1175,pray,GHOST,Religion and belief
+cid:107,pray,OMEN,Religion and belief
+cid:1315,,RADIO,Modern world
+cid:1788,,TELEVISION,Modern world
+cid:1379,,TELEPHONE,Modern world
+cid:638,,MOTORCYCLE,Modern world
+cid:1111,,CAR,Modern world
+cid:1070,,BUS,Modern world
+cid:1597,,AIRPLANE,Modern world
+cid:59,,ELECTRICITY,Modern world
+cid:662,,BATTERY,Modern world
+cid:616,,HOSPITAL,Modern world
+cid:1104,,NURSE,Modern world
+cid:395,,PILL,Modern world
+cid:1805,,INJECTION,Modern world
+cid:1488,,FAUCET,Modern world
+cid:915,,SINK (BASIN),Modern world
+cid:219,,TOILET,Modern world
+cid:105,,MATTRESS,Modern world
+cid:815,,GOVERNMENT,Modern world
+cid:899,,PRESIDENT,Modern world
+cid:486,,MINISTER,Modern world
+cid:656,,POLICE,Modern world
+cid:599,,DRIVER'S LICENSE,Modern world
+cid:1066,,CRIME,Modern world
+cid:240,,ELECTION,Modern world
+cid:167,,MAIL,Modern world
+cid:596,,POSTAGE STAMP,Modern world
+cid:1612,,LETTER,Modern world
+cid:1284,,BANK,Modern world
+cid:1051,,CAN,Modern world
+cid:1802,,SCREW,Modern world
+cid:836,,SCREWDRIVER,Modern world
+cid:1321,,BOTTLE,Modern world
+cid:874,,CANDY,Modern world
+cid:1898,,SPECTACLES,Modern world
+cid:654,,PLASTIC,Modern world
+cid:1804,,BOMB,Modern world
+cid:1677,,WORKSHOP,Modern world
+cid:969,,CIGARETTE,Modern world
+cid:1967,,CALENDAR,Modern world
+cid:216,,MOVIE,Modern world
+cid:642,,MUSIC,Modern world
+cid:1096,,SONG,Modern world
+cid:1298,,NEWSPAPER,Modern world
+cid:591,,ADDRESS,Modern world
+cid:1356,,NUMBER,Modern world
+cid:900,,TRAIN,Modern world
+cid:397,,BIRTH CERTIFICATE,Modern world
+cid:966,,BRAKE,Modern world
+cid:650,,PETROLEUM,Modern world
+cid:110,,MOTOR,Modern world
+cid:144,,MACHINE,Modern world
+cid:747,,BICYCLE,Modern world
+cid:1362,,STREET,Modern world
+cid:37,,LIBERATE,Social and political relations
+cid:1611,,INVITE,Social and political relations
+cid:1790,,LICENSE PLATE,Modern world
+cid:1497,,POSTCARD,Modern world
+cid:1579,,BE,Miscellaneous function words
+cid:1990,,BECOME,Miscellaneous function words
+cid:1478,,WITHOUT,Miscellaneous function words
+cid:97,,THROUGH,Miscellaneous function words
+cid:200,,SAME,Miscellaneous function words
+cid:1240,,NOT,Miscellaneous function words
+cid:1214,,THIS,Miscellaneous function words
+cid:78,,THAT,Miscellaneous function words
+cid:136,,HERE,Miscellaneous function words
+cid:1937,,THERE,Miscellaneous function words
+cid:197,,OTHER,Miscellaneous function words
+cid:1836,,VAGINA,The body
+cid:1373,,TEA,Modern world
+cid:1299,,COFFEE,Modern world
+cid:1354,,NEXT,Miscellaneous function words
+cid:912,,COYOTE,Animals
+cid:1190,,HARE,Animals
+cid:1893,,QUAIL,Animals
+cid:828,,RACCOON,Animals
+cid:1628,,SQUIRREL,Animals
+cid:1876,,REINDEER,Animals
+cid:1772,,ELK,Animals
+cid:1194,,BEAVER,Animals
+cid:16,,SLED,Motion
+cid:340,,LASSO,Agriculture and vegetation
+cid:116,,LARCH,Agriculture and vegetation
+cid:286,,NEEDLE TREE,Agriculture and vegetation
+cid:261,,ARCTIC LIGHTS,The physical world
+cid:1137,,TENDON,The body
+cid:247,dwell,TAN,The house
+cid:233,wear,SNOWSHOE,Clothing and grooming
+cid:393,pray,CIRCUMCISION,Religion and belief
+cid:1946,pray,INITIATION CEREMONY,Religion and belief
+cid:287,,CONE,Agriculture and vegetation
+cid:311,,BODY LOUSE,Animals
+cid:1837,,VULVA,The body
+cid:312,,TAPIR,Animals
+cid:295,,WHETSTONE,Basic actions and technology
+cid:294,,TUMPLINE,Basic actions and technology
+cid:1105,dwell,CAMP,The house
+cid:339,,DIGGING STICK,Agriculture and vegetation
+cid:840,,CORMORANT,Animals
+cid:2686,,CRUSTACEANS (PRAWNS OR SHRIMP),Animals
+cid:883,,TERMITE,Animals
+cid:1527,,TICK,Animals
+cid:135,,BOOMERANG,Basic actions and technology
+cid:164,,KANGAROO,Animals
+cid:181,,ANTEATER,Animals
+cid:308,,TOUCAN,Animals
+cid:1250,,JAGUAR,Animals
+cid:407,eat,MANIOC BREAD,Food and drink
+cid:2019,dwell,HAMMOCK,The house
+cid:931,,MILLET,Agriculture and vegetation
+cid:1555,,CHAMELEON,Animals
+cid:1911,,DRAW (WATER),Basic actions and technology
+cid:361,,PEG,Basic actions and technology
+cid:142,,RETURN HOME,Motion
+cid:934,,BUFFALO,Animals
+cid:260,,SAVANNA,The physical world
+cid:1193,,STEAM,The physical world
+cid:405,love,OLDER SIBLING,Kinship
+cid:427,love,YOUNGER SIBLING,Kinship
+cid:305,love,GRANDPARENTS,Kinship
+cid:1617,love,GRANDCHILD,Kinship
+cid:173,love,SIBLING'S CHILD,Kinship
+cid:306,love,PARENTS-IN-LAW,Kinship
+cid:1060,love,CHILD-IN-LAW,Kinship
+cid:1832,love,SIBLING-IN-LAW,Kinship
+cid:1211,love,HE,Kinship
+cid:1834,love,SHE,Kinship
+cid:169,love,IT,Kinship
+cid:210,,LIFE,The body
+cid:1770,,CARCASS,The body
+cid:1986,,DISEASE,The body
+cid:336,dwell,PADLOCK,The house
+cid:140,,PADDY FIELD,Agriculture and vegetation
+cid:1116,,DAMAGE,Possession
+cid:1741,,ABOVE,Spatial relations
+cid:594,,PIECE,Quantity
+cid:1964,,ALONE,Quantity
+cid:1557,,BEGINNING,Time
+cid:1225,,DAY (NOT NIGHT),Time
+cid:1349,pray,CHURCH,Religion and belief
+cid:1603,pray,MOSQUE,Religion and belief
+cid:687,,NOTHING,Miscellaneous function words
+cid:1625,,DEAD,The body
+cid:1436,,SCRATCH,The body
+cid:734,,MAKE,Basic actions and technology
+cid:1251,,BELLY,The body
+cid:1454,,WIPE,Basic actions and technology
+cid:1431,,FREEZE,The physical world
+cid:1340,,WITH,Miscellaneous function words
+cid:1460,,IN,Spatial relations
+wold:1-99905,,the jade or jadeite,The physical world
+wold:1-99906,,the loam,The physical world
+wold:1-99907,,the river,The physical world
+wold:1-99908,,the river mouth,The physical world
+wold:1-99909,,the short dry season,The physical world
+wold:1-9991,,the spring,The physical world
+wold:1-99911,,to blaze,The physical world
+wold:1-99912,,to melt,The physical world
+wold:2-99902,love,step-,Kinship
+wold:2-99903,love,the co-father-in-law,Kinship
+wold:2-99904,love,the co-mother-in-law,Kinship
+wold:2-99905,love,the father-in-law,Kinship
+wold:2-99906,love,the German,Kinship
+wold:2-99907,love,the Hungarian,Kinship
+wold:2-99908,love,the lover,Kinship
+wold:2-99909,love,the mother-in-law,Kinship
+wold:2-9991,love,the non-Gypsy,Kinship
+wold:2-99911,love,the parent’s elder brother,Kinship
+wold:2-99912,love,the parent’s elder sister,Kinship
+wold:2-99913,love,the parent’s younger brother,Kinship
+wold:2-99914,love,the parent’s younger sister,Kinship
+wold:2-99915,love,the Slovak,Kinship
+wold:2-99916,love,the spouse,Kinship
+wold:2-99917,love,the stepchild,Kinship
+wold:2-99918,love,the Vlax Gypsy,Kinship
+wold:3-99902,,the agouti,Animals
+wold:3-99903,,the amphibian,Animals
+wold:3-99904,,the Andean guinea pig,Animals
+wold:3-99905,,the Andean owl,Animals
+wold:3-99906,,the armadillo,Animals
+wold:3-99907,,the bandicoot,Animals
+wold:3-99908,,the barn owl,Animals
+wold:3-99909,,the bustard,Animals
+wold:3-9991,,the capibara,Animals
+wold:3-99911,,the caterpillar,Animals
+wold:3-99912,,the codfish,Animals
+wold:3-99913,,the condor,Animals
+wold:3-99917,,the herd,Animals
+wold:3-99918,,the hocco,Animals
+wold:3-99919,,the humming bird,Animals
+wold:3-9992,,the ibis,Animals
+wold:3-99921,,the iguana,Animals
+wold:3-99922,,the jabiru,Animals
+wold:3-99923,,the kingfisher,Animals
+wold:3-99924,,the louse,Animals
+wold:3-99925,,the Maine lobster,Animals
+wold:3-99926,,the male pig,Animals
+wold:3-99928,,the marail,Animals
+wold:3-99929,,the mole,Animals
+wold:3-9993,,the paca,Animals
+wold:3-99931,,the sleepyhead bird,Animals
+wold:3-99932,,the partridge,Animals
+wold:3-99933,,the pet,Animals
+wold:3-99934,,the piranha,Animals
+wold:3-99935,,the plover,Animals
+wold:3-99936,,the pouched marmot,Animals
+wold:3-99937,,the prairie dog,Animals
+wold:3-99938,,the roadrunner,Animals
+wold:3-99939,,the skunk,Animals
+wold:3-9994,,the songbird,Animals
+wold:3-99941,,the sparrow,Animals
+wold:3-99942,,the tiger,Animals
+wold:3-99943,,the trumpeter bird,Animals
+wold:4-99901,,barefoot,The body
+wold:4-99902,,swollen,The body
+wold:4-99903,,the canine tooth,The body
+wold:4-99904,,the cholesterol,The body
+wold:4-99905,,the dribble,The body
+wold:4-99906,,the fist,The body
+wold:4-99907,,the lap,The body
+wold:4-99908,,the metabolism,The body
+wold:4-9991,,the saliva,The body
+wold:4-99911,,the scabies,The body
+wold:4-99912,,the strength,The body
+wold:4-99913,,the umbilical cord,The body
+wold:4-99914,,to itch,The body
+wold:5-99901,eat,the fig tree,Food and drink
+wold:5-99902,eat,sated,Food and drink
+wold:5-99903,eat,the soy sauce,Food and drink
+wold:5-99904,eat,the ayahuasca,Food and drink
+wold:5-99905,eat,the bacon,Food and drink
+wold:5-99906,eat,the biscuit,Food and drink
+wold:5-99907,eat,the brandy,Food and drink
+wold:5-99908,eat,the cabbage,Food and drink
+wold:5-99909,eat,the cassava flour,Food and drink
+wold:5-9991,eat,the cream,Food and drink
+wold:5-99911,eat,the Japanese fish cake,Food and drink
+wold:5-99912,eat,the jelly,Food and drink
+wold:5-99913,eat,the manioc juice,Food and drink
+wold:5-99914,eat,the mochi,Food and drink
+wold:5-99915,eat,the ramen noodles,Food and drink
+wold:5-99916,eat,the rice ball or musubi,Food and drink
+wold:5-99917,eat,the roasted cassava meal,Food and drink
+wold:5-99918,eat,the smoked food,Food and drink
+wold:5-99919,eat,the tamale,Food and drink
+wold:5-9992,eat,the tofu or bean curd,Food and drink
+wold:5-99921,eat,the tortilla,Food and drink
+wold:5-99922,eat,the vinegar,Food and drink
+wold:6-99901,wear,the bag,Clothing and grooming
+wold:6-99903,wear,the fringe,Clothing and grooming
+wold:6-99904,wear,the leg band,Clothing and grooming
+wold:6-99906,wear,the pompom,Clothing and grooming
+wold:6-99907,wear,the sandal,Clothing and grooming
+wold:6-99908,wear,the sleeve,Clothing and grooming
+wold:6-99909,wear,the smock,Clothing and grooming
+wold:6-9991,wear,the style or fashion,Clothing and grooming
+wold:6-99911,wear,to wear,Clothing and grooming
+wold:7-99901,dwell,the bench,The house
+wold:7-99902,dwell,the case,The house
+wold:7-99903,dwell,the griddle,The house
+wold:7-99904,dwell,the guestroom,The house
+wold:7-99905,dwell,the mosquito net,The house
+wold:7-99906,dwell,the roof tile,The house
+wold:8-99901,,the almond,Agriculture and vegetation
+wold:8-99902,,the amomum,Agriculture and vegetation
+wold:8-99903,,the anatto,Agriculture and vegetation
+wold:8-99904,,the Andean weed,Agriculture and vegetation
+wold:8-99905,,the apple,Agriculture and vegetation
+wold:8-99906,,the ash tree,Agriculture and vegetation
+wold:8-99907,,the black tree dye,Agriculture and vegetation
+wold:8-99908,,the broccoli,Agriculture and vegetation
+wold:8-99909,,the bromelia,Agriculture and vegetation
+wold:8-9991,,the carrot,Agriculture and vegetation
+wold:8-99911,,the cashew,Agriculture and vegetation
+wold:8-99912,,the Chinese rice flower,Agriculture and vegetation
+wold:8-99914,,the coniferous tree,Agriculture and vegetation
+wold:8-99915,,the cottontree,Agriculture and vegetation
+wold:8-99916,,the creeper,Agriculture and vegetation
+wold:8-99917,,the mortiño,Agriculture and vegetation
+wold:8-99918,,the dung,Agriculture and vegetation
+wold:8-99921,,the guava,Agriculture and vegetation
+wold:8-99922,,the jarilla,Agriculture and vegetation
+wold:8-99923,,the jowar,Agriculture and vegetation
+wold:8-99924,,the kohlrabi,Agriculture and vegetation
+wold:8-99925,,the liana,Agriculture and vegetation
+wold:8-99926,,the lima beans,Agriculture and vegetation
+wold:8-99927,,the lupin,Agriculture and vegetation
+wold:8-99929,,the mamuelchoique,Agriculture and vegetation
+wold:8-9993,,the mango,Agriculture and vegetation
+wold:8-99931,,the mangrove,Agriculture and vegetation
+wold:8-99932,,the melon,Agriculture and vegetation
+wold:8-99933,,the millet,Agriculture and vegetation
+wold:8-99935,,the onion,Agriculture and vegetation
+wold:8-99936,,the orange,Agriculture and vegetation
+wold:8-99937,,the pea,Agriculture and vegetation
+wold:8-99938,,the pear,Agriculture and vegetation
+wold:8-99939,,the pineapple,Agriculture and vegetation
+wold:8-99941,,the plum,Agriculture and vegetation
+wold:8-99943,,the reed,Agriculture and vegetation
+wold:8-99944,,the rubber tree,Agriculture and vegetation
+wold:8-99945,,the sensitive mimosa,Agriculture and vegetation
+wold:8-99946,,the straw,Agriculture and vegetation
+wold:8-99947,,the sugar beet,Agriculture and vegetation
+wold:8-99948,,the tar,Agriculture and vegetation
+wold:8-99949,,the taro,Agriculture and vegetation
+wold:8-9995,,the tree dye,Agriculture and vegetation
+wold:8-99952,,the turnip,Agriculture and vegetation
+wold:8-99953,,the vetch,Agriculture and vegetation
+wold:8-99954,,the watermelon,Agriculture and vegetation
+wold:8-99955,,the whip,Agriculture and vegetation
+wold:8-99956,,the wild maize,Agriculture and vegetation
+wold:8-99957,,the willow,Agriculture and vegetation
+wold:8-99958,,the woody shrub,Agriculture and vegetation
+wold:8-99959,,the yerba mate,Agriculture and vegetation
+wold:8-9996,,to grow(2),Agriculture and vegetation
+wold:8-99961,,to pick,Agriculture and vegetation
+wold:8-99962,,to raise,Agriculture and vegetation
+wold:9-99901,,the barrel,Basic actions and technology
+wold:9-99902,,the basketry,Basic actions and technology
+wold:9-99903,,the bucket,Basic actions and technology
+wold:9-99904,,the cable,Basic actions and technology
+wold:9-99905,,the canvas sheet,Basic actions and technology
+wold:9-99906,,the corrugated iron,Basic actions and technology
+wold:9-99907,,the deck,Basic actions and technology
+wold:9-99908,,the drill,Basic actions and technology
+wold:9-99909,,the file,Basic actions and technology
+wold:9-9991,,the harbour,Basic actions and technology
+wold:9-99911,,the harpoon,Basic actions and technology
+wold:9-99912,,the hearthstones,Basic actions and technology
+wold:9-99914,,the manioc squeezer,Basic actions and technology
+wold:9-99915,,the pencil,Basic actions and technology
+wold:9-99916,,the rust,Basic actions and technology
+wold:9-99917,,the sack,Basic actions and technology
+wold:9-99918,,the scraper,Basic actions and technology
+wold:9-9992,,the skin bag,Basic actions and technology
+wold:9-99921,,the slap,Basic actions and technology
+wold:9-99922,,the spur,Basic actions and technology
+wold:9-99923,,the string or cord,Basic actions and technology
+wold:9-99924,,the trail,Basic actions and technology
+wold:9-99925,,the well,Basic actions and technology
+wold:9-99926,,the wharf,Basic actions and technology
+wold:9-99927,,the wheelbarrow,Basic actions and technology
+wold:9-99928,,to barbecue,Basic actions and technology
+wold:9-99929,,to close,Basic actions and technology
+wold:9-9993,,to draw,Basic actions and technology
+wold:9-99931,,to dwell,Basic actions and technology
+wold:9-99932,,to go away,Basic actions and technology
+wold:9-99933,,to muddle,Basic actions and technology
+wold:9-99934,,to prepare,Basic actions and technology
+wold:9-99936,,to smear,Basic actions and technology
+wold:9-99938,,to support,Basic actions and technology
+wold:10-99901,,to accompany,Motion
+wold:10-99903,,to carry on the back,Motion
+wold:10-99904,,to dip,Motion
+wold:10-99905,,to give a ride,Motion
+wold:10-99906,,to pass,Motion
+wold:10-99907,,to step,Motion
+wold:10-99908,,to wait,Motion
+wold:11-99901,,for free,Possession
+wold:11-99902,,the card,Possession
+wold:11-99903,,the gift,Possession
+wold:11-99904,,the property,Possession
+wold:11-99905,,the string instrument,Possession
+wold:11-99906,,to be worth,Possession
+wold:11-99907,,to receive,Possession
+wold:12-99901,,apart,Spatial relations
+wold:12-99902,,back,Spatial relations
+wold:13-99901,,a little,Quantity
+wold:13-99902,,by,Quantity
+wold:13-99903,,each or every,Quantity
+wold:13-99904,,the centigram,Quantity
+wold:13-99905,,the yard,Quantity
+wold:13-99906,,thirty,Quantity
+wold:13-99907,,to fill,Quantity
+wold:13-99908,,to substitute,Quantity
+wold:14-99901,,Chinese New Year,Time
+wold:14-99902,,long ago,Time
+wold:14-99903,,New Year,Time
+wold:14-99905,,the period,Time
+wold:14-99906,,the time(2),Time
+wold:15-99901,,brown,Sense perception
+wold:15-99902,,grey,Sense perception
+wold:15-99903,,orange,Sense perception
+wold:15-99904,,pink,Sense perception
+wold:15-99905,,the trace,Sense perception
+wold:15-99906,,violet,Sense perception
+wold:16-99901,love,better,Emotions and values
+wold:16-99902,love,in vain,Emotions and values
+wold:16-99903,love,thank you!,Emotions and values
+wold:16-99904,love,the evil,Emotions and values
+wold:16-99905,love,the mood,Emotions and values
+wold:16-99906,love,the trouble,Emotions and values
+wold:16-99907,love,to be ashamed,Emotions and values
+wold:16-99908,love,to be glad,Emotions and values
+wold:16-99909,love,to complain,Emotions and values
+wold:16-9991,love,to enthuse,Emotions and values
+wold:16-99911,love,to look forward,Emotions and values
+wold:16-99912,love,to praise,Emotions and values
+wold:16-99913,love,voluptuous,Emotions and values
+wold:16-99914,love,wild,Emotions and values
+wold:16-99915,love,worse,Emotions and values
+wold:17-99901,,on purpose,Cognition
+wold:17-99902,,the possibility,Cognition
+wold:17-99903,,the same,Cognition
+wold:17-99904,,the scarcity,Cognition
+wold:17-99905,,the state,Cognition
+wold:17-99906,,the study,Cognition
+wold:17-99907,,to doubt,Cognition
+wold:18-99901,,the fairy tale,Speech and language
+wold:18-99902,,the hieroglyph or hieroglyphics,Speech and language
+wold:18-99903,,the joke,Speech and language
+wold:18-99904,,the poem,Speech and language
+wold:18-99905,,the upper case or capital letter,Speech and language
+wold:18-99906,,the violin,Speech and language
+wold:18-99907,,the violin player,Speech and language
+wold:18-99908,,to chat,Speech and language
+wold:18-99909,,to greet,Speech and language
+wold:18-9991,,to spell,Speech and language
+wold:18-99911,,to thank,Speech and language
+wold:18-99912,,to ululate,Speech and language
+wold:19-99901,,Arabia,Social and political relations
+wold:19-99902,,Australia,Social and political relations
+wold:19-99903,,China,Social and political relations
+wold:19-99904,,Egypt,Social and political relations
+wold:19-99905,,free,Social and political relations
+wold:19-99906,,Greece,Social and political relations
+wold:19-99907,,India,Social and political relations
+wold:19-99908,,Madagascar,Social and political relations
+wold:19-99909,,Rarotonga,Social and political relations
+wold:19-9991,,Sir,Social and political relations
+wold:19-99911,,Spain,Social and political relations
+wold:19-99913,,the Brazilian,Social and political relations
+wold:19-99914,,the certificate,Social and political relations
+wold:19-99915,,the Chinese person,Social and political relations
+wold:19-99916,,the communal labour,Social and political relations
+wold:19-99917,,the European,Social and political relations
+wold:19-99918,,the Creole or black person,Social and political relations
+wold:19-9992,,the fool,Social and political relations
+wold:19-99921,,the foreman,Social and political relations
+wold:19-99922,,the French person,Social and political relations
+wold:19-99923,,the government document,Social and political relations
+wold:19-99924,,the hermit,Social and political relations
+wold:19-99925,,the hockey,Social and political relations
+wold:19-99926,,the layman,Social and political relations
+wold:19-99927,,the mixed-race Kali’na,Social and political relations
+wold:19-99928,,the partner,Social and political relations
+wold:19-9993,,the policeman,Social and political relations
+wold:19-99931,,the power,Social and political relations
+wold:19-99932,,the settlement,Social and political relations
+wold:19-99933,,the small change,Social and political relations
+wold:19-99934,,the socialism,Social and political relations
+wold:19-99935,,the sport,Social and political relations
+wold:19-99936,,the student,Social and political relations
+wold:19-99937,,the vote or ballot or pole,Social and political relations
+wold:19-99938,,to commit a crime,Social and political relations
+wold:19-9994,,to quarrel,Social and political relations
+wold:19-99941,,to respect,Social and political relations
+wold:19-99942,,to retire,Social and political relations
+wold:19-99943,,to say goodbye,Social and political relations
+wold:20-99902,,the cutlass,Warfare and hunting
+wold:20-99903,,the force,Warfare and hunting
+wold:20-99904,,the game animal,Warfare and hunting
+wold:20-99905,,the letterwood bow,Warfare and hunting
+wold:20-99906,,the warship,Warfare and hunting
+wold:20-99907,,to attack,Warfare and hunting
+wold:20-99908,,to fish,Warfare and hunting
+wold:20-99909,,to win,Warfare and hunting
+wold:21-99901,,the lawyer,Law
+wold:21-99902,,the verdict,Law
+wold:22-99901,pray,Christ,Religion and belief
+wold:22-99902,pray,Christmas,Religion and belief
+wold:22-99903,pray,Easter,Religion and belief
+wold:22-99904,pray,the bishop,Religion and belief
+wold:22-99905,pray,the funeral,Religion and belief
+wold:22-99906,pray,the holiday,Religion and belief
+wold:22-99907,pray,the hymn,Religion and belief
+wold:22-99908,pray,the lent,Religion and belief
+wold:22-99909,pray,the Muslim,Religion and belief
+wold:22-9991,pray,the rosary,Religion and belief
+wold:22-99911,pray,the shaman,Religion and belief
+wold:22-99912,pray,the shaman’s spirit,Religion and belief
+wold:22-99913,pray,the shamanistic song,Religion and belief
+wold:22-99914,pray,the woman’s rattle,Religion and belief
+wold:23-99901,,the license,Modern world
+wold:24-99901,,and or but,Miscellaneous function words
+wold:24-99902,,can,Miscellaneous function words
+wold:24-99904,,hey!,Miscellaneous function words
+wold:24-99905,,(interrogative),Miscellaneous function words
+wold:24-99906,,let,Miscellaneous function words
+wold:24-99907,,(negative marker),Miscellaneous function words
+wold:24-99908,,neither,Miscellaneous function words
+wold:24-99909,,nor,Miscellaneous function words
+wold:24-9991,,someone,Miscellaneous function words
+wold:24-99911,,(superlative marker),Miscellaneous function words
+wold:24-99912,,then,Miscellaneous function words
+wold:24-99913,,they (dual),Miscellaneous function words
+wold:24-99914,,we (dual inclusive),Miscellaneous function words
+wold:24-99917,,which,Miscellaneous function words
+wold:24-99919,,you (dual),Miscellaneous function words
+wold:3-99944,,the chipmunk,Animals
+wold:19-99944,,mate,Social and political relations
+cid:1146,,AUBERGINE,
+cid:176,,BLOW (WITH MOUTH),
+cid:2684,,CAPRINE (GOAT OR SHEEP),
+cid:1987,,CHOPSTICKS,
+cid:1279,,FAT (OBESE),
+cid:1419,,FEAR (BE AFRAID),
+cid:2368,,GARLIC,
+cid:2750,,GLUTINOUS RICE,
+cid:771,,HAT,
+cid:2705,,INHALE,
+cid:149,,ITCHY,
+cid:2112,,OLD (AGED),
+cid:2048,,QUILT,
+cid:1503,,SALIVA,
+cid:1056,,SON-IN-LAW,
+cid:544,,SPICY,
+cid:857,,STONE,
+cid:1400,,THIN (SLIM),
+cid:846,,TIGER,
+cid:976,,WEAR,
+cid:2574,,BEAN OR PEA,
+cid:1531,,BRANCH,
+cid:675,,FAECES (EXCREMENT),
+cid:2500,,GINGER,
+cid:2642,,HE OR SHE,
+cid:639,,MOUNTAIN,
+cid:2627,,ORANGE (FRUIT),
+cid:666,,RIVER,
+cid:3050,,SEEDLING,
+cid:124,,THORN,
+cid:1142,,URINE,
+cid:1590,,WAIT (FOR),
+cid:3820,,CALM (OF SEA),
+cid:3182,,MARRIAGE OR WEDDING,
+cid:1392,,LOUSE,
+cid:3183,,BREATH OR BREATHE,
+cid:3184,,BE ALIVE OR LIFE,
+cid:2101,,BE DEAD OR DIE,
+cid:3187,,DROWNED,
+cid:3188,,MIGHTY OR POWERFUL OR STRONG,
+cid:1864,,HUNGER,
+cid:848,,THIRST,
+cid:3653,,COOKING POT,
+cid:3462,,FLAX OR LINEN,
+cid:611,,HARVEST,
+cid:3769,,GRAPEVINE,
+cid:1795,,BANANA TREE,
+cid:2575,,DO OR MAKE,
+cid:588,,BROKEN,
+cid:3192,,BRONZE OR COPPER,
+cid:1445,,TURN (SOMETHING),
+cid:3195,,DAMAGE OR INJURE,
+cid:3213,,HIRE OR RENT,
+cid:2094,,DOWN OR BELOW,
+cid:3208,,CENTER OR MIDDLE,
+cid:3198,,NOTHING OR ZERO,
+cid:3447,,BEGIN OR START,
+cid:3458,,SILENCE,
+cid:1092,,HOPE,
+cid:3237,,ALLOW OR PERMIT,
+cid:3201,,HINDER OR PREVENT,
+cid:3203,,CANNON OR GUN,
+cid:1944,,GOD,

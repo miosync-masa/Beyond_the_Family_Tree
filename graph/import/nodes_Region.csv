@@ -1,0 +1,15 @@
+key,confidence,corridor,criteria_tag,direct_rule_year,first_imperial_admin_year,tusi_rule
+lingnan_core,high,south_china_imperial_frontier,corridor-criteria-v1,-111,-214,False
+guangxi_east,high,south_china_imperial_frontier,corridor-criteria-v1,-111,-214,False
+guangxi_west,medium,south_china_imperial_frontier,corridor-criteria-v1,1726,-111,True
+guizhou_core,medium,south_china_imperial_frontier,corridor-criteria-v1,1726,618,True
+guizhou_southeast_frontier,medium,south_china_imperial_frontier,corridor-criteria-v1,1729,1729,False
+xiangxi,low,south_china_imperial_frontier,corridor-criteria-v1,,,True
+hunan_southwest,low,south_china_imperial_frontier,corridor-criteria-v1,,,
+hunan_core,low,south_china_imperial_frontier,corridor-criteria-v1,,,False
+hubei_core,low,south_china_imperial_frontier,corridor-criteria-v1,,,False
+sichuan_core,high,south_china_imperial_frontier,corridor-criteria-v1,-316,-316,False
+yunnan_core,medium,south_china_imperial_frontier,corridor-criteria-v1,1382,1253,True
+yunnan_northeast,medium,south_china_imperial_frontier,corridor-criteria-v1,1728,,True
+yunnan_south_frontier,low,south_china_imperial_frontier,corridor-criteria-v1,,1253,True
+hainan,medium,south_china_imperial_frontier,corridor-criteria-v1,618,-110,False
