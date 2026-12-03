@@ -1,0 +1,36 @@
+SABOR confirmatory analysis (exact permutation)
+criteria: corridor_criteria/corridor_criteria_americas.yaml
+
+language               conf  forms  borr  span     SPR     SPS  EXP_adj  EXP_raw  DIST_km
+ImbaburaQuechua        high   1156   317   300   0.260   0.946      465      465     1381
+Mapudungun             high   1242   244   190   0.153   0.779      117      450      165
+Otomi                medium   2241   199   198   0.088   0.995      469      469       88
+Qeqchi                 high   1773   240   161   0.091   0.671      456      456      187
+Wichi                   low   1219   156   152   0.125   0.974      229      229      474
+Yaqui                  high   1433   325   311   0.217   0.957      383      383     1033
+ZinacantanTzotzil      high   1266   179   165   0.130   0.922      472      472      725
+
+=== sample=main n=6: ImbaburaQuechua, Mapudungun, Otomi, Qeqchi, Yaqui, ZinacantanTzotzil ===
+SPR ~ EXP_adj  expected +  rho=-0.371  exact one-sided p=0.7903  (perms=720) PRIMARY
+SPR ~ EXP_raw  expected +  rho=-0.429  exact one-sided p=0.8222  (perms=720) 
+SPR ~ DIST     expected -  rho=+0.829  exact one-sided p=0.9833  (perms=720) 
+SPS ~ EXP_adj  expected +  rho=+0.314  exact one-sided p=0.2819  (perms=720) 
+SPS ~ EXP_raw  expected +  rho=+0.143  exact one-sided p=0.4014  (perms=720) 
+SPS ~ DIST     expected -  rho=+0.029  exact one-sided p=0.5403  (perms=720) 
+
+=== sample=sensitivity_all n=7: ImbaburaQuechua, Mapudungun, Otomi, Qeqchi, Wichi, Yaqui, ZinacantanTzotzil ===
+SPR ~ EXP_adj  expected +  rho=-0.214  exact one-sided p=0.7026  (perms=5040) PRIMARY
+SPR ~ EXP_raw  expected +  rho=-0.179  exact one-sided p=0.6692  (perms=5040) 
+SPR ~ DIST     expected -  rho=+0.786  exact one-sided p=0.9829  (perms=5040) 
+SPS ~ EXP_adj  expected +  rho=+0.143  exact one-sided p=0.3913  (perms=5040) 
+SPS ~ EXP_raw  expected +  rho=-0.107  exact one-sided p=0.6087  (perms=5040) 
+SPS ~ DIST     expected -  rho=-0.036  exact one-sided p=0.4817  (perms=5040) 
+
+=== descriptive: non-Spanish donors (corridor-internal flow) ===
+ImbaburaQuechua      Cuzco Quechua 5, Unidentified 4, Barbacoan 3, Taino 3
+Mapudungun           Quechua 40, Gününa Yajüch 7, Aymara 4, Unidentified 2
+Otomi                Nahuatl 1
+Qeqchi               Ch’olan 63, Western Mayan 5, Ch’olti’ 4, Yucatecan 3
+Wichi                Quechua 4
+Yaqui                Nahuatl 5, Arabic (Hispanic) 4, Taino 2, Unidentified 1
+ZinacantanTzotzil    Spanish (Mexican) 5, Proto-Mixe-Zoquean 3, Tojolabal 1, Chuj 1
