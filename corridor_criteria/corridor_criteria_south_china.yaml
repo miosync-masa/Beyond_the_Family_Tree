@@ -1,0 +1,308 @@
+# =====================================================================
+# External corridor criteria — South China / Southwest frontier corridor
+# (SEABOR sample: 48 varieties; Sinitic 14, Hmong-Mien 23, Tai-Kadai 11)
+# Beyond the Family Tree / SEED v2
+# =====================================================================
+# NAMING
+#   The SEABOR sample lies entirely inside the PRC (Sichuan, Hubei, Hunan,
+#   Guizhou, Yunnan, Guangxi, Guangdong, Hong Kong, Hainan). It contains no
+#   Japanese, Korean, Vietnamese or Thai. Call this corridor
+#   "South China imperial frontier", NOT "Sinosphere".
+#
+# FREEZE STATUS
+#   draft_date: 2026-12-03
+#   frozen: true
+#   frozen_commit: null
+#
+# HONEST DISCLOSURE
+#   Authors ran an exploratory SEABOR pair-sharing script (12_internal_
+#   networks.py) before this file was written. Criteria below were compiled
+#   from historical sources only, without reference to its output; coding
+#   rules were fixed before any confirmatory analysis.
+#
+# UNIT OF CODING
+#   Historical sources date incorporation at REGION level, not village
+#   level. Each variety is assigned to one region by its SEABOR coordinates
+#   and the county named in its ChineseName field. Region dates then apply
+#   to every variety in that region.
+#
+# CODING RULES (fixed before analysis)
+#   S1 first_imperial_admin_year: first year an imperial commandery /
+#      prefecture covered the region (negative = BCE). Short-lived,
+#      abandoned administrations are recorded but flagged (S5).
+#   S2 tusi_rule: true if the region was governed mainly through hereditary
+#      native chieftains (tusi) after the Yuan/Ming.
+#   S3 direct_rule_year: year regular bureaucratic rule replaced tusi /
+#      frontier status (gaitu guiliu or military "opening"). For regions
+#      never under tusi, equals continuous admin since S1.
+#   S4 tusi_last_year: last documented tusi in the region, if later.
+#   S5 interruptions: abandonments, independent polities, major uprisings
+#      (recorded, not used to shift S1/S3 in the main analysis).
+#   S6 Guangxi east/west split: Britannica states that under the Tang,
+#      Zhuang areas WEST of a Guilin–Nanning line remained under Zhuang
+#      ascendancy. Side is COMPUTED from coordinates (Guilin 25.27N 110.28E;
+#      Nanning 22.85N 108.37E, SEABOR city points). Varieties within
+#      0.1 deg of the line are flagged boundary. The two endpoint cities
+#      are coded east (Han administrative centres). The line is defined
+#      only between its endpoints: varieties north of Guilin or south of
+#      Nanning are assigned by hand and coded confidence low.
+#   S7 Distance to provincial seat: great-circle km, computed by script
+#      from coordinates below, never hand-entered.
+#   S8 confidence: high = stated directly by a source; medium = region-level
+#      date applied to a locality inside it; low = locality's region or date
+#      not directly sourced. Low = sensitivity analysis only.
+#   S9 Exposure years (main) = 2000 - direct_rule_year.
+#      Alternative = 2000 - first_imperial_admin_year.
+# =====================================================================
+
+regions:
+
+  lingnan_core:
+    provinces: [Guangdong, Hong Kong]
+    first_imperial_admin_year: -214
+    tusi_rule: false
+    direct_rule_year: -111
+    interruptions: "Nanyue independent c.204 BCE until Han annexation 111 BCE"
+    confidence: high
+    source: wiki_qin_baiyue
+
+  guangxi_east:
+    provinces: [Guangxi]
+    definition: east of the Guilin–Nanning line (rule S6)
+    first_imperial_admin_year: -214
+    tusi_rule: false
+    direct_rule_year: -111
+    notes: >-
+      Qin conquered eastern Guangxi 214 BCE (Ling Canal); Han consolidated
+      control around Guilin, Wuzhou, Yulin 112-111 BCE.
+    confidence: high
+    source: britannica_guangxi
+
+  guangxi_west:
+    provinces: [Guangxi]
+    definition: west of the Guilin–Nanning line (rule S6)
+    first_imperial_admin_year: -111
+    tusi_rule: true
+    direct_rule_year: 1726
+    tusi_last_year: 1928
+    interruptions: >-
+      Zhuang ascendancy under the Tang; Nong Zhigao's independent kingdom
+      1052-1053; Ming governed via tusi.
+    notes: >-
+      Qing placed minorities under direct rule in 1726 (Britannica);
+      Yongzheng reforms replaced 87 of 128 Guangxi tusi; 8 still existed
+      c.1900; last (Xincheng) became a county in 1928.
+    confidence: medium
+    source: [britannica_guangxi, wiki_tusi]
+
+  guizhou_core:
+    provinces: [Guizhou]
+    first_imperial_admin_year: 618     # Tang: first imperial administrative region (Juzhou); Tang start year used
+    tusi_rule: true
+    direct_rule_year: 1726             # Ortai-era abolition of tusi; campaigns 1726-1732
+    province_year: 1413
+    interruptions: "Han annexed the Dian kingdom 106 BCE (per source; Dian is mainly in Yunnan)"
+    confidence: medium
+    to_verify: [Tang date for Juzhou, locality dates for Bijie (Shuixi) and Ziyun]
+    source: [wiki_guizhou, wiki_ortai, wiki_tusi]
+
+  guizhou_southeast_frontier:
+    provinces: [Guizhou]
+    definition: >-
+      the uncontrolled Miao / Sui uplands of southeast Guizhou (Qiandongnan,
+      Duyun-Libo area) opened by force under Yongzheng
+    first_imperial_admin_year: 1729
+    tusi_rule: false                   # largely outside both tusi and county rule before opening
+    direct_rule_year: 1729
+    interruptions: >-
+      Miao Rebellion Feb 1735 - Nov 1736, starting in Taigong and spreading
+      to Liping and Duyun; post-revolt roads, garrisons, mines.
+    notes: >-
+      Ortai pacified the area 1726-1732; resistance at Guzhou dealt with in
+      1729 (used as the opening year). Exact founding years of the new
+      sub-prefectures (ting) not yet sourced.
+    confidence: medium
+    to_verify: founding years of the "new frontier" ting
+    source: [wiki_ortai, wiki_miao_1735]
+
+  xiangxi:
+    provinces: [Hunan]
+    definition: western Hunan Miao frontier (Fenghuang / Huayuan area)
+    first_imperial_admin_year: null
+    tusi_rule: true
+    direct_rule_year: null
+    interruptions: >-
+      Miaojiang Great Wall (c.190 km through Fenghuang) built from 1554,
+      separating submitted from unsubmitted Miao; Miao rebellions 1795-1806
+      and 1854-1873.
+    notes: Wall completion date differs within the source (Wanli era vs 1662).
+    confidence: low
+    to_verify: [direct_rule_year (Qing ting foundations), tusi status]
+    source: [wiki_miaojiang_wall, wiki_miao_1795, wiki_fenghuang]
+
+  hunan_southwest:
+    provinces: [Hunan, Guangxi border]
+    definition: Hmong-Mien uplands of southern / southwestern Hunan
+    first_imperial_admin_year: null
+    tusi_rule: null
+    direct_rule_year: null
+    confidence: low
+    to_verify: all
+    source: null
+
+  hunan_core:
+    provinces: [Hunan]
+    first_imperial_admin_year: null
+    tusi_rule: false
+    direct_rule_year: null
+    confidence: low
+    to_verify: Qin/Han Changsha commandery date
+    source: null
+
+  hubei_core:
+    provinces: [Hubei]
+    first_imperial_admin_year: null
+    tusi_rule: false
+    direct_rule_year: null
+    confidence: low
+    to_verify: Qin commandery date
+    source: null
+
+  sichuan_core:
+    provinces: [Sichuan]
+    first_imperial_admin_year: -316
+    tusi_rule: false
+    direct_rule_year: -316
+    notes: Qin conquered Shu 316 BCE and made it a commandery.
+    confidence: high
+    source: wiki_shu
+
+  yunnan_core:
+    provinces: [Yunnan]
+    first_imperial_admin_year: 1253     # Mongol-Yuan conquest of Dali
+    tusi_rule: true
+    direct_rule_year: 1382              # Ming conquest 1381-1383
+    notes: >-
+      Tusi system formalised after Yuan conquest of Dali 1253; Ming
+      campaign 1381, Dali crushed 1382, last stronghold Feb 1383; Ming troops
+      settled as hereditary garrisons.
+    confidence: medium
+    source: [wiki_tusi, wiki_ming_yunnan]
+
+  yunnan_northeast:
+    provinces: [Yunnan, Guizhou border]
+    definition: Wumeng / Dongchuan area (transferred from Sichuan to Yunnan)
+    first_imperial_admin_year: null
+    tusi_rule: true
+    direct_rule_year: 1728              # Ortai suppressed Dongchuan 1728, Wumeng 1730
+    confidence: medium
+    source: wiki_ortai
+
+  yunnan_south_frontier:
+    provinces: [Yunnan]
+    definition: southern Yunnan uplands (Ailao / Pu'er direction)
+    first_imperial_admin_year: 1253
+    tusi_rule: true
+    direct_rule_year: null
+    tusi_last_year: 1953                # last tusi system ended in Xishuangbanna
+    notes: >-
+      Cheli and other SW Yunnan territories reorganized into Pu'er prefecture
+      1727-1728; Ganya abolished 1949, Gengma 1950. Local dates for the two
+      sampled varieties not sourced.
+    confidence: low
+    source: [wiki_ortai, wiki_tusi]
+
+  hainan:
+    provinces: [Hainan]
+    first_imperial_admin_year: -110
+    tusi_rule: false
+    direct_rule_year: 618               # effective government returned under the Tang
+    interruptions: >-
+      Han prefectures Zhuya and Dan'er 110 BCE, withdrawn in the 1st century
+      BCE after Li rebellions; Song placed under Guangxi; Yuan province;
+      Guangdong from 1369; 16-17th c. migrants pushed Li into the highlands.
+    confidence: medium
+    to_verify: arrival of Kim Mun speakers on Hainan
+    source: britannica_hainan
+
+provincial_seats:
+  # S7 targets; coordinates taken from SEABOR city points where available
+  - {province: Guangdong, seat: Guangzhou, coords: [23.13, 112.95]}
+  - {province: Guangxi,   seat: Guilin,    coords: [25.27, 110.28], to_verify: "Ming/Qing provincial seat"}
+  - {province: Guizhou,   seat: Guiyang,   coords: [26.72, 106.64]}
+  - {province: Hunan,     seat: Changsha,  coords: [28.85, 112.94]}
+  - {province: Hubei,     seat: Wuhan,     coords: [30.62, 114.31]}
+  - {province: Sichuan,   seat: Chengdu,   coords: [30.61, 103.97]}
+  - {province: Yunnan,    seat: Kunming,   coords: [25.05, 102.72]}
+  - {province: Hainan,    seat: Haikou,    coords: [20.04, 110.33], to_verify: "historical seat (Qiongzhou)"}
+
+languages:
+  # id: [region, role]   role: city = Sinitic urban node; local = rural variety
+  Changsha:                    [hunan_core, city]
+  Chengdu:                     [sichuan_core, city]
+  Guangzhou:                   [lingnan_core, city]
+  Kunming:                     [yunnan_core, city]
+  Meixian:                     [lingnan_core, city]
+  Yangjiang:                   [lingnan_core, city]
+  Guiyang:                     [guizhou_core, city]
+  Haikou:                      [hainan, city]
+  Nanning:                     [guangxi_east, city]      # endpoint of S6 line; Han administrative centre
+  Wuhan:                       [hubei_core, city]
+  Xianggang:                   [lingnan_core, city]
+  Guilin:                      [guangxi_east, city]
+  ShuigenCentralSandong:       [guizhou_southeast_frontier, local]   # Sandu
+  RenliEasternSandong:         [guizhou_southeast_frontier, local]   # Rongjiang
+  Pandong:                     [guizhou_southeast_frontier, local]   # Duyun
+  XinfengSonaga:               [yunnan_south_frontier, local]
+  Tuoluo:                      [yunnan_south_frontier, local]
+  LuzhaiLuzhai:                [guangxi_east, local]
+  XiangzhouYunjiang:           [guangxi_east, local]
+  WuxuanHuangmao:              [guangxi_east, local]
+  GangbeiZhongli:              [guangxi_east, local]
+  XingbinQianjiang:            [guangxi_west, local]     # S6 boundary case
+  MashanBaishan:               [guangxi_west, local]
+  DahuaYantan:                 [guangxi_west, local]
+  DuAnBaiwang:                 [guangxi_west, local]
+  Dongnu:                      [guangxi_west, local]     # Bama, Qibainong
+  Nunu:                        [guangxi_west, local]
+  Jiongnai:                    [guangxi_east, local]     # Jinxiu (Dayaoshan)
+  Mien:                        [guangxi_east, local]     # Jinxiu (Dayaoshan)
+  Younuo:                      [guangxi_east, local]     # north of Guilin: outside S6 span, hand-assigned, confidence low
+  EasternLuobuohe:             [guizhou_core, local]
+  WesternLuobuohe:             [guizhou_core, local]
+  Chuanqiandian:               [guizhou_core, local]     # Bijie area (Shuixi) — to verify
+  CentralGuizhouChuanqiandian: [guizhou_core, local]     # Gaopo, Guiyang
+  SouthernGuizhouChuanqiandian: [guizhou_core, local]    # Zongdi, Ziyun
+  NortheastYunnanChuanqiandian: [yunnan_northeast, local] # Shimenkan
+  WesternXiangxi:              [xiangxi, local]
+  EasternXiangxi:              [xiangxi, local]
+  NorthernQiandong:            [guizhou_southeast_frontier, local]  # Yanghao, Taijiang
+  SouthernQiandong:            [guizhou_southeast_frontier, local]  # Yaogao, Congjiang
+  WesternBaheng:               [guizhou_southeast_frontier, local]
+  Numao:                       [guizhou_southeast_frontier, local]  # Yaolu, Libo
+  EasternQiandong:             [hunan_southwest, local]
+  EasternBahen:                [hunan_southwest, local]
+  BiaoMin:                     [hunan_southwest, local]
+  She:                         [hunan_southwest, local]
+  ZaoMin:                      [lingnan_core, local]     # Liannan upland enclave — region date may overstate exposure
+  KimMun:                      [hainan, local]
+
+sources:
+  wiki_qin_baiyue: https://en.wikipedia.org/wiki/Qin_campaign_against_the_Baiyue
+  britannica_guangxi: https://www.britannica.com/place/Guangxi/History
+  wiki_tusi: https://en.wikipedia.org/wiki/Tusi
+  wiki_guizhou: https://en.wikipedia.org/wiki/Guizhou
+  wiki_ortai: https://en.wikipedia.org/wiki/Ortai
+  wiki_miao_1735: https://en.wikipedia.org/wiki/Miao_Rebellion_(1735%E2%80%931736)
+  wiki_miao_1795: https://en.wikipedia.org/wiki/Miao_Rebellion_(1795%E2%80%931806)
+  wiki_miaojiang_wall: https://en.wikipedia.org/wiki/Miaojiang_Great_Wall
+  wiki_fenghuang: https://en.wikipedia.org/wiki/Fenghuang_County
+  wiki_shu: https://en.wikipedia.org/wiki/Shu_(kingdom)
+  wiki_ming_yunnan: https://en.wikipedia.org/wiki/Ming_conquest_of_Yunnan
+  britannica_hainan: https://www.britannica.com/place/Hainan/History
+  herman_1997: "Herman, J. E. (1997). Empire in the Southwest: Early Qing Reforms to the Native Chieftain System. Journal of Asian Studies 56(1): 47-74. doi:10.2307/2646343"
+
+# Before submission: replace encyclopedic sources with Herman (2007)
+# Amid the Clouds and Mist; Herman (1997); Jenks (1994) Insurgency and
+# Social Disorder in Guizhou; Sutton (2003) on the Miao frontier wall;
+# provincial gazetteers for ting foundation years.

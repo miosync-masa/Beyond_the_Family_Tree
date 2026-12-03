@@ -1,0 +1,299 @@
+# =====================================================================
+# External corridor criteria — Spanish colonial corridor (Americas)
+# Beyond the Family Tree / SEED v2
+# =====================================================================
+# PURPOSE
+#   Define corridor membership and corridor intensity from historical
+#   sources ONLY, independently of any borrowing data (WOLD / SABOR /
+#   SEABOR). Answers JLC-1511 Reviewer 2: "corridors are never defined"
+#   and "risk of circularity".
+#
+# FREEZE STATUS
+#   draft_date: 2026-12-03
+#   frozen: true        # set true + commit hash once the authors sign off
+#   frozen_commit: null
+#
+# HONEST DISCLOSURE (to be stated in the paper)
+#   The authors have already seen WOLD-level borrowing results (JLC-1511
+#   submission). Criteria below were compiled from historical sources
+#   without consulting borrowing counts, and coding rules were fixed
+#   before any new analysis. This is a pre-specified, not a blind, design.
+#
+# CODING RULES (fixed before analysis)
+#   R1 sustained_contact_year: first year of a PERMANENT Spanish presence
+#      in or adjacent to the speech community's territory (settlement,
+#      mission, encomienda, or administrative seat). First sightings,
+#      passing expeditions, and failed missions do NOT count.
+#   R2 autonomy_until: last year in which the community remained de facto
+#      outside colonial / state control, if any. null = no documented
+#      long-term autonomy after R1.
+#   R3 governing_audiencia: the FIRST Real Audiencia to hold jurisdiction
+#      over the territory at or after sustained_contact_year (in early
+#      South America no audiencia existed yet at first contact, e.g.
+#      Otavalo 1535 -> Lima 1543; Araucanía 1550 -> Concepción 1565).
+#   R4 distance to institution: great-circle km from the language point
+#      (WOLD/SABOR coordinates, which equal each other here) to the
+#      governing audiencia seat. Computed by script, not hand-entered.
+#   R5 colonial_power: the European power whose administration held the
+#      territory. Non-Spanish languages are corridor-external controls.
+#   R6 confidence: high = date stated directly by a source below;
+#      medium = inferred from an adjacent dated event; low = vague or
+#      single weak source. Low-confidence entries go in sensitivity
+#      analyses only.
+#   R7 Exposure duration = 2000 - sustained_contact_year (reference year
+#      fixed in advance), minus autonomy years where autonomy_until is set.
+# =====================================================================
+
+audiencias:
+  # seat coordinates: modern city centre, approximate (verify before freeze)
+  - id: santo_domingo
+    seat: Santo Domingo
+    founded: 1511
+    notes: suppressed soon after, re-established 1526; moved to Puerto Príncipe (Cuba) after 1795
+    coords: [18.47, -69.89]
+    source: wiki_real_audiencia
+  - id: mexico
+    seat: Mexico City
+    founded: 1527
+    coords: [19.43, -99.13]
+    source: wiki_real_audiencia
+  - id: panama
+    seat: Panamá
+    founded: 1538
+    notes: abolished 1543; re-established 1564; ended 1751
+    coords: [9.01, -79.48]
+    source: wiki_real_audiencia
+  - id: guatemala
+    seat: Santiago de los Caballeros (Antigua)
+    founded: 1543
+    notes: >-
+      decrees 1542/1543; seat at Gracias a Dios from 1544; returned to
+      Santiago 1548-49; abolished 1563 (moved to Panama); re-established 1568
+    coords: [14.56, -90.73]
+    source: wiki_audiencia_guatemala
+  - id: lima
+    seat: Lima
+    founded: 1543
+    notes: created 20 Nov 1542, functioning 1543; lost Charcas 1559, Quito 1563
+    coords: [-12.05, -77.04]
+    source: wiki_audiencia_lima
+  - id: guadalajara
+    seat: Compostela (1548), Guadalajara (from 1560)
+    founded: 1548
+    coords: [20.67, -103.35]
+    source: wiki_real_audiencia
+  - id: santa_fe_bogota
+    seat: Santa Fe de Bogotá
+    founded: 1548
+    coords: [4.71, -74.07]
+    source: wiki_real_audiencia
+  - id: charcas
+    seat: La Plata (Sucre)
+    founded: 1559
+    coords: [-19.05, -65.26]
+    source: wiki_real_audiencia
+  - id: quito
+    seat: Quito
+    founded: 1563
+    notes: sources differ (1563 / 1565)
+    coords: [-0.22, -78.51]
+    source: [wiki_real_audiencia, wiki_audiencia_lima]
+  - id: concepcion
+    seat: Concepción (Penco site)
+    founded: 1565
+    notes: abolished 1575
+    coords: [-36.74, -72.99]
+    source: wiki_real_audiencia
+  - id: santiago_chile
+    seat: Santiago
+    founded: 1609
+    notes: sources differ (1605 / 1609)
+    coords: [-33.45, -70.67]
+    source: wiki_real_audiencia
+  - id: buenos_aires
+    seat: Buenos Aires
+    founded: 1661
+    notes: 1661-1672; re-established 1783
+    coords: [-34.61, -58.38]
+    source: wiki_real_audiencia
+  - id: caracas
+    seat: Caracas
+    founded: 1786
+    coords: [10.49, -66.88]
+    source: wiki_real_audiencia
+  - id: cusco
+    seat: Cusco
+    founded: 1787
+    coords: [-13.53, -71.97]
+    source: wiki_real_audiencia
+
+languages:
+  # coords = WOLD / SABOR language point (identical in both datasets)
+
+  - id: Otomi
+    glottocode: mezq1235
+    coords: [20.1667, -98.8333]
+    colonial_power: Spain
+    sustained_contact_year: 1531
+    autonomy_until: null
+    governing_audiencia: mexico
+    confidence: medium
+    evidence: >-
+      Spanish control of the Otomí outpost of Querétaro began 1531.
+      Glottocode is Mezquital Otomi; the Mezquital lies between Mexico City
+      and Querétaro, so contact there is not later than 1531.
+    to_verify: dated Spanish presence in the Mezquital valley itself
+    source: britannica_queretaro
+
+  - id: ZinacantanTzotzil
+    glottocode: tzot1259
+    coords: [16.8333, -92.8333]
+    colonial_power: Spain
+    first_encounter_year: 1522
+    sustained_contact_year: 1528
+    autonomy_until: null
+    governing_audiencia: mexico   # transferred to guatemala 1530
+    audiencia_history: "mexico until 1530; guatemala thereafter (self-governing 1540-44)"
+    confidence: high
+    evidence: >-
+      Lord of Zinacantán pledged alliance in Dec 1522; Mazariegos founded
+      Villa Real (later Ciudad Real) in 1528; Zinacantán placed in
+      encomienda; remained loyal in the 1528 rebellion.
+    source: wiki_conquest_chiapas
+
+  - id: Qeqchi
+    glottocode: kekc1242
+    coords: [16.0, -89.8333]
+    colonial_power: Spain
+    sustained_contact_year: 1544
+    autonomy_until: null
+    governing_audiencia: guatemala
+    confidence: high
+    evidence: >-
+      Dominicans entered Verapaz (Tezulutlán) c.1544, reaching Chamelco and
+      Tucurú; Verapaz became an alcaldía mayor 1548-1555. Entry was by
+      missionary "peaceful conversion", not military conquest — code
+      contact_mode accordingly.
+    contact_mode: missionary
+    source: wiki_verapaz
+
+  - id: Yaqui
+    glottocode: yaqu1251
+    coords: [27.5, -110.25]
+    colonial_power: Spain
+    sustained_contact_year: 1617
+    autonomy_until: null
+    governing_audiencia: guadalajara
+    confidence: high          # for the year; audiencia assignment medium
+    evidence: >-
+      Yaqui invited Jesuits in 1617; ~80 settlements consolidated into eight
+      mission towns; silver strike 1684 increased settlers; 1740 revolt;
+      Jesuits expelled 1767.
+    contact_mode: missionary
+    to_verify: audiencia jurisdiction over Sinaloa/Sonora in 1617
+    source: unlv_yaqui_mission
+
+  - id: ImbaburaQuechua
+    glottocode: imba1240
+    coords: [0.333333, -78.0]
+    colonial_power: Spain
+    sustained_contact_year: 1535
+    autonomy_until: null
+    governing_audiencia: lima   # quito from 1563
+    audiencia_history: "lima 1543-1563; quito thereafter"
+    confidence: high
+    evidence: >-
+      Benalcázar conquered Ecuador 1534; land in the Otavalo region granted
+      to settlers by 1535; large encomienda incl. Otavalo by mid-1550s with
+      an obraje of up to 500 workers (to Crown 1581); corregimiento de
+      indios of Otavalo formed after the civil wars.
+    contact_mode: settlement_encomienda_obraje
+    source: [encyclopedia_otavalo, borchart_2006]
+
+  - id: Mapudungun
+    glottocode: mapu1245
+    coords: [-38.0, -72.0]
+    colonial_power: Spain   # then Chile
+    first_encounter_year: 1536
+    sustained_contact_year: 1550
+    autonomy_until: 1883
+    governing_audiencia: concepcion   # 1565-75; santiago_chile from 1609
+    confidence: high
+    evidence: >-
+      Almagro reached the Maule c.1536; Valdivia founded Santiago 1541 and
+      Concepción 1550; after 1558 the Biobío became the frontier for three
+      centuries and Araucanía stayed de facto independent through the
+      colonial era; trade grew from the later 18th century; Chilean
+      occupation 1861 - 1 Jan 1883.
+    contact_mode: frontier_trade
+    note: >-
+      Key test case: long contact WITHOUT administrative incorporation.
+      Exposure under R7 is ambiguous; report both raw and autonomy-adjusted.
+    source: [britannica_araucanian_wars, wiki_occupation_araucania]
+
+  - id: Wichi
+    glottocode: wich1264
+    coords: [-22.5, -62.5833]
+    colonial_power: Spain   # then Argentina / Bolivia
+    sustained_contact_year: 1771
+    autonomy_until: null
+    governing_audiencia: charcas
+    confidence: low
+    evidence: >-
+      First mission 1690 unsuccessful (does not count under R1); Franciscan
+      mission of Zenta 1771 received more favourably; missions later decayed.
+      Main Spanish-language contact likely post-independence (to verify).
+    to_verify: [audiencia jurisdiction, 19th-20th c. integration date]
+    source: wiki_wichi
+
+  # ---- corridor-external controls (non-Spanish colonial spheres) ----
+
+  - id: Saramaccan
+    glottocode: sara1340
+    coords: [4.5, -55.5]
+    colonial_power: Netherlands
+    sustained_contact_year: null
+    autonomy_until: 1762   # peace treaty with the Dutch colony
+    governing_audiencia: null
+    confidence: high
+    evidence: Saramaka peace treaty signed 19 Sep 1762 (earlier attempt 1749 failed).
+    source: creolica_saramaka
+
+  - id: Hup
+    glottocode: hupd1244
+    coords: [0.166667, -69.25]
+    colonial_power: Portugal   # Brazilian side of the frontier; to verify
+    sustained_contact_year: null
+    autonomy_until: null
+    governing_audiencia: null
+    confidence: low
+    evidence: In contact with colonization frontiers since the 18th century; source names no colonial power.
+    source: wiki_hupda
+
+  - id: Kalina
+    glottocode: gali1262
+    coords: [5.5, -56.0]
+    colonial_power: null      # TODO: Dutch / French Guiana — not yet sourced
+    sustained_contact_year: null
+    confidence: null
+    source: null
+
+sources:
+  wiki_real_audiencia: https://en.wikipedia.org/wiki/Real_Audiencia
+  wiki_audiencia_guatemala: https://en.wikipedia.org/wiki/Real_Audiencia_of_Guatemala
+  wiki_audiencia_lima: https://en.wikipedia.org/wiki/Real_Audiencia_of_Lima
+  britannica_queretaro: https://www.britannica.com/place/Queretaro-Mexico
+  wiki_conquest_chiapas: https://en.wikipedia.org/wiki/Spanish_conquest_of_Chiapas
+  wiki_verapaz: https://en.wikipedia.org/wiki/Verapaz,_Guatemala
+  unlv_yaqui_mission: https://courses.online.unlv.edu/courses/ANTH/ANTH400C_Lectures/m07/m073.html
+  encyclopedia_otavalo: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/otavalo
+  borchart_2006: "Borchart de Moreno, C. (2006). Otavalo: el proceso de formación de un corregimiento de indios en la audiencia de Quito (1535-1623). Bulletin de l'IFEA."
+  britannica_araucanian_wars: https://www.britannica.com/event/Araucanian-wars
+  wiki_occupation_araucania: https://en.wikipedia.org/wiki/Occupation_of_Araucan%C3%ADa
+  wiki_wichi: https://en.wikipedia.org/wiki/Wich%C3%AD
+  creolica_saramaka: https://creolica.net/Saramaka/saramakaPC.htm
+  wiki_hupda: https://en.wikipedia.org/wiki/Hupda_people
+
+# Before submission: replace encyclopedic sources with primary or
+# peer-reviewed historical references (Gerhard's guides to New Spain /
+# Central America; Hemming; Bengoa for Araucanía).
