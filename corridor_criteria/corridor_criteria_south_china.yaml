@@ -12,7 +12,7 @@
 # FREEZE STATUS
 #   draft_date: 2026-12-03
 #   frozen: true
-#   frozen_commit: null
+#   frozen_commit: see git tag corridor-criteria-v1
 #
 # HONEST DISCLOSURE
 #   Authors ran an exploratory SEABOR pair-sharing script (12_internal_

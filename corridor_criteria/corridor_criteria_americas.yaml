@@ -11,7 +11,7 @@
 # FREEZE STATUS
 #   draft_date: 2026-12-03
 #   frozen: true        # set true + commit hash once the authors sign off
-#   frozen_commit: null
+#   frozen_commit: see git tag corridor-criteria-v1
 #
 # HONEST DISCLOSURE (to be stated in the paper)
 #   The authors have already seen WOLD-level borrowing results (JLC-1511

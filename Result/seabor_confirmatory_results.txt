@@ -1,0 +1,31 @@
+SEABOR confirmatory analysis
+perms=9999 seed=42
+criteria file: corridor_criteria/corridor_criteria_south_china.yaml
+
+=== sample=main (n=38)  annotation=expert ===
+pairs=703  pairs with any sharing=703  mean Y=2.331
+M1 R2=0.250 pairs=703 | GEO: b=+0.075 t=+2.26 p=0.2398  FAM: b=+0.505 t=+15.25 p=0.0001
+M2 R2=0.285 pairs=703 | GEO: b=+0.213 t=+5.33 p=0.0051  FAM: b=+0.505 t=+15.65 p=0.0001  REG: b=+0.233 t=+5.88 p=0.0001
+M3 R2=0.362 pairs=703 | GEO: b=+0.100 t=+2.53 p=0.1957  FAM: b=+0.523 t=+17.09 p=0.0001  REG: b=+0.151 t=+3.91 p=0.0012  EXP: b=+0.294 t=+9.20 p=0.0001
+partial Mantel r(Y,REG|GEO,FAM) = +0.217  p=0.0001
+
+=== sample=main (n=38)  annotation=auto ===
+pairs=703  pairs with any sharing=703  mean Y=1.656
+M1 R2=0.314 pairs=703 | GEO: b=-0.101 t=-3.20 p=0.0543  FAM: b=+0.537 t=+16.98 p=0.0001
+M2 R2=0.334 pairs=703 | GEO: b=+0.003 t=+0.07 p=0.9681  FAM: b=+0.538 t=+17.25 p=0.0001  REG: b=+0.175 t=+4.57 p=0.0008
+M3 R2=0.380 pairs=703 | GEO: b=-0.084 t=-2.15 p=0.2005  FAM: b=+0.551 t=+18.27 p=0.0001  REG: b=+0.112 t=+2.93 p=0.0082  EXP: b=+0.226 t=+7.17 p=0.0004
+partial Mantel r(Y,REG|GEO,FAM) = +0.170  p=0.0006
+
+=== sample=sensitivity_all (n=48)  annotation=expert ===
+pairs=1128  pairs with any sharing=1128  mean Y=1.835
+M1 R2=0.197 pairs=1128 | GEO: b=+0.029 t=+1.05 p=0.6455  FAM: b=+0.447 t=+16.51 p=0.0001
+M2 R2=0.217 pairs=1128 | GEO: b=+0.126 t=+3.92 p=0.0863  FAM: b=+0.449 t=+16.79 p=0.0001  REG: b=+0.173 t=+5.43 p=0.0002
+M3 R2=0.352 pairs=703 | GEO: b=+0.039 t=+0.98 p=0.6332  FAM: b=+0.511 t=+16.59 p=0.0001  REG: b=+0.135 t=+3.47 p=0.0026  EXP: b=+0.301 t=+9.34 p=0.0002
+partial Mantel r(Y,REG|GEO,FAM) = +0.160  p=0.0002
+
+=== sample=sensitivity_all (n=48)  annotation=auto ===
+pairs=1128  pairs with any sharing=1128  mean Y=1.290
+M1 R2=0.249 pairs=1128 | GEO: b=-0.124 t=-4.75 p=0.0103  FAM: b=+0.464 t=+17.72 p=0.0001
+M2 R2=0.263 pairs=1128 | GEO: b=-0.044 t=-1.41 p=0.4488  FAM: b=+0.465 t=+17.93 p=0.0001  REG: b=+0.142 t=+4.57 p=0.0005
+M3 R2=0.361 pairs=703 | GEO: b=-0.142 t=-3.58 p=0.0297  FAM: b=+0.517 t=+16.88 p=0.0001  REG: b=+0.092 t=+2.38 p=0.0233  EXP: b=+0.240 t=+7.51 p=0.0003
+partial Mantel r(Y,REG|GEO,FAM) = +0.135  p=0.0003
