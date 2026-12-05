@@ -38,3 +38,28 @@ Known limits, stated before coding:
   separately, and identical answers are expected.
 - Durations come only from the description text; they are not checked
   against outside sources at this stage.
+
+## Round results
+
+| Round | variable | Claude x human | Codex x human | Claude x Codex (308) | Outcome |
+|---|---|---|---|---|---|
+| 1 (2026-12-05) | dominance | 0.604 | 0.693 | 0.813 | below 0.80 |
+| 1 | mode | 0.674 | 0.664 | 0.795 | reported |
+| 1 | channel | 0.477 | 0.533 | 0.818 | reported |
+| 1 | duration_class | 0.702 | 0.457 | 0.681 | reported |
+
+Round 1 diagnosis: the instructions left four dominance cases undecided
+(direction of rule; no mention of rule; several layers in one description;
+social rather than political dominance). The human decided them
+(2026-12-05), and they were written as rules D1-D6 in
+`INSTRUCTIONS_situation_coder.md` (round 2), together with one clarification
+of how a century is converted into years. Round 1 files are in `round1/`.
+
+## Round 2 procedure
+
+- New gold sample `gold_sample_round2_for_human.csv`: 60 situations not in the
+  round 1 gold sample (50 with a description, 10 without), random seed 4242.
+  The human codes it without seeing any model output.
+- Both models recode all 308 situations with the round 2 instructions:
+  `labels_claude_B_r2.jsonl`, `labels_codex_B_r2.jsonl`.
+- Same threshold (0.80 on dominance) and the same adjudication rule.

@@ -32,6 +32,32 @@ community during this contact?
 Prestige alone is not dominance. "Cultural model", "religious language" or
 "language of learning" is NO unless political control is also described.
 
+Rules for dominance (ROUND 2; apply in this order):
+
+D1. Direction. Only power held BY the source side OVER the recipient
+    community counts. If the recipient side ruled the source side (for
+    example, the recipient's state annexed or settled the source speakers'
+    land), code NO.
+D2. Several layers. If the description covers several periods or channels
+    for this situation and ANY of them states political or administrative
+    control by the source side over the recipient, code YES.
+D3. Absence. If the text describes how contact happened (trade, merchants,
+    sailors, mission, schooling, media, neighbours, intermarriage, slaves,
+    workers, goods, writing) and says nothing about political control by the
+    source side, code NO. This also applies to a situation name without a
+    description when the name itself states such a channel (e.g. "Contact
+    with Indian merchants").
+D4. Social, demographic or economic dominance ("dominant society",
+    "majority", "upper hand" in a patron-client relationship) without
+    political or administrative control is NO.
+D5. Intermediaries. Dominance concerns the source named in the situation. If
+    the named source is described only as an intermediary and political
+    control was held by another party, code NO.
+D6. UNCLEAR is used only when the text gives no account of the contact at all
+    (a bare name such as "Spanish contact" or "Greek contact", "No
+    information", "Not applicable"), or when it explicitly says the nature of
+    the contact is unknown.
+
 ## Variable 2: mode (pick the single main channel of contact described)
 
 - `CONQUEST_COLONIAL`: conquest, colonial rule, state administration, settlement by a ruling group.
@@ -62,8 +88,11 @@ How long did this contact last, according to the text?
 - `UNCLEAR`: the text gives no dates, centuries or periods from which the length follows.
 
 Where the text gives dates or centuries, also give `start_year` and `end_year`
-(integers; negative for BCE; centuries as their midpoint unless the text says
-"beginning"/"end"; "until today" or "ongoing" = 2009, the year of WOLD). If the
+(integers; negative for BCE; "until today" or "ongoing" = 2009, the year of
+WOLD). A century given as the whole period ("in the 19th century") spans the
+full century (1800 to 1900); a century given as a start or end point ("since
+the 16th century", "until the 12th century") is its midpoint (1550, 1150)
+unless the text says "beginning" or "end". If the
 text does not give them, use null. Do not estimate dates the text does not give.
 
 ## Output
@@ -74,4 +103,4 @@ One JSON object per line, in the input order, with exactly these keys:
 {"situation_id": "...", "dominance": "YES|NO|UNCLEAR", "mode": "...", "channel": "...", "duration_class": "...", "start_year": null, "end_year": null, "reason": "one sentence quoting or citing the text"}
 ```
 
-Files: Claude Code writes `labels_claude_B.jsonl`; Codex writes `labels_codex_B.jsonl`.
+Files (round 2): Claude Code writes `labels_claude_B_r2.jsonl`; Codex writes `labels_codex_B_r2.jsonl`.
