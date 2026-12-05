@@ -1,0 +1,37 @@
+PRIMARY (Replacement vs Coexistence; strata language x duration_class)
+[primary] informative languages=18 (Archi, Bezhta, Dutch, English, Hausa, Indonesian, Japanese, Kanuri, KildinSaami, LowerSorbian, Malagasy, Otomi, Romanian, Saramaccan, Swahili, TarifiytBerber, Thai, Vietnamese)
+  n forms KOTO=898 MONO=656
+  logOR_MH dominance|KOTO=0.236  |MONO=0.123
+  T=0.114  one-sided p=0.4097
+  DECISION: NOT SUPPORTED
+
+REPORTED, NOT DECISIVE
+[Replacement vs Insertion+Coexistence] informative languages=24 (Archi, Bezhta, Dutch, English, Gawwada, Hausa, Hawaiian, ImbaburaQuechua, Indonesian, Japanese, Kalina, Kanuri, Ket, KildinSaami, LowerSorbian, Malagasy, Otomi, Romanian, Saramaccan, Swahili, TarifiytBerber, Thai, Vietnamese, WhiteHmong)
+  n forms KOTO=1670 MONO=2036
+  logOR_MH dominance|KOTO=0.146  |MONO=0.136
+  T=0.010  one-sided p=0.4821
+[strata language only] informative languages=18 (Archi, Bezhta, Dutch, English, Hausa, Indonesian, Japanese, Kanuri, KildinSaami, LowerSorbian, Malagasy, Otomi, Romanian, Saramaccan, Swahili, TarifiytBerber, Thai, Vietnamese)
+  n forms KOTO=898 MONO=656
+  logOR_MH dominance|KOTO=0.113  |MONO=0.204
+  T=-0.091  one-sided p=0.5943
+[leave-one-language-out T, primary]
+  without Archi: T=0.124
+  without Bezhta: T=0.114
+  without Dutch: T=0.147
+  without English: T=0.347
+  without Hausa: T=0.073
+  without Indonesian: T=0.449
+  without Japanese: T=0.043
+  without Kanuri: T=0.097
+  without KildinSaami: T=0.119
+  without LowerSorbian: T=0.114
+  without Malagasy: T=0.117
+  without Otomi: T=0.114
+  without Romanian: T=-0.583
+  without Saramaccan: T=0.114
+  without Swahili: T=0.111
+  without TarifiytBerber: T=0.114
+  without Thai: T=0.110
+  without Vietnamese: T=0.114
+[EMOTION descriptive] dominance=YES: n=47 replacement rate=0.404
+[EMOTION descriptive] dominance=NO: n=105 replacement rate=0.295
