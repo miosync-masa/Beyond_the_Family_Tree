@@ -1,0 +1,151 @@
+concept_id,gloss,definition,category,label
+323,FAT (ORGANIC SUBSTANCE),Esters of three fatty acid chains and the alcohol glycerol which form a semi-solid substance in room temperature and occur in animals and plants.,Person/Thing,BODY_NATURE
+1032,CITIZEN,"A native or naturalized member of a state or nation who owes allegiance, bears responsibilities and obtains rights, including protection, from the government.",Person/Thing,KOTO
+1848,QUARREL,A loud or noisy verbal confrontation between two or more people.,Person/Thing,KOTO
+155,CHOP,"To chop wood, or to chop meat, vegetables etc. into small pieces.",Action/Process,BODY_NATURE
+2648,HAIR (HEAD),The hair on the head of humans (rather than the hair in general or the hair on the body).,Person/Thing,BODY_NATURE
+2254,FATHER-IN-LAW (OF WOMAN),The father-in-law of a woman.,Person/Thing,KOTO
+263,HERDSMAN,A man who looks after a herd of animals.,Person/Thing,KOTO
+1575,COCKROACH,The most primitive of the living winged insects.,Person/Thing,LIVING
+501,LIFT,To cause an object to have a higher location than previously.,Action/Process,BODY_NATURE
+760,KNOT,A loop of string or any other long flexible material which cannot be untied without pulling part of the string through the loops.,Person/Thing,MONO
+1368,BREAD,"A common food made mainly from flour, water and yeast and produced by kneading and baking a dough.",Person/Thing,MONO
+336,PADLOCK,A detachable lock that can be used to secure something by means of a sliding or hinged shackle.,Person/Thing,MONO
+1150,THUNDER,Sound produced by fast air expansion induced by a lightning.,Person/Thing,BODY_NATURE
+610,PORT,"Area of water next to the coast, often surrounded by thick walls, where ships and boats can be sheltered.",Person/Thing,MONO
+1174,YESTERDAY,The day before today.,Other,KOTO
+1557,BEGINNING,The beginning of an activity or event.,Person/Thing,KOTO
+1363,VOICE,The sound and tones human beings are able to produce with the vocal cords.,Person/Thing,BODY_NATURE
+122,CART,"A two-wheeled vehicle, commonly without springs, drawn by mules, oxen, or the like, used for the conveyance of heavy goods.",Person/Thing,MONO
+882,PARROT,"Any bird of the order Psittaciformes, many species of which are colourful and able to mimic human speech.",Person/Thing,LIVING
+174,PROUD,"Feeling greatly pleased, or satisfied by something or someone that is highly honorable or creditable to oneself.",Property,EMOTION
+930,VILLAGE,"A group of houses and other buildings, such as a church, a school and some shops, which is smaller than a town, usually in the countryside.",Person/Thing,KOTO
+1725,CORRECT (RIGHT),To be in accordance with expectations.,Property,KOTO
+164,KANGAROO,A marsupial from the family Macropodidae having powerful hind legs and large feet for leaping.,Person/Thing,LIVING
+1899,MAD,Mentally ill.,Property,EMOTION
+840,CORMORANT,"Medium sized, black water bird from the family of the cormorants (Phalacrocoracidae), scientific name: Phalacrocorax carbo",Person/Thing,LIVING
+1294,ZERO,The integer zero (0).,Number,FUNCTION
+1756,WIDOW,A woman whose spouse has died.,Person/Thing,KOTO
+539,NEST,"A nest is a structure built by vertebrates to hold its eggs, its offspring, or occasionally the animal itself and may be composed of organic material such as twigs, grass, and leaves, or may be a simple depression in the ground, or a hole in a rock, tree, or building.",Person/Thing,BODY_NATURE
+1690,FENCE,Delimitation for an area.,Person/Thing,MONO
+110,MOTOR,A machine in which power is applied to do work by the conversion of various forms of energy into mechanical force and motion.,Person/Thing,MONO
+1205,TONGUE,"The flexible muscular organ in the mouth that is used to move food around, for tasting and that is moved into various positions to modify the flow of air from the lungs in order to produce different sounds.",Person/Thing,BODY_NATURE
+601,LIE (MISLEAD),To knowingly say something that is untrue.,Action/Process,KOTO
+1452,PUSH,"To apply a force to (an object), in order that it moves away from the origin of the force that was applied.",Action/Process,BODY_NATURE
+1840,BUILD,To form by combining materials or parts.,Action/Process,KOTO
+48,BE SILENT,To stop speaking or making noise.,Action/Process,KOTO
+154,UDDER,An organ in female quadruped mammals which consists of mammary glands and has several teats.,Person/Thing,BODY_NATURE
+1886,ARMPIT,The hollow under the upper part of the arm at the shoulder.,Person/Thing,BODY_NATURE
+2693,MATERNAL AUNT (MOTHER'S SISTER),The sister of one's mother.,Person/Thing,KOTO
+1133,MATCH,A stick with inflammable substance on one end that can be set on fire by friction.,Person/Thing,MONO
+578,KISS,To touch with the lips to express love or affection.,Action/Process,KOTO
+1446,COME,"To move toward or to reach either the speaker, the person spoken to, or the subject of the speaker's narrative.",Action/Process,BODY_NATURE
+1773,GRAVE,A place (commonly marked with a headstone) where one or more people are buried (usually in a coffin underneath the ground).,Person/Thing,MONO
+1681,WAIST,"In human beings, the part between the thorax and hips.",Person/Thing,BODY_NATURE
+3294,BRAID (VERB) OR WEAVE (BASKET),"To braid together hair, threads, strings, twigs etc. in order to create a larger string-like object or to weave a basket or use similar techniques for creating other objects.",Action/Process,KOTO
+332,RAG,"A piece of old cloth; a tattered piece of cloth; a shred, a tatter.",Person/Thing,MONO
+1587,SMELL (STINK),To give off a smell that can be perceived by the nose.,Action/Process,BODY_NATURE
+700,CARRY,To lift and bring to somewhere else; to transport by lifting.,Action/Process,BODY_NATURE
+593,POTATO,"A tuberous plant, Solanum tuberosum, often eaten as a starchy vegetable, particularly in the Americas and Europe.",Person/Thing,LIVING
+1302,FORK,A utensil with spikes used to put solid food into the mouth.,Person/Thing,MONO
+3217,TIN OR TINPLATE,A metallic element with symbol Sn or a thin sheet of steel coated with tin to prevent rusting.,Person/Thing,MONO
+911,TEMPLE,A house of worship and spiritual activities.,Person/Thing,MONO
+969,CIGARETTE,"A product manufactured out of cured and finely cut leaves, which are rolled or stuffed into a paper-wrapped cylinder for smoking.",Person/Thing,MONO
+628,LEAF,"The main organ of photosynthesis and transpiration in higher plants, usually consisting of a flat green blade attached to the stem directly or by a stalk.",Person/Thing,BODY_NATURE
+1448,HOLD,To grasp or grip (particularly with the hand) so that the object does not end up at the surface below.,Action/Process,BODY_NATURE
+1204,BARK,The exterior covering of the trunk and branches of a tree.,Person/Thing,BODY_NATURE
+703,SOON,In a near future.,Other,FUNCTION
+913,CROW,"A bird, usually black, of the genus Corvus, having a strong conical beak, with projecting bristles; it has a harsh, croaking call.",Person/Thing,LIVING
+1202,BIG,Of a great size.,Property,BODY_NATURE
+706,DARK,Having an absolute or (more often) relative lack of light.,Property,BODY_NATURE
+1627,CHAIN,A series of interlocked rings or links forming a flexible length.,Person/Thing,MONO
+1931,BEESWAX,A yellowish or dark brown wax secreted by honeybees for constructing honeycombs.,Person/Thing,BODY_NATURE
+1876,REINDEER,"An Arctic and Subarctic-dwelling deer (Rangifer tarandus), a number of subspecies exist.",Person/Thing,LIVING
+1358,ENEMY,"Someone who is hostile to, feels hatred towards, opposes the interests of, or intends injury to someone else.",Person/Thing,KOTO
+1870,ANCHOR,"Something, usually a heavy piece of metal with points which dig into the sea-bed, used to hold a boat in one position.",Person/Thing,MONO
+1735,TEAR (SHRED),To pull at something in such a way that it ends up divided.,Action/Process,BODY_NATURE
+1807,AFTERNOON,"The part of the day which follows noon, between noon and evening.",Person/Thing,KOTO
+1869,BUY,To obtain in exchange for money or goods.,Action/Process,KOTO
+305,GRANDPARENTS,The parents of someone's parent.,Person/Thing,KOTO
+1584,BLISTER,"A small bubble on the skin, that contains watery fluid and is caused by heat, pressure or infection.",Person/Thing,BODY_NATURE
+482,NOBLE,Someone of aristocratic blood.,Person/Thing,KOTO
+102,COMMON COLD (DISEASE),"A contagious, viral infectious disease of the upper respiratory system; common symptoms include cough, sore throat, runny nose, nasal congestion and sneezing.",Person/Thing,BODY_NATURE
+920,GRAPE,"A small, round, smooth-skinned edible fruit, usually purple, red, or green, that grows in bunches on certain vines.",Person/Thing,LIVING
+980,HEEL,The part of the human foot on the backside where it becomes the leg.,Person/Thing,BODY_NATURE
+310,HEAD LOUSE,A parasitic insect which lives among the hairs on the head of a human and feeds on blood.,Person/Thing,LIVING
+1906,SOUR,"Having an acid, sharp or tangy taste.",Property,BODY_NATURE
+1247,EAR,"The organ of hearing, consisting of the pinna, auditory canal, eardrum, malleus, incus, stapes and cochlea.",Person/Thing,BODY_NATURE
+860,CAUSE,That which brings about any condition or produces any effect.,Person/Thing,UNCLEAR
+1242,FEW,"More than one, but not as many as usual or as expected.",Other,FUNCTION
+938,MARE,An adult female horse.,Person/Thing,LIVING
+1068,COURT,"An organ of the government, belonging to the judicial department, whose function is the application of the laws to controversies brought before it and the public administration of justice.",Person/Thing,KOTO
+262,HE OR SHE OR IT,"Third person singular pronoun, regardless of gender/sex.",Other,FUNCTION
+40,ENVY,"A feeling of discontent or covetousness with regard to another's advantages, success, possessions, etc.",Person/Thing,EMOTION
+256,FOOD,A substance that can be ingested and utilized by the organism as a source of nutrition and energy.,Person/Thing,MONO
+1547,SOUP,"A cooked, liquid dish (made from meat or vegetables that are mixed with broth in a pot) that is often sold in tins.",Person/Thing,MONO
+1458,SAY,To utter specific words or notions.,Action/Process,KOTO
+1964,ALONE,Without any others being included or involved.,Property,KOTO
+1794,FURROW,The cut made in a field by a plough.,Person/Thing,MONO
+759,SILVER,A very ductile malleable brilliant greyish-white element with symbol Ar and atomic number 47 having the highest electrical and thermal conductivity of any metal.,Person/Thing,MONO
+354,POUND,"To strike hard, usually repeatedly.",Action/Process,BODY_NATURE
+687,NOTHING,Not anything.,Other,FUNCTION
+1171,MIRROR,"A smooth surface, usually made of glass with reflective material painted on the underside, that reflects light so as to give an image of what is in front of it.",Person/Thing,MONO
+1892,TOUCH,To be in physical contact with.,Action/Process,BODY_NATURE
+963,BOOK,"A collection of leaves of paper, parchment or other material, usually bound or fastened together within covers, containing writing of any type or blank pages for future inscription.",Person/Thing,MONO
+1538,SCORPION,"An arthropod with eight legs, belonging to the order Scorpiones in the class Arachnida.",Person/Thing,LIVING
+1507,FRUIT,A botanical fruit that can be eaten raw used as food.,Person/Thing,LIVING
+779,PART,A seperate unit of a larger whole.,Person/Thing,UNCLEAR
+492,THREE,The natural number three (3).,Number,FUNCTION
+3448,SIEVE OR STRAIN,To separate solids from each other by passing through a sieve or other straining device or to separate or isolate components from a liquid with the help of a filter.,Action/Process,KOTO
+303,ABSTAIN FROM FOOD,To refrain from eating.,Action/Process,KOTO
+707,REMEMBER,To recall from memory.,Action/Process,EMOTION
+1985,PATERNAL UNCLE (FATHER'S BROTHER),The brother of one’s father.,Person/Thing,KOTO
+180,CALL BY NAME,"To give a name or designation of a common noun that, e.g., reflects a quality.",Action/Process,KOTO
+2255,FATHER-IN-LAW (OF MAN),The father-in-law of a man.,Person/Thing,KOTO
+375,SNIFF,"To make a short, audible inhalation, through the nose, as if to smell something.",Action/Process,BODY_NATURE
+1926,OINTMENT,A semisolid preparation intended for external application to the skin or mucous membranes. (source: UMLS),Person/Thing,MONO
+1753,TOP,Highest and most elevated point.,Person/Thing,BODY_NATURE
+162,HICCOUGH,To have spasms of the diaphragm.,Action/Process,BODY_NATURE
+1391,TOWN,"An area with residential districts, shops and amenities, and its own local government.",Person/Thing,KOTO
+1061,ARMOUR,"Clothing that soldiers wear to protect themselves during combat. Historically made of leather or metal, today special materials like kevlar are used.",Person/Thing,MONO
+418,FOR A LONG TIME,(Of an action or state) to last a long period of time.,Other,FUNCTION
+3450,HOW MANY PIECES,Which quantity? (for countable nouns),Other,FUNCTION
+1602,WAKE UP,To stop sleeping.,Action/Process,BODY_NATURE
+1019,RIGHT,Something that is on the right side relative to another object.,Property,BODY_NATURE
+1890,BELIEVE,To be confident about something.,Action/Process,EMOTION
+1156,OPEN,"To make the inside something accessible by moving an obstacle aside (e.g. a door or covering), or to move said obstacle.",Action/Process,BODY_NATURE
+1067,JUDGMENT,"The official and authentic decision of a court of justice upon the respective rights and claims of the parties to an action or suit therein litigated and submitted to its determination, the final decision of the court resolving the dispute and determining the rights and obligations of the parties.",Person/Thing,KOTO
+1160,THIEF,Someone who takes property belonging to someone else with the intention of keeping it or selling it.,Person/Thing,KOTO
+1903,SWELLING,Abnormal protuberance or localized enlargement.,Person/Thing,BODY_NATURE
+391,BLESS,To make something blessed; to confer blessing upon.,Action/Process,KOTO
+1844,BOAT,"A craft used for transportation of goods, fishing, racing, recreational cruising, or military use on or in the water, propelled by oars or outboard motor or inboard motor or by wind.",Person/Thing,MONO
+1104,NURSE,A person trained to provide care for the sick.,Person/Thing,KOTO
+1297,LEG,The limb of an animal (including humans) that extends from the groin to the ankle.,Person/Thing,BODY_NATURE
+1645,SHORT,Small in length by comparison.,Property,BODY_NATURE
+1370,MONTH,"A period into which a year is divided, historically based on the phases of the moon. In the Gregorian calendar there are twelve months.",Person/Thing,KOTO
+1497,POSTCARD,A rectangular piece of thick paper or thin cardboard intended to be written on and mailed without an envelope.,Person/Thing,MONO
+2003,FLOW,To move as a fluid from one position to another (e.g. of water or of people).,Action/Process,BODY_NATURE
+128,MUMBLE,To speak unintelligibly and without articulating.,Action/Process,KOTO
+1916,GILL,The breathing organ of fish and other aquatic animals.,Person/Thing,BODY_NATURE
+1240,NOT,Negates the meaning of the modified verb or adjective.,Other,FUNCTION
+300,RATTLE,A wooden instrument that makes a loud knocking noise [used by people watching football games].,Person/Thing,MONO
+265,FOWL,A bird that is kept for its meat and eggs.,Person/Thing,LIVING
+3456,CRAWL OR CREEP,To move using ones hands and knees or with one's belly touching the ground.,Action/Process,BODY_NATURE
+335,MEETING HOUSE,A building where people meet for a purpose.,Person/Thing,MONO
+221,FIRE,"The state of combustion in which inflammable material burns, producing heat, flames and often smoke.",Person/Thing,BODY_NATURE
+409,FORKED BRANCH,At this point a branch is forked into two or more branches.,Person/Thing,BODY_NATURE
+1107,GO OUT,To move out of or depart from.,Action/Process,BODY_NATURE
+1074,FISHHOOK,A metal hook for catching fish.,Person/Thing,MONO
+712,RICH,Possessing in abundance a particular trait.,Property,KOTO
+906,TREE,Any large woody perennial plant with a distinct trunk giving rise to branches or leaves at some distance from the ground.,Person/Thing,LIVING
+698,WISE,Showing good judgement or the benefit of experience.,Property,KOTO
+1764,OBSCURE,"Known vaguely or incompletely, if at all.",Property,UNCLEAR
+1689,SMOKE (INHALE),To inhale smoke from for example a cigarette or a cigar.,Action/Process,KOTO
+1831,MEET,"To encounter a person, either intentionally or by chance.",Action/Process,KOTO
+711,TALL,Having a vertical extent greater than the average.,Property,BODY_NATURE
+1537,SPRINGTIME,"Traditionally the first of the four seasons, the season of growth with an ever increasing amount of daytime.",Person/Thing,KOTO
+277,SPINDLE,A stick used in spinning fiber into thread.,Person/Thing,MONO
+1477,KEEP,To retain possession of something.,Action/Process,KOTO
+241,TREE STUMP,A small remaining portion of the trunk of a tree with the roots still in the ground.,Person/Thing,BODY_NATURE
+10,FIREWOOD,Wood intended to be burned.,Person/Thing,MONO
+393,CIRCUMCISION,"The act of excising or amputating the prepuce (the foreskin on penises, the clitoral hood on clitorises)",Person/Thing,KOTO
