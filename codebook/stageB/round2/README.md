@@ -47,6 +47,10 @@ Known limits, stated before coding:
 | 1 | mode | 0.674 | 0.664 | 0.795 | reported |
 | 1 | channel | 0.477 | 0.533 | 0.818 | reported |
 | 1 | duration_class | 0.702 | 0.457 | 0.681 | reported |
+| 2 (2026-12-05) | dominance | 0.942 | 0.970 | 0.919 | passed |
+| 2 | mode | 0.777 | 0.822 | 0.816 | reported |
+| 2 | channel | 0.756 | 0.899 | 0.895 | reported |
+| 2 | duration_class | 0.921 | 0.787 | 0.749 | reported; adjudicated (used as a stratum) |
 
 Round 1 diagnosis: the instructions left four dominance cases undecided
 (direction of rule; no mention of rule; several layers in one description;
@@ -57,9 +61,17 @@ of how a century is converted into years. Round 1 files are in `round1/`.
 
 ## Round 2 procedure
 
-- New gold sample `gold_sample_round2_for_human.csv`: 60 situations not in the
+- New gold sample `round2/gold_sample_round2_for_human.csv`: 60 situations not in the
   round 1 gold sample (50 with a description, 10 without), random seed 4242.
   The human codes it without seeing any model output.
 - Both models recode all 308 situations with the round 2 instructions:
   `labels_claude_B_r2.jsonl`, `labels_codex_B_r2.jsonl`.
 - Same threshold (0.80 on dominance) and the same adjudication rule.
+
+
+Final codes: `stageB_final_codes.csv`, produced by `round2/merge_final_codes.py`.
+dominance and duration_class (both used by the test) take the agreed value,
+or the human's adjudication where the models disagree (blank = UNCLEAR).
+mode and channel are not used by the test; disagreements there are set to
+UNCLEAR. The Claude coder's own report on undecided points is kept as
+`round2/claude_coder_report_r2.txt`.
