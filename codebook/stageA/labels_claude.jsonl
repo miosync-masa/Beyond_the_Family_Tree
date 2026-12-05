@@ -1,0 +1,1458 @@
+{"concept_id": "2", "label": "BODY_NATURE", "reason": "Dust is a naturally occurring substance of the environment rather than a made or traded thing."}
+{"concept_id": "3", "label": "KOTO", "reason": "Courage is an abstract property of character."}
+{"concept_id": "6", "label": "BODY_NATURE", "reason": "An earthquake is a natural phenomenon."}
+{"concept_id": "7", "label": "KOTO", "reason": "Gathering is an action."}
+{"concept_id": "8", "label": "KOTO", "reason": "Cursing is a speech action tied to belief."}
+{"concept_id": "9", "label": "KOTO", "reason": "Announcing is a communicative action."}
+{"concept_id": "10", "label": "MONO", "reason": "Firewood is a concrete material prepared for use as fuel."}
+{"concept_id": "11", "label": "BODY_NATURE", "reason": "Darkness is a natural phenomenon, the absence of light."}
+{"concept_id": "12", "label": "KOTO", "reason": "Midday is a time of day, a unit of time."}
+{"concept_id": "13", "label": "KOTO", "reason": "Deceit is an act or practice."}
+{"concept_id": "14", "label": "MONO", "reason": "A yoke is a device, an artefact."}
+{"concept_id": "16", "label": "MONO", "reason": "A sled is a vehicle, an artefact."}
+{"concept_id": "17", "label": "BODY_NATURE", "reason": "The eyelid is a body part."}
+{"concept_id": "18", "label": "BODY_NATURE", "reason": "The earlobe is a body part."}
+{"concept_id": "19", "label": "MONO", "reason": "A fishing line is a tool, an artefact."}
+{"concept_id": "21", "label": "KOTO", "reason": "Tasting something is an action."}
+{"concept_id": "23", "label": "MONO", "reason": "Rye is a plant used as cereal."}
+{"concept_id": "24", "label": "KOTO", "reason": "Praying is a religious practice."}
+{"concept_id": "27", "label": "BODY_NATURE", "reason": "Air is a natural substance of the atmosphere."}
+{"concept_id": "31", "label": "MONO", "reason": "A pan is a cooking utensil, an artefact."}
+{"concept_id": "32", "label": "BODY_NATURE", "reason": "Earwax is a bodily secretion."}
+{"concept_id": "33", "label": "MONO", "reason": "A nettle is a plant."}
+{"concept_id": "36", "label": "BODY_NATURE", "reason": "Pubic hair is part of the body."}
+{"concept_id": "37", "label": "KOTO", "reason": "Liberating is a social action."}
+{"concept_id": "38", "label": "KOTO", "reason": "Spreading out is an action."}
+{"concept_id": "40", "label": "KOTO", "reason": "Envy is an emotion."}
+{"concept_id": "42", "label": "KOTO", "reason": "Having a bad smell is a property."}
+{"concept_id": "43", "label": "KOTO", "reason": "Leading is an action."}
+{"concept_id": "44", "label": "KOTO", "reason": "Injuring is an action."}
+{"concept_id": "46", "label": "KOTO", "reason": "Hollowing out is an action."}
+{"concept_id": "48", "label": "KOTO", "reason": "Being silent is a behaviour, an action."}
+{"concept_id": "49", "label": "KOTO", "reason": "Refusing is a social action."}
+{"concept_id": "52", "label": "BODY_NATURE", "reason": "Shivering is an involuntary bodily process."}
+{"concept_id": "55", "label": "KOTO", "reason": "Whispering is a speech action."}
+{"concept_id": "56", "label": "KOTO", "reason": "Bad luck is an event and a notion of fortune."}
+{"concept_id": "59", "label": "BODY_NATURE", "reason": "Electricity is defined as natural phenomena caused by electric charge."}
+{"concept_id": "60", "label": "MONO", "reason": "Oat is a plant grown for its seed."}
+{"concept_id": "64", "label": "MONO", "reason": "A pin is a small device, an artefact."}
+{"concept_id": "65", "label": "KOTO", "reason": "An ambush is an act."}
+{"concept_id": "66", "label": "KOTO", "reason": "Kneeling is a voluntary action."}
+{"concept_id": "67", "label": "BODY_NATURE", "reason": "Embers are a state of fire, a natural phenomenon."}
+{"concept_id": "68", "label": "KOTO", "reason": "A tattoo is a body-decoration practice rather than a separable thing."}
+{"concept_id": "70", "label": "KOTO", "reason": "Brackish is a property of water."}
+{"concept_id": "72", "label": "BODY_NATURE", "reason": "A claw is an animal body part."}
+{"concept_id": "73", "label": "BODY_NATURE", "reason": "A beak is an animal body part."}
+{"concept_id": "76", "label": "UNCLEAR", "reason": "A young man is a person by life stage, which fits none of thing, practice or natural object clearly."}
+{"concept_id": "77", "label": "UNCLEAR", "reason": "A young woman is a person by life stage, which fits none of thing, practice or natural object clearly."}
+{"concept_id": "78", "label": "UNCLEAR", "reason": "A demonstrative is a grammatical word that the definitions do not decide."}
+{"concept_id": "80", "label": "MONO", "reason": "A doorpost is part of a building."}
+{"concept_id": "81", "label": "KOTO", "reason": "A fathom is a unit of measurement."}
+{"concept_id": "82", "label": "KOTO", "reason": "Anger is an emotion."}
+{"concept_id": "83", "label": "KOTO", "reason": "Forbidding is a social action."}
+{"concept_id": "85", "label": "KOTO", "reason": "Giving back is a social action."}
+{"concept_id": "88", "label": "BODY_NATURE", "reason": "The definition describes a natural habitation of bees, as in a hollow tree."}
+{"concept_id": "89", "label": "KOTO", "reason": "A native country is a social and political relation to a place."}
+{"concept_id": "90", "label": "KOTO", "reason": "Innocence is an abstract moral or legal property."}
+{"concept_id": "93", "label": "KOTO", "reason": "Milking is a husbandry action."}
+{"concept_id": "95", "label": "MONO", "reason": "A sandfly is an animal."}
+{"concept_id": "97", "label": "UNCLEAR", "reason": "A spatial preposition is a grammatical relation the definitions do not decide."}
+{"concept_id": "98", "label": "KOTO", "reason": "Totality is an abstract quantity."}
+{"concept_id": "100", "label": "KOTO", "reason": "Faithfulness is an attitude and abstract property."}
+{"concept_id": "101", "label": "KOTO", "reason": "Boasting is a social action."}
+{"concept_id": "102", "label": "BODY_NATURE", "reason": "A disease is a natural bodily phenomenon."}
+{"concept_id": "105", "label": "MONO", "reason": "A mattress is an artefact."}
+{"concept_id": "107", "label": "KOTO", "reason": "An omen is a matter of belief."}
+{"concept_id": "108", "label": "MONO", "reason": "A rudder is part of a vessel, an artefact."}
+{"concept_id": "110", "label": "MONO", "reason": "A motor is a machine, an artefact."}
+{"concept_id": "112", "label": "MONO", "reason": "A turtle is an animal."}
+{"concept_id": "113", "label": "BODY_NATURE", "reason": "A shore is a natural landscape feature."}
+{"concept_id": "116", "label": "MONO", "reason": "A larch is a plant."}
+{"concept_id": "117", "label": "KOTO", "reason": "Imitating is an action."}
+{"concept_id": "119", "label": "KOTO", "reason": "Diving is an action."}
+{"concept_id": "121", "label": "KOTO", "reason": "Spinning yarn is a craft practice."}
+{"concept_id": "122", "label": "MONO", "reason": "A cart is a vehicle, an artefact."}
+{"concept_id": "123", "label": "BODY_NATURE", "reason": "The forehead is a body part."}
+{"concept_id": "126", "label": "BODY_NATURE", "reason": "Sweating is an involuntary bodily process."}
+{"concept_id": "127", "label": "KOTO", "reason": "Extinguishing is an action."}
+{"concept_id": "128", "label": "KOTO", "reason": "Mumbling is a speech action."}
+{"concept_id": "129", "label": "KOTO", "reason": "Choking someone is an action."}
+{"concept_id": "133", "label": "KOTO", "reason": "Weaving is a craft practice."}
+{"concept_id": "134", "label": "KOTO", "reason": "Fault is an abstract moral responsibility."}
+{"concept_id": "135", "label": "MONO", "reason": "A boomerang is a tool, an artefact."}
+{"concept_id": "136", "label": "UNCLEAR", "reason": "A spatial deictic is a grammatical word the definitions do not decide."}
+{"concept_id": "138", "label": "KOTO", "reason": "Bathing is an action."}
+{"concept_id": "139", "label": "BODY_NATURE", "reason": "The gums are a body part."}
+{"concept_id": "140", "label": "MONO", "reason": "A paddy field is a man-made cultivated plot."}
+{"concept_id": "141", "label": "KOTO", "reason": "Burning something is an action."}
+{"concept_id": "142", "label": "KOTO", "reason": "Returning home is an action."}
+{"concept_id": "144", "label": "MONO", "reason": "A machine is a device, an artefact."}
+{"concept_id": "146", "label": "MONO", "reason": "Sugar cane is a plant."}
+{"concept_id": "148", "label": "BODY_NATURE", "reason": "An itch is a bodily sensation."}
+{"concept_id": "151", "label": "MONO", "reason": "A razor is a tool, an artefact."}
+{"concept_id": "154", "label": "BODY_NATURE", "reason": "An udder is an animal body part."}
+{"concept_id": "155", "label": "KOTO", "reason": "Chopping is an action."}
+{"concept_id": "156", "label": "KOTO", "reason": "Red is a property."}
+{"concept_id": "157", "label": "KOTO", "reason": "Dyeing is a craft action."}
+{"concept_id": "158", "label": "KOTO", "reason": "Putting on clothes is an action."}
+{"concept_id": "159", "label": "MONO", "reason": "Sweet potato is a plant with an edible root."}
+{"concept_id": "161", "label": "KOTO", "reason": "Missing a target is an action outcome."}
+{"concept_id": "162", "label": "BODY_NATURE", "reason": "Hiccoughing is an involuntary bodily process."}
+{"concept_id": "163", "label": "KOTO", "reason": "Black is a property."}
+{"concept_id": "164", "label": "MONO", "reason": "A kangaroo is an animal."}
+{"concept_id": "166", "label": "BODY_NATURE", "reason": "A mainland is a natural land mass."}
+{"concept_id": "167", "label": "MONO", "reason": "Mail is a batch of letters and parcels, concrete artefacts."}
+{"concept_id": "168", "label": "KOTO", "reason": "Resting is an action."}
+{"concept_id": "169", "label": "UNCLEAR", "reason": "A pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "172", "label": "BODY_NATURE", "reason": "The shoulderblade is a body part."}
+{"concept_id": "173", "label": "KOTO", "reason": "A sibling's child is a kinship relation."}
+{"concept_id": "174", "label": "KOTO", "reason": "Pride is an emotion or attitude."}
+{"concept_id": "175", "label": "BODY_NATURE", "reason": "Wind blowing is a natural phenomenon."}
+{"concept_id": "178", "label": "KOTO", "reason": "Ripeness is a property."}
+{"concept_id": "180", "label": "KOTO", "reason": "Naming is a social action."}
+{"concept_id": "181", "label": "MONO", "reason": "An anteater is an animal."}
+{"concept_id": "183", "label": "KOTO", "reason": "Baking is a cooking practice."}
+{"concept_id": "184", "label": "MONO", "reason": "A mast is part of a ship, an artefact."}
+{"concept_id": "185", "label": "MONO", "reason": "A fireplace is part of a building."}
+{"concept_id": "189", "label": "BODY_NATURE", "reason": "Body hair is part of the body."}
+{"concept_id": "190", "label": "KOTO", "reason": "Mowing is an action."}
+{"concept_id": "191", "label": "MONO", "reason": "A nut is a plant product and food."}
+{"concept_id": "192", "label": "MONO", "reason": "A corner where walls meet is part of a building."}
+{"concept_id": "193", "label": "KOTO", "reason": "Shallowness is a property."}
+{"concept_id": "194", "label": "KOTO", "reason": "A family is a social group and institution."}
+{"concept_id": "195", "label": "MONO", "reason": "A mat is an artefact."}
+{"concept_id": "197", "label": "UNCLEAR", "reason": "A grammatical determiner that the definitions do not decide."}
+{"concept_id": "199", "label": "KOTO", "reason": "A famine is an event affecting society."}
+{"concept_id": "200", "label": "KOTO", "reason": "Sameness is an abstract property."}
+{"concept_id": "203", "label": "KOTO", "reason": "Marrying is entering a social institution."}
+{"concept_id": "204", "label": "UNCLEAR", "reason": "An adverb of repetition that the definitions do not decide."}
+{"concept_id": "205", "label": "MONO", "reason": "A trough is a container, an artefact."}
+{"concept_id": "206", "label": "MONO", "reason": "A firefly is an animal."}
+{"concept_id": "208", "label": "BODY_NATURE", "reason": "Nasal mucus is a bodily secretion."}
+{"concept_id": "210", "label": "KOTO", "reason": "Life is defined as a span of time, an abstract notion."}
+{"concept_id": "211", "label": "KOTO", "reason": "Casting is a craft action."}
+{"concept_id": "212", "label": "MONO", "reason": "A field is a man-made cultivated and enclosed plot."}
+{"concept_id": "213", "label": "BODY_NATURE", "reason": "A fin is an animal body part."}
+{"concept_id": "214", "label": "KOTO", "reason": "Stretching is an action."}
+{"concept_id": "215", "label": "KOTO", "reason": "Lying down is an action."}
+{"concept_id": "216", "label": "KOTO", "reason": "A movie is a cultural product of images rather than a touchable thing."}
+{"concept_id": "218", "label": "KOTO", "reason": "A fine is a legal institution."}
+{"concept_id": "219", "label": "MONO", "reason": "A toilet room is part of a building."}
+{"concept_id": "221", "label": "BODY_NATURE", "reason": "Fire is defined as a state of combustion, a natural phenomenon."}
+{"concept_id": "223", "label": "MONO", "reason": "A threshing-floor is a prepared man-made working area."}
+{"concept_id": "224", "label": "MONO", "reason": "A mortar is a utensil, an artefact."}
+{"concept_id": "225", "label": "MONO", "reason": "A pestle is a tool, an artefact."}
+{"concept_id": "227", "label": "MONO", "reason": "A fish is an animal."}
+{"concept_id": "228", "label": "KOTO", "reason": "Carving is an action."}
+{"concept_id": "230", "label": "KOTO", "reason": "Sweeping is an action."}
+{"concept_id": "232", "label": "MONO", "reason": "A flea is an animal."}
+{"concept_id": "233", "label": "MONO", "reason": "A snowshoe is footwear, an artefact."}
+{"concept_id": "234", "label": "MONO", "reason": "A paddle is a tool, an artefact."}
+{"concept_id": "236", "label": "KOTO", "reason": "Stepmother is a kinship relation."}
+{"concept_id": "237", "label": "KOTO", "reason": "Stepfather is a kinship relation."}
+{"concept_id": "239", "label": "MONO", "reason": "A flower is part of a plant."}
+{"concept_id": "240", "label": "KOTO", "reason": "An election is a political institution and process."}
+{"concept_id": "241", "label": "MONO", "reason": "A tree stump is part of a plant."}
+{"concept_id": "244", "label": "KOTO", "reason": "Left is an abstract spatial property."}
+{"concept_id": "245", "label": "MONO", "reason": "A broom is a tool, an artefact."}
+{"concept_id": "247", "label": "KOTO", "reason": "Tanning is a craft practice."}
+{"concept_id": "249", "label": "BODY_NATURE", "reason": "Fog is a natural phenomenon."}
+{"concept_id": "250", "label": "KOTO", "reason": "Lightness of colour is a property."}
+{"concept_id": "255", "label": "KOTO", "reason": "A servant is defined by a social role."}
+{"concept_id": "256", "label": "MONO", "reason": "Food is a concrete substance that is eaten."}
+{"concept_id": "257", "label": "KOTO", "reason": "Worship is a religious practice."}
+{"concept_id": "258", "label": "KOTO", "reason": "Calm is an emotional state."}
+{"concept_id": "259", "label": "KOTO", "reason": "Roughness of the sea is a property."}
+{"concept_id": "260", "label": "BODY_NATURE", "reason": "A savanna is a natural landscape."}
+{"concept_id": "261", "label": "BODY_NATURE", "reason": "Arctic lights are a natural phenomenon."}
+{"concept_id": "262", "label": "UNCLEAR", "reason": "A pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "263", "label": "KOTO", "reason": "A herdsman is defined by an occupation, a social role."}
+{"concept_id": "265", "label": "MONO", "reason": "A fowl is a kept animal."}
+{"concept_id": "266", "label": "BODY_NATURE", "reason": "A fish scale is an animal body part."}
+{"concept_id": "267", "label": "MONO", "reason": "A nit is the egg of an animal, a louse."}
+{"concept_id": "268", "label": "BODY_NATURE", "reason": "Dribbling saliva is a bodily process."}
+{"concept_id": "269", "label": "KOTO", "reason": "Cooked is a property."}
+{"concept_id": "270", "label": "MONO", "reason": "A jug is a container, an artefact."}
+{"concept_id": "271", "label": "MONO", "reason": "A saucer is a dish, an artefact."}
+{"concept_id": "272", "label": "MONO", "reason": "Tongs are a tool, an artefact."}
+{"concept_id": "273", "label": "MONO", "reason": "Dough is a food material."}
+{"concept_id": "274", "label": "KOTO", "reason": "Kneading is an action."}
+{"concept_id": "275", "label": "KOTO", "reason": "Peeling is an action."}
+{"concept_id": "277", "label": "MONO", "reason": "A spindle is a tool, an artefact."}
+{"concept_id": "278", "label": "MONO", "reason": "An awl is a tool, an artefact."}
+{"concept_id": "279", "label": "MONO", "reason": "Thatch is a roofing material."}
+{"concept_id": "280", "label": "MONO", "reason": "A ridgepole is part of a building."}
+{"concept_id": "281", "label": "MONO", "reason": "A post is a made upright piece of wood or metal."}
+{"concept_id": "284", "label": "MONO", "reason": "A hoe is a tool, an artefact."}
+{"concept_id": "285", "label": "KOTO", "reason": "Threshing is an agricultural practice."}
+{"concept_id": "286", "label": "MONO", "reason": "A conifer needle is part of a plant."}
+{"concept_id": "287", "label": "MONO", "reason": "A cone is part of a plant."}
+{"concept_id": "288", "label": "KOTO", "reason": "Forging is a craft action."}
+{"concept_id": "289", "label": "KOTO", "reason": "Molding is a craft action."}
+{"concept_id": "290", "label": "MONO", "reason": "An adze is a tool, an artefact."}
+{"concept_id": "291", "label": "KOTO", "reason": "Skinning is an action."}
+{"concept_id": "292", "label": "MONO", "reason": "A rug is an artefact."}
+{"concept_id": "293", "label": "MONO", "reason": "A netbag is an artefact."}
+{"concept_id": "294", "label": "MONO", "reason": "A tumpline is a strap, an artefact."}
+{"concept_id": "295", "label": "MONO", "reason": "A whetstone is a tool."}
+{"concept_id": "296", "label": "KOTO", "reason": "Crouching is an action."}
+{"concept_id": "297", "label": "KOTO", "reason": "Crooked is a property."}
+{"concept_id": "298", "label": "KOTO", "reason": "Shrieking is an action."}
+{"concept_id": "299", "label": "KOTO", "reason": "Scolding is a social action."}
+{"concept_id": "300", "label": "MONO", "reason": "A rattle is an instrument, an artefact."}
+{"concept_id": "301", "label": "KOTO", "reason": "A chieftain is defined by a social and political role."}
+{"concept_id": "302", "label": "KOTO", "reason": "A clan is a social group."}
+{"concept_id": "303", "label": "KOTO", "reason": "Fasting is a practice."}
+{"concept_id": "304", "label": "KOTO", "reason": "Preaching is a religious practice."}
+{"concept_id": "305", "label": "KOTO", "reason": "Grandparents are a kinship relation."}
+{"concept_id": "306", "label": "KOTO", "reason": "Parents-in-law are a kinship relation."}
+{"concept_id": "307", "label": "MONO", "reason": "A hawk is an animal."}
+{"concept_id": "308", "label": "MONO", "reason": "A toucan is an animal."}
+{"concept_id": "309", "label": "MONO", "reason": "An opossum is an animal."}
+{"concept_id": "310", "label": "MONO", "reason": "A head louse is an animal."}
+{"concept_id": "311", "label": "MONO", "reason": "A body louse is an animal."}
+{"concept_id": "312", "label": "MONO", "reason": "A tapir is an animal."}
+{"concept_id": "318", "label": "BODY_NATURE", "reason": "A footprint is a natural trace left in sand or snow, not a made or transferable thing."}
+{"concept_id": "319", "label": "KOTO", "reason": "Licking is an action."}
+{"concept_id": "320", "label": "KOTO", "reason": "Lame is a property."}
+{"concept_id": "321", "label": "KOTO", "reason": "Chewing is an action."}
+{"concept_id": "322", "label": "MONO", "reason": "A fig is a fruit, a food."}
+{"concept_id": "323", "label": "BODY_NATURE", "reason": "Fat is defined as an organic substance occurring in animal and plant bodies."}
+{"concept_id": "325", "label": "MONO", "reason": "Felt is a manufactured material."}
+{"concept_id": "326", "label": "MONO", "reason": "A cloak is a garment, an artefact."}
+{"concept_id": "327", "label": "MONO", "reason": "A poncho is a garment, an artefact."}
+{"concept_id": "328", "label": "MONO", "reason": "A grass-skirt is a garment, an artefact."}
+{"concept_id": "329", "label": "MONO", "reason": "A stocking is a garment, an artefact."}
+{"concept_id": "332", "label": "MONO", "reason": "A rag is a piece of cloth, an artefact."}
+{"concept_id": "334", "label": "MONO", "reason": "A cookhouse is a building."}
+{"concept_id": "335", "label": "MONO", "reason": "A meeting house is a building."}
+{"concept_id": "336", "label": "MONO", "reason": "A padlock is an artefact."}
+{"concept_id": "337", "label": "MONO", "reason": "A pitchfork is a tool, an artefact."}
+{"concept_id": "338", "label": "MONO", "reason": "A rake is a tool, an artefact."}
+{"concept_id": "339", "label": "MONO", "reason": "A digging stick is an implement, an artefact."}
+{"concept_id": "340", "label": "MONO", "reason": "A lasso is a rope tool, an artefact."}
+{"concept_id": "342", "label": "MONO", "reason": "Hay is a prepared plant material used as fodder."}
+{"concept_id": "343", "label": "MONO", "reason": "A vine is a plant."}
+{"concept_id": "344", "label": "MONO", "reason": "A tree trunk is part of a plant."}
+{"concept_id": "345", "label": "MONO", "reason": "Sap is a plant substance."}
+{"concept_id": "346", "label": "MONO", "reason": "A banyan is a plant."}
+{"concept_id": "348", "label": "MONO", "reason": "Fish poison is a root material used as a poison."}
+{"concept_id": "352", "label": "KOTO", "reason": "Untying is an action."}
+{"concept_id": "354", "label": "KOTO", "reason": "Pounding is an action."}
+{"concept_id": "355", "label": "KOTO", "reason": "Cutting down is an action."}
+{"concept_id": "356", "label": "MONO", "reason": "Shears are a tool, an artefact."}
+{"concept_id": "357", "label": "KOTO", "reason": "Hanging up is an action."}
+{"concept_id": "359", "label": "KOTO", "reason": "A potter is defined by an occupation, a social role."}
+{"concept_id": "360", "label": "KOTO", "reason": "Fanning is an action."}
+{"concept_id": "361", "label": "MONO", "reason": "A peg is a made fastening object."}
+{"concept_id": "363", "label": "KOTO", "reason": "Dwelling is an activity or practice."}
+{"concept_id": "365", "label": "KOTO", "reason": "Splashing is an action."}
+{"concept_id": "366", "label": "KOTO", "reason": "Limping is a manner of walking, an action."}
+{"concept_id": "367", "label": "KOTO", "reason": "Riding is a practice."}
+{"concept_id": "369", "label": "KOTO", "reason": "Owing is a social obligation."}
+{"concept_id": "371", "label": "KOTO", "reason": "Picking up is an action."}
+{"concept_id": "372", "label": "KOTO", "reason": "Pointed is a property."}
+{"concept_id": "375", "label": "KOTO", "reason": "Sniffing is an action."}
+{"concept_id": "376", "label": "KOTO", "reason": "Fragrant is a property."}
+{"concept_id": "377", "label": "KOTO", "reason": "Loud is a property."}
+{"concept_id": "378", "label": "KOTO", "reason": "Pinching is an action."}
+{"concept_id": "379", "label": "KOTO", "reason": "Blunt is a property."}
+{"concept_id": "380", "label": "KOTO", "reason": "Wrinkled is a property."}
+{"concept_id": "381", "label": "KOTO", "reason": "Blame is a social act of accusation."}
+{"concept_id": "383", "label": "KOTO", "reason": "A master is defined by a social relation of control."}
+{"concept_id": "384", "label": "KOTO", "reason": "A freeman is defined by a social status."}
+{"concept_id": "386", "label": "MONO", "reason": "A battle-axe is a weapon, an artefact."}
+{"concept_id": "387", "label": "MONO", "reason": "A sling is an instrument, an artefact."}
+{"concept_id": "388", "label": "MONO", "reason": "A fishnet is a tool, an artefact."}
+{"concept_id": "389", "label": "MONO", "reason": "A fish trap is a contraption, an artefact."}
+{"concept_id": "390", "label": "KOTO", "reason": "Punishment is a social act and institution."}
+{"concept_id": "391", "label": "KOTO", "reason": "Blessing is a religious action."}
+{"concept_id": "392", "label": "KOTO", "reason": "Magic is a practice and belief."}
+{"concept_id": "393", "label": "KOTO", "reason": "Circumcision is an act and ritual practice."}
+{"concept_id": "395", "label": "MONO", "reason": "A pill is a small manufactured object."}
+{"concept_id": "397", "label": "MONO", "reason": "A birth certificate is a document, a concrete artefact."}
+{"concept_id": "403", "label": "MONO", "reason": "A garden-house is a building."}
+{"concept_id": "404", "label": "MONO", "reason": "A fermented drink is a beverage, a food."}
+{"concept_id": "405", "label": "KOTO", "reason": "Older sibling is a kinship relation."}
+{"concept_id": "406", "label": "UNCLEAR", "reason": "An old man is a person by age, which fits none of thing, practice or natural object clearly."}
+{"concept_id": "407", "label": "MONO", "reason": "Manioc bread is a food."}
+{"concept_id": "408", "label": "MONO", "reason": "A men's house is a building."}
+{"concept_id": "409", "label": "MONO", "reason": "A forked branch is part of a plant."}
+{"concept_id": "410", "label": "MONO", "reason": "Yam is a vegetable, a plant and food."}
+{"concept_id": "411", "label": "MONO", "reason": "A gourd is a plant."}
+{"concept_id": "412", "label": "KOTO", "reason": "Carrying in the hand is an action."}
+{"concept_id": "413", "label": "KOTO", "reason": "Carrying on the shoulder is an action."}
+{"concept_id": "414", "label": "KOTO", "reason": "Carrying on the head is an action."}
+{"concept_id": "415", "label": "KOTO", "reason": "Carrying under the arm is an action."}
+{"concept_id": "416", "label": "MONO", "reason": "An outrigger is part of a canoe, an artefact."}
+{"concept_id": "417", "label": "KOTO", "reason": "Three times is an abstract quantity."}
+{"concept_id": "418", "label": "KOTO", "reason": "A long duration is an abstract temporal property."}
+{"concept_id": "420", "label": "BODY_NATURE", "reason": "A forest is a natural landscape and vegetation community."}
+{"concept_id": "421", "label": "KOTO", "reason": "Retreating is an action."}
+{"concept_id": "424", "label": "KOTO", "reason": "A married man is defined by a social status."}
+{"concept_id": "425", "label": "KOTO", "reason": "Being late is an abstract temporal property."}
+{"concept_id": "426", "label": "KOTO", "reason": "A married woman is defined by a social status."}
+{"concept_id": "427", "label": "KOTO", "reason": "Younger sibling is a kinship relation."}
+{"concept_id": "471", "label": "BODY_NATURE", "reason": "The thigh is a body part."}
+{"concept_id": "474", "label": "MONO", "reason": "A dress is a garment, an artefact."}
+{"concept_id": "476", "label": "MONO", "reason": "A cup is a vessel, an artefact."}
+{"concept_id": "477", "label": "KOTO", "reason": "Late is an abstract temporal property."}
+{"concept_id": "478", "label": "BODY_NATURE", "reason": "The lip is a body part."}
+{"concept_id": "479", "label": "BODY_NATURE", "reason": "Growth of a living being is a natural biological process."}
+{"concept_id": "480", "label": "MONO", "reason": "A plate is a dish, an artefact."}
+{"concept_id": "481", "label": "MONO", "reason": "A dish is a vessel, an artefact."}
+{"concept_id": "482", "label": "KOTO", "reason": "A noble is defined by social rank."}
+{"concept_id": "484", "label": "KOTO", "reason": "Condemning is a legal act."}
+{"concept_id": "485", "label": "KOTO", "reason": "Disappearing is a process or event."}
+{"concept_id": "486", "label": "KOTO", "reason": "A minister is defined by a government office."}
+{"concept_id": "488", "label": "KOTO", "reason": "Manner is an abstract property of doing."}
+{"concept_id": "489", "label": "BODY_NATURE", "reason": "The kidney is a body part."}
+{"concept_id": "490", "label": "KOTO", "reason": "Descendants are a kinship relation."}
+{"concept_id": "492", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "493", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "497", "label": "BODY_NATURE", "reason": "A scar is a mark on the body."}
+{"concept_id": "498", "label": "BODY_NATURE", "reason": "The calf is a body part."}
+{"concept_id": "499", "label": "KOTO", "reason": "Curing is a medical practice."}
+{"concept_id": "501", "label": "KOTO", "reason": "Lifting is an action."}
+{"concept_id": "502", "label": "MONO", "reason": "A nail is a metal fastener, an artefact."}
+{"concept_id": "503", "label": "MONO", "reason": "A frog is an animal."}
+{"concept_id": "504", "label": "KOTO", "reason": "Learning is an activity."}
+{"concept_id": "505", "label": "KOTO", "reason": "Parents are a kinship relation."}
+{"concept_id": "506", "label": "MONO", "reason": "Maize is a grain plant."}
+{"concept_id": "509", "label": "KOTO", "reason": "Certainty is an abstract property."}
+{"concept_id": "522", "label": "MONO", "reason": "A wolf is an animal."}
+{"concept_id": "525", "label": "BODY_NATURE", "reason": "A blood vessel is a body part."}
+{"concept_id": "526", "label": "KOTO", "reason": "Howling is an action."}
+{"concept_id": "531", "label": "UNCLEAR", "reason": "An interrogative is a grammatical word the definitions do not decide."}
+{"concept_id": "539", "label": "BODY_NATURE", "reason": "A nest is a structure built by animals, a natural object."}
+{"concept_id": "549", "label": "KOTO", "reason": "Copulating is an action."}
+{"concept_id": "568", "label": "BODY_NATURE", "reason": "The rising of a heavenly body is a natural phenomenon."}
+{"concept_id": "576", "label": "BODY_NATURE", "reason": "Dandruff is a bodily product."}
+{"concept_id": "578", "label": "KOTO", "reason": "Kissing is a social action."}
+{"concept_id": "579", "label": "KOTO", "reason": "A battle is an event."}
+{"concept_id": "580", "label": "UNCLEAR", "reason": "The definition covers both an animal's body hair and a garment made of it."}
+{"concept_id": "581", "label": "KOTO", "reason": "Coming back is an action."}
+{"concept_id": "582", "label": "KOTO", "reason": "Lending is a social and economic action."}
+{"concept_id": "584", "label": "KOTO", "reason": "Difficulty is an abstract property."}
+{"concept_id": "585", "label": "MONO", "reason": "A boot is footwear, an artefact."}
+{"concept_id": "586", "label": "MONO", "reason": "A garden is a man-made cultivated plot."}
+{"concept_id": "587", "label": "MONO", "reason": "An ant is an animal."}
+{"concept_id": "590", "label": "KOTO", "reason": "Naked is a property."}
+{"concept_id": "591", "label": "KOTO", "reason": "An address is conventional information, not a touchable thing."}
+{"concept_id": "592", "label": "BODY_NATURE", "reason": "Urinating is a bodily function."}
+{"concept_id": "593", "label": "MONO", "reason": "A potato is a plant and food."}
+{"concept_id": "594", "label": "UNCLEAR", "reason": "A piece is a generic part of anything, which the definition does not place."}
+{"concept_id": "596", "label": "MONO", "reason": "A postage stamp is a piece of paper, an artefact."}
+{"concept_id": "597", "label": "KOTO", "reason": "A physician is defined by a profession, a social role."}
+{"concept_id": "598", "label": "BODY_NATURE", "reason": "A shell is the outer covering of an animal's body."}
+{"concept_id": "599", "label": "MONO", "reason": "A driver's license is a document, a concrete artefact."}
+{"concept_id": "601", "label": "KOTO", "reason": "Lying is a social action."}
+{"concept_id": "602", "label": "KOTO", "reason": "Hiding something is an action."}
+{"concept_id": "603", "label": "MONO", "reason": "A coat is a garment, an artefact."}
+{"concept_id": "604", "label": "MONO", "reason": "Glass is a manufactured material."}
+{"concept_id": "605", "label": "MONO", "reason": "Grain is edible seed, a food."}
+{"concept_id": "606", "label": "MONO", "reason": "Grass is a plant."}
+{"concept_id": "607", "label": "MONO", "reason": "A grasshopper is an animal."}
+{"concept_id": "610", "label": "MONO", "reason": "A port is a built harbour installation."}
+{"concept_id": "613", "label": "BODY_NATURE", "reason": "High tide is a natural phenomenon."}
+{"concept_id": "615", "label": "MONO", "reason": "A horse is an animal."}
+{"concept_id": "616", "label": "KOTO", "reason": "A hospital is defined by its function, an institution."}
+{"concept_id": "617", "label": "BODY_NATURE", "reason": "Ice is a natural substance."}
+{"concept_id": "618", "label": "BODY_NATURE", "reason": "A precipice is a natural landscape feature."}
+{"concept_id": "619", "label": "MONO", "reason": "An animal is listed under concrete things."}
+{"concept_id": "620", "label": "MONO", "reason": "An insect is an animal."}
+{"concept_id": "621", "label": "MONO", "reason": "Iron is a material used for making things."}
+{"concept_id": "622", "label": "BODY_NATURE", "reason": "An island is a natural land mass."}
+{"concept_id": "623", "label": "BODY_NATURE", "reason": "A lagoon is a natural body of water."}
+{"concept_id": "624", "label": "BODY_NATURE", "reason": "A lake is a natural body of water."}
+{"concept_id": "626", "label": "BODY_NATURE", "reason": "Land is a tract of the Earth's surface."}
+{"concept_id": "627", "label": "MONO", "reason": "Lead is a metal used as a material."}
+{"concept_id": "628", "label": "MONO", "reason": "A leaf is part of a plant."}
+{"concept_id": "629", "label": "MONO", "reason": "Leather is a processed material."}
+{"concept_id": "630", "label": "BODY_NATURE", "reason": "Light is a natural phenomenon."}
+{"concept_id": "631", "label": "MONO", "reason": "Livestock are kept animals."}
+{"concept_id": "632", "label": "MONO", "reason": "A lizard is an animal."}
+{"concept_id": "633", "label": "KOTO", "reason": "A market is defined by commercial activity, an institution."}
+{"concept_id": "634", "label": "MONO", "reason": "Meat is a food."}
+{"concept_id": "635", "label": "MONO", "reason": "Milk is a food substance."}
+{"concept_id": "636", "label": "MONO", "reason": "A mill is a device, an artefact."}
+{"concept_id": "638", "label": "MONO", "reason": "A motorcycle is a vehicle, an artefact."}
+{"concept_id": "640", "label": "BODY_NATURE", "reason": "Mud is a natural substance deposited in the environment."}
+{"concept_id": "641", "label": "MONO", "reason": "A mushroom is a living organism treated like a plant."}
+{"concept_id": "642", "label": "KOTO", "reason": "Music is an artistic practice."}
+{"concept_id": "643", "label": "KOTO", "reason": "Need is an abstract state or feeling."}
+{"concept_id": "644", "label": "MONO", "reason": "An oak is a plant."}
+{"concept_id": "645", "label": "BODY_NATURE", "reason": "The ocean is a natural body of water."}
+{"concept_id": "646", "label": "BODY_NATURE", "reason": "Ash is the natural residue of burning."}
+{"concept_id": "647", "label": "MONO", "reason": "Paint is a manufactured material."}
+{"concept_id": "648", "label": "MONO", "reason": "Paper is a manufactured material."}
+{"concept_id": "649", "label": "BODY_NATURE", "reason": "Pasture is grass-covered land, a landscape type."}
+{"concept_id": "650", "label": "MONO", "reason": "Petroleum is an extracted material."}
+{"concept_id": "652", "label": "BODY_NATURE", "reason": "A plain is a natural landscape."}
+{"concept_id": "653", "label": "MONO", "reason": "A plant is listed under concrete things."}
+{"concept_id": "654", "label": "MONO", "reason": "Plastic is a manufactured material."}
+{"concept_id": "655", "label": "MONO", "reason": "Poison is a concrete substance."}
+{"concept_id": "656", "label": "KOTO", "reason": "The police are an institution."}
+{"concept_id": "657", "label": "KOTO", "reason": "Price is an economic abstraction."}
+{"concept_id": "658", "label": "BODY_NATURE", "reason": "Rain is a natural phenomenon."}
+{"concept_id": "660", "label": "BODY_NATURE", "reason": "A reef is a natural formation."}
+{"concept_id": "661", "label": "KOTO", "reason": "Religion is belief and institution."}
+{"concept_id": "662", "label": "MONO", "reason": "A battery is a device, an artefact."}
+{"concept_id": "663", "label": "BODY_NATURE", "reason": "A bay is a natural coastal feature."}
+{"concept_id": "665", "label": "MONO", "reason": "A bee is an animal."}
+{"concept_id": "667", "label": "MONO", "reason": "A road is a constructed thing."}
+{"concept_id": "670", "label": "MONO", "reason": "A root is part of a plant."}
+{"concept_id": "671", "label": "BODY_NATURE", "reason": "Sand is a natural substance of the environment."}
+{"concept_id": "672", "label": "KOTO", "reason": "Early is an abstract temporal property."}
+{"concept_id": "673", "label": "KOTO", "reason": "A school is an educational institution."}
+{"concept_id": "674", "label": "BODY_NATURE", "reason": "The mouth is a body part."}
+{"concept_id": "676", "label": "BODY_NATURE", "reason": "Defecating is a bodily function."}
+{"concept_id": "677", "label": "MONO", "reason": "An axe is a tool, an artefact."}
+{"concept_id": "678", "label": "BODY_NATURE", "reason": "A beard is part of the body."}
+{"concept_id": "679", "label": "KOTO", "reason": "Bright is a property."}
+{"concept_id": "680", "label": "KOTO", "reason": "Breaking is an action or process."}
+{"concept_id": "681", "label": "KOTO", "reason": "Destroying is an action."}
+{"concept_id": "682", "label": "UNCLEAR", "reason": "A side of any object or person is a generic part the definition does not place."}
+{"concept_id": "683", "label": "UNCLEAR", "reason": "A human being as such fits none of thing, practice or natural object clearly."}
+{"concept_id": "684", "label": "KOTO", "reason": "Owning is a social relation of possession."}
+{"concept_id": "686", "label": "KOTO", "reason": "Easy is an abstract property."}
+{"concept_id": "687", "label": "UNCLEAR", "reason": "A negative pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "688", "label": "BODY_NATURE", "reason": "The lung is a body part."}
+{"concept_id": "690", "label": "UNCLEAR", "reason": "The bottom of any object is a generic part the definition does not place."}
+{"concept_id": "691", "label": "KOTO", "reason": "A season is a period of the year, a unit of time."}
+{"concept_id": "692", "label": "KOTO", "reason": "Bringing is an action."}
+{"concept_id": "694", "label": "KOTO", "reason": "Getting is an action."}
+{"concept_id": "695", "label": "KOTO", "reason": "Going is an action."}
+{"concept_id": "698", "label": "KOTO", "reason": "Wise is an abstract property."}
+{"concept_id": "700", "label": "KOTO", "reason": "Carrying is an action."}
+{"concept_id": "701", "label": "KOTO", "reason": "Slow is a property."}
+{"concept_id": "702", "label": "KOTO", "reason": "Catching is an action."}
+{"concept_id": "703", "label": "KOTO", "reason": "Soon is an abstract temporal notion."}
+{"concept_id": "704", "label": "KOTO", "reason": "Clean is a property."}
+{"concept_id": "705", "label": "KOTO", "reason": "Going up is an action."}
+{"concept_id": "706", "label": "KOTO", "reason": "Dark is a property."}
+{"concept_id": "707", "label": "KOTO", "reason": "Remembering is a mental action."}
+{"concept_id": "708", "label": "BODY_NATURE", "reason": "Emitting light is a natural phenomenon."}
+{"concept_id": "709", "label": "KOTO", "reason": "Teaching is a social practice."}
+{"concept_id": "710", "label": "MONO", "reason": "A wheel is an artefact."}
+{"concept_id": "711", "label": "KOTO", "reason": "Tall is a property."}
+{"concept_id": "712", "label": "KOTO", "reason": "Rich is a property."}
+{"concept_id": "713", "label": "KOTO", "reason": "Stealing is a social action."}
+{"concept_id": "714", "label": "MONO", "reason": "A seed is part of a plant."}
+{"concept_id": "715", "label": "KOTO", "reason": "Shouting is an action."}
+{"concept_id": "716", "label": "KOTO", "reason": "Groaning is an action."}
+{"concept_id": "717", "label": "KOTO", "reason": "Sweet is a property."}
+{"concept_id": "718", "label": "KOTO", "reason": "Paying is an economic action."}
+{"concept_id": "719", "label": "KOTO", "reason": "Finding is an action."}
+{"concept_id": "720", "label": "KOTO", "reason": "Good luck is an event and a notion of fortune."}
+{"concept_id": "721", "label": "KOTO", "reason": "Low is a property."}
+{"concept_id": "722", "label": "KOTO", "reason": "An attack is an action."}
+{"concept_id": "723", "label": "UNCLEAR", "reason": "A position in space is a generic notion the definition does not place."}
+{"concept_id": "724", "label": "KOTO", "reason": "Reading is a cultural practice."}
+{"concept_id": "727", "label": "UNCLEAR", "reason": "An interrogative is a grammatical word the definitions do not decide."}
+{"concept_id": "728", "label": "KOTO", "reason": "An ordinal number is an abstract quantity."}
+{"concept_id": "729", "label": "KOTO", "reason": "Dawn is defined as a period of time."}
+{"concept_id": "730", "label": "MONO", "reason": "A snake is an animal."}
+{"concept_id": "731", "label": "MONO", "reason": "A beverage is a food substance."}
+{"concept_id": "733", "label": "KOTO", "reason": "Earning is an economic action."}
+{"concept_id": "734", "label": "KOTO", "reason": "Making is an action."}
+{"concept_id": "735", "label": "MONO", "reason": "An owl is an animal."}
+{"concept_id": "736", "label": "MONO", "reason": "A yard is part of the precincts of a building."}
+{"concept_id": "737", "label": "KOTO", "reason": "Lighting a fire is an action."}
+{"concept_id": "738", "label": "UNCLEAR", "reason": "A thing is defined as any entity, quality or concept."}
+{"concept_id": "740", "label": "MONO", "reason": "A ship is a vessel, an artefact."}
+{"concept_id": "741", "label": "KOTO", "reason": "Driving is an action."}
+{"concept_id": "742", "label": "UNCLEAR", "reason": "An extreme part of anything is a generic notion the definition does not place."}
+{"concept_id": "743", "label": "KOTO", "reason": "The end of a time is an abstract temporal notion."}
+{"concept_id": "744", "label": "MONO", "reason": "An egg seen as food is a food."}
+{"concept_id": "745", "label": "MONO", "reason": "A shelf is a fixed structure, an artefact."}
+{"concept_id": "747", "label": "MONO", "reason": "A bicycle is a vehicle, an artefact."}
+{"concept_id": "748", "label": "KOTO", "reason": "Sowing is an agricultural practice."}
+{"concept_id": "749", "label": "KOTO", "reason": "Entering is an action."}
+{"concept_id": "752", "label": "KOTO", "reason": "A store is an establishment, an institution."}
+{"concept_id": "753", "label": "KOTO", "reason": "A pupil is defined by a social role."}
+{"concept_id": "754", "label": "KOTO", "reason": "Hurrying is an action."}
+{"concept_id": "755", "label": "KOTO", "reason": "Denying is a speech action."}
+{"concept_id": "757", "label": "MONO", "reason": "A button is a fastener, an artefact."}
+{"concept_id": "758", "label": "MONO", "reason": "A heron is an animal."}
+{"concept_id": "759", "label": "MONO", "reason": "Silver is a metal, a material."}
+{"concept_id": "760", "label": "MONO", "reason": "A knot is a made loop in string."}
+{"concept_id": "761", "label": "KOTO", "reason": "Covering is an action."}
+{"concept_id": "762", "label": "UNCLEAR", "reason": "A spatial adverb is a grammatical relation the definitions do not decide."}
+{"concept_id": "763", "label": "BODY_NATURE", "reason": "Skin is a body part."}
+{"concept_id": "765", "label": "KOTO", "reason": "Moving something is an action."}
+{"concept_id": "767", "label": "BODY_NATURE", "reason": "A corpse is a dead body."}
+{"concept_id": "768", "label": "KOTO", "reason": "Lunch is a customary meal occasion tied to a time of day."}
+{"concept_id": "769", "label": "MONO", "reason": "A roof is part of a building."}
+{"concept_id": "770", "label": "MONO", "reason": "An earring is jewelry, an artefact."}
+{"concept_id": "772", "label": "MONO", "reason": "A belt is a clothing accessory, an artefact."}
+{"concept_id": "773", "label": "KOTO", "reason": "Having is a relation of possession."}
+{"concept_id": "777", "label": "MONO", "reason": "A flute is a musical instrument, an artefact."}
+{"concept_id": "778", "label": "BODY_NATURE", "reason": "Smoke is a natural product of burning."}
+{"concept_id": "779", "label": "UNCLEAR", "reason": "A part of any whole is a generic notion the definition does not place."}
+{"concept_id": "781", "label": "KOTO", "reason": "Fear is an emotion."}
+{"concept_id": "782", "label": "KOTO", "reason": "Defeat is an event."}
+{"concept_id": "783", "label": "KOTO", "reason": "Victory is an event."}
+{"concept_id": "784", "label": "BODY_NATURE", "reason": "Snow is a natural phenomenon."}
+{"concept_id": "785", "label": "KOTO", "reason": "Strong is a property."}
+{"concept_id": "786", "label": "MONO", "reason": "Sailcloth is a piece of fabric, an artefact."}
+{"concept_id": "787", "label": "KOTO", "reason": "Sailing is a practice."}
+{"concept_id": "788", "label": "MONO", "reason": "Soap is a manufactured substance."}
+{"concept_id": "789", "label": "KOTO", "reason": "A people is a social group."}
+{"concept_id": "790", "label": "KOTO", "reason": "Ready is an abstract property."}
+{"concept_id": "791", "label": "KOTO", "reason": "A stranger is defined by a social relation of not being known."}
+{"concept_id": "792", "label": "BODY_NATURE", "reason": "Boiling of a liquid is a natural physical process."}
+{"concept_id": "793", "label": "BODY_NATURE", "reason": "A boil is a bodily condition."}
+{"concept_id": "794", "label": "MONO", "reason": "A pen is a utensil, an artefact."}
+{"concept_id": "796", "label": "BODY_NATURE", "reason": "The nipple is a body part."}
+{"concept_id": "797", "label": "BODY_NATURE", "reason": "The testicles are a body part."}
+{"concept_id": "798", "label": "BODY_NATURE", "reason": "The jaw is a body part."}
+{"concept_id": "799", "label": "BODY_NATURE", "reason": "The wrist is a body part."}
+{"concept_id": "801", "label": "BODY_NATURE", "reason": "A rib is a body part."}
+{"concept_id": "803", "label": "BODY_NATURE", "reason": "The ankle is a body part."}
+{"concept_id": "804", "label": "BODY_NATURE", "reason": "The womb is a body part."}
+{"concept_id": "805", "label": "BODY_NATURE", "reason": "The spine is a body part."}
+{"concept_id": "806", "label": "MONO", "reason": "A blanket is a cloth, an artefact."}
+{"concept_id": "809", "label": "MONO", "reason": "Trousers are clothing, an artefact."}
+{"concept_id": "811", "label": "KOTO", "reason": "The soul is a matter of belief."}
+{"concept_id": "812", "label": "KOTO", "reason": "A slave is defined by a social relation."}
+{"concept_id": "813", "label": "KOTO", "reason": "Doing is action in general."}
+{"concept_id": "815", "label": "KOTO", "reason": "A government is an institution."}
+{"concept_id": "816", "label": "KOTO", "reason": "A half is an abstract quantity."}
+{"concept_id": "817", "label": "UNCLEAR", "reason": "A pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "819", "label": "BODY_NATURE", "reason": "The stomach is a body part."}
+{"concept_id": "820", "label": "MONO", "reason": "A lamb is an animal."}
+{"concept_id": "827", "label": "KOTO", "reason": "Rolling is an action."}
+{"concept_id": "828", "label": "MONO", "reason": "A raccoon is an animal."}
+{"concept_id": "829", "label": "MONO", "reason": "A rafter is part of a building."}
+{"concept_id": "832", "label": "MONO", "reason": "A bean is a plant grown for food."}
+{"concept_id": "834", "label": "BODY_NATURE", "reason": "The buttocks are a body part."}
+{"concept_id": "836", "label": "MONO", "reason": "A screwdriver is a tool, an artefact."}
+{"concept_id": "837", "label": "KOTO", "reason": "Blue is a property."}
+{"concept_id": "838", "label": "UNCLEAR", "reason": "Remains of anything is a generic notion the definition does not place."}
+{"concept_id": "840", "label": "MONO", "reason": "A cormorant is an animal."}
+{"concept_id": "843", "label": "MONO", "reason": "A spider is an animal."}
+{"concept_id": "845", "label": "KOTO", "reason": "Murder is an act."}
+{"concept_id": "850", "label": "KOTO", "reason": "A square is an abstract geometrical shape."}
+{"concept_id": "851", "label": "MONO", "reason": "A stable is a building."}
+{"concept_id": "852", "label": "KOTO", "reason": "A priest is defined by a religious office."}
+{"concept_id": "853", "label": "MONO", "reason": "An altar is a table, an artefact."}
+{"concept_id": "854", "label": "MONO", "reason": "A kettle is a container, an artefact."}
+{"concept_id": "855", "label": "KOTO", "reason": "Seizing is an action."}
+{"concept_id": "856", "label": "KOTO", "reason": "Hiring is an economic action."}
+{"concept_id": "858", "label": "BODY_NATURE", "reason": "A storm is a natural phenomenon."}
+{"concept_id": "859", "label": "MONO", "reason": "A stove is an artefact."}
+{"concept_id": "860", "label": "KOTO", "reason": "Cause is an abstract notion."}
+{"concept_id": "861", "label": "KOTO", "reason": "A judge is defined by a social role."}
+{"concept_id": "862", "label": "MONO", "reason": "Sugar is a food substance."}
+{"concept_id": "863", "label": "UNCLEAR", "reason": "The boundary of any surface is a generic notion the definition does not place."}
+{"concept_id": "864", "label": "MONO", "reason": "A pumpkin is a fruit, a plant product."}
+{"concept_id": "867", "label": "MONO", "reason": "A glove is a garment, an artefact."}
+{"concept_id": "868", "label": "MONO", "reason": "A banana is a fruit, a food."}
+{"concept_id": "873", "label": "KOTO", "reason": "Tax is an institution."}
+{"concept_id": "874", "label": "MONO", "reason": "Candy is a food."}
+{"concept_id": "875", "label": "KOTO", "reason": "A shoemaker is defined by a profession."}
+{"concept_id": "876", "label": "MONO", "reason": "An arch is part of a building."}
+{"concept_id": "877", "label": "KOTO", "reason": "A mason is defined by a craft occupation."}
+{"concept_id": "878", "label": "KOTO", "reason": "Hell is a matter of religious belief."}
+{"concept_id": "879", "label": "BODY_NATURE", "reason": "Coughing is a bodily function."}
+{"concept_id": "881", "label": "KOTO", "reason": "A tailor is defined by a profession."}
+{"concept_id": "882", "label": "MONO", "reason": "A parrot is an animal."}
+{"concept_id": "883", "label": "MONO", "reason": "A termite is an animal."}
+{"concept_id": "884", "label": "KOTO", "reason": "Sharing is a social action."}
+{"concept_id": "887", "label": "KOTO", "reason": "Bitter is a property."}
+{"concept_id": "889", "label": "BODY_NATURE", "reason": "A flame is a natural phenomenon of combustion."}
+{"concept_id": "890", "label": "MONO", "reason": "A mule is an animal."}
+{"concept_id": "891", "label": "BODY_NATURE", "reason": "The tide is a natural phenomenon."}
+{"concept_id": "892", "label": "KOTO", "reason": "Time is an abstract dimension."}
+{"concept_id": "897", "label": "BODY_NATURE", "reason": "Swallowing is defined as a bodily reflex."}
+{"concept_id": "899", "label": "KOTO", "reason": "President is a title and office."}
+{"concept_id": "900", "label": "MONO", "reason": "A train is a vehicle, an artefact."}
+{"concept_id": "901", "label": "MONO", "reason": "Adobe is a brick, a building material."}
+{"concept_id": "902", "label": "KOTO", "reason": "Adultery is an act defined against the institution of marriage."}
+{"concept_id": "906", "label": "MONO", "reason": "A tree is a plant."}
+{"concept_id": "907", "label": "UNCLEAR", "reason": "An old woman is a person by age, which fits none of thing, practice or natural object clearly."}
+{"concept_id": "908", "label": "MONO", "reason": "A drum is a musical instrument, an artefact."}
+{"concept_id": "911", "label": "MONO", "reason": "A temple is defined as a house, a building."}
+{"concept_id": "912", "label": "MONO", "reason": "A coyote is an animal."}
+{"concept_id": "913", "label": "MONO", "reason": "A crow is an animal."}
+{"concept_id": "914", "label": "KOTO", "reason": "A sculptor is defined by an occupation."}
+{"concept_id": "915", "label": "MONO", "reason": "A sink is a bowl, an artefact."}
+{"concept_id": "916", "label": "MONO", "reason": "Linen is a manufactured material."}
+{"concept_id": "917", "label": "MONO", "reason": "An ornament is a decorative object, an artefact."}
+{"concept_id": "919", "label": "MONO", "reason": "A chili pepper is a fruit, a plant product."}
+{"concept_id": "920", "label": "MONO", "reason": "A grape is a fruit, a food."}
+{"concept_id": "921", "label": "BODY_NATURE", "reason": "A valley is a natural landscape feature."}
+{"concept_id": "923", "label": "KOTO", "reason": "Love is an emotion."}
+{"concept_id": "924", "label": "MONO", "reason": "Vegetables are plants used as food."}
+{"concept_id": "925", "label": "MONO", "reason": "Cassava is a plant."}
+{"concept_id": "926", "label": "MONO", "reason": "Rice is seed used as food."}
+{"concept_id": "928", "label": "KOTO", "reason": "Embracing is a social action."}
+{"concept_id": "930", "label": "MONO", "reason": "A village is defined as a group of houses and buildings."}
+{"concept_id": "931", "label": "MONO", "reason": "Millet is a cereal crop."}
+{"concept_id": "932", "label": "MONO", "reason": "Barley is a cereal plant."}
+{"concept_id": "933", "label": "MONO", "reason": "A wall is part of a building."}
+{"concept_id": "934", "label": "MONO", "reason": "A buffalo is an animal."}
+{"concept_id": "936", "label": "MONO", "reason": "A stallion is an animal."}
+{"concept_id": "937", "label": "MONO", "reason": "A bird is an animal."}
+{"concept_id": "938", "label": "MONO", "reason": "A mare is an animal."}
+{"concept_id": "941", "label": "MONO", "reason": "Mead is a drink, a food."}
+{"concept_id": "942", "label": "MONO", "reason": "Honey is a food substance."}
+{"concept_id": "943", "label": "BODY_NATURE", "reason": "A waterfall is a natural feature."}
+{"concept_id": "945", "label": "MONO", "reason": "A spear is a weapon, an artefact."}
+{"concept_id": "946", "label": "BODY_NATURE", "reason": "Blood is a body tissue."}
+{"concept_id": "948", "label": "BODY_NATURE", "reason": "Water is a natural substance."}
+{"concept_id": "950", "label": "MONO", "reason": "A seagull is an animal."}
+{"concept_id": "951", "label": "MONO", "reason": "Weapons are instruments, artefacts."}
+{"concept_id": "952", "label": "BODY_NATURE", "reason": "Weather is a natural phenomenon."}
+{"concept_id": "953", "label": "KOTO", "reason": "Rape is an act."}
+{"concept_id": "956", "label": "KOTO", "reason": "Fleeing is an action."}
+{"concept_id": "957", "label": "MONO", "reason": "A whale is an animal."}
+{"concept_id": "960", "label": "BODY_NATURE", "reason": "Wind is a natural phenomenon."}
+{"concept_id": "962", "label": "UNCLEAR", "reason": "A woman is a human being by sex and age, which fits none of thing, practice or natural object clearly."}
+{"concept_id": "963", "label": "MONO", "reason": "A book is a bound object, an artefact."}
+{"concept_id": "964", "label": "MONO", "reason": "Wool is a material used to produce clothing."}
+{"concept_id": "965", "label": "BODY_NATURE", "reason": "The world is the Earth, a natural object."}
+{"concept_id": "966", "label": "KOTO", "reason": "Braking is an action."}
+{"concept_id": "968", "label": "MONO", "reason": "An acorn is a fruit of a plant."}
+{"concept_id": "969", "label": "MONO", "reason": "A cigarette is a manufactured product."}
+{"concept_id": "970", "label": "MONO", "reason": "A coconut is a nut, a plant product."}
+{"concept_id": "974", "label": "MONO", "reason": "Tobacco is harvested plant leaf, a material."}
+{"concept_id": "977", "label": "MONO", "reason": "An arrow is a projectile, an artefact."}
+{"concept_id": "978", "label": "BODY_NATURE", "reason": "A wave is a natural phenomenon."}
+{"concept_id": "979", "label": "KOTO", "reason": "A farmer is defined by an occupation."}
+{"concept_id": "980", "label": "BODY_NATURE", "reason": "The heel is a body part."}
+{"concept_id": "981", "label": "BODY_NATURE", "reason": "The elbow is a body part."}
+{"concept_id": "983", "label": "KOTO", "reason": "Convicting is a legal act."}
+{"concept_id": "984", "label": "KOTO", "reason": "Work is an activity and institution."}
+{"concept_id": "987", "label": "KOTO", "reason": "Remaining is a state or action."}
+{"concept_id": "988", "label": "KOTO", "reason": "Acquitting is a legal act."}
+{"concept_id": "989", "label": "KOTO", "reason": "Clear is an abstract property."}
+{"concept_id": "994", "label": "MONO", "reason": "A bow is a weapon, an artefact."}
+{"concept_id": "996", "label": "KOTO", "reason": "Deaf is a property."}
+{"concept_id": "998", "label": "KOTO", "reason": "Putting is an action."}
+{"concept_id": "1000", "label": "KOTO", "reason": "Anxiety is an emotion."}
+{"concept_id": "1001", "label": "KOTO", "reason": "A blacksmith is defined by a craft occupation."}
+{"concept_id": "1002", "label": "MONO", "reason": "A statue is a made object."}
+{"concept_id": "1003", "label": "KOTO", "reason": "Permitting is a social action."}
+{"concept_id": "1005", "label": "BODY_NATURE", "reason": "Twins are defined as a case of multiple birth, a natural biological occurrence."}
+{"concept_id": "1006", "label": "MONO", "reason": "A brick is a building material."}
+{"concept_id": "1007", "label": "MONO", "reason": "A cow is an animal."}
+{"concept_id": "1008", "label": "MONO", "reason": "A bull is an animal."}
+{"concept_id": "1010", "label": "KOTO", "reason": "A boundary is an abstract dividing line."}
+{"concept_id": "1011", "label": "MONO", "reason": "A bridge is a built structure."}
+{"concept_id": "1012", "label": "MONO", "reason": "A latch is a door fastening, an artefact."}
+{"concept_id": "1013", "label": "MONO", "reason": "An eel is an animal."}
+{"concept_id": "1014", "label": "UNCLEAR", "reason": "A conjunction is a grammatical word the definitions do not decide."}
+{"concept_id": "1019", "label": "KOTO", "reason": "Right is an abstract spatial property."}
+{"concept_id": "1021", "label": "MONO", "reason": "A towel is a piece of fabric, an artefact."}
+{"concept_id": "1022", "label": "KOTO", "reason": "Booty is defined as profits from raiding, a social and economic category."}
+{"concept_id": "1025", "label": "KOTO", "reason": "Whistling is an action."}
+{"concept_id": "1026", "label": "BODY_NATURE", "reason": "Low tide is a natural phenomenon."}
+{"concept_id": "1028", "label": "BODY_NATURE", "reason": "Yawning is an involuntary bodily process."}
+{"concept_id": "1029", "label": "MONO", "reason": "A jewel is a precious stone valued as an object."}
+{"concept_id": "1032", "label": "KOTO", "reason": "A citizen is defined by a political status."}
+{"concept_id": "1033", "label": "KOTO", "reason": "Grinding is an action."}
+{"concept_id": "1034", "label": "KOTO", "reason": "A defendant is defined by a legal role."}
+{"concept_id": "1035", "label": "KOTO", "reason": "Good is an abstract property."}
+{"concept_id": "1038", "label": "KOTO", "reason": "A teacher is defined by a social role."}
+{"concept_id": "1039", "label": "KOTO", "reason": "Showing is an action."}
+{"concept_id": "1042", "label": "KOTO", "reason": "A carpenter is defined by a craft occupation."}
+{"concept_id": "1043", "label": "KOTO", "reason": "A braid is a hair style, a practice."}
+{"concept_id": "1044", "label": "MONO", "reason": "A pillow is a cushion, an artefact."}
+{"concept_id": "1045", "label": "KOTO", "reason": "A poet is defined by an occupation."}
+{"concept_id": "1046", "label": "KOTO", "reason": "Shutting is an action."}
+{"concept_id": "1047", "label": "KOTO", "reason": "Pursuing is an action."}
+{"concept_id": "1048", "label": "KOTO", "reason": "A geometric line is an abstraction."}
+{"concept_id": "1049", "label": "BODY_NATURE", "reason": "A molar tooth is a body part."}
+{"concept_id": "1051", "label": "MONO", "reason": "A can is a container, an artefact."}
+{"concept_id": "1052", "label": "KOTO", "reason": "Light in weight is a property."}
+{"concept_id": "1058", "label": "KOTO", "reason": "Stepdaughter is a kinship relation."}
+{"concept_id": "1059", "label": "KOTO", "reason": "Stepson is a kinship relation."}
+{"concept_id": "1060", "label": "KOTO", "reason": "Child-in-law is a kinship relation."}
+{"concept_id": "1061", "label": "MONO", "reason": "Armour is protective clothing, an artefact."}
+{"concept_id": "1062", "label": "KOTO", "reason": "Law is an institution."}
+{"concept_id": "1063", "label": "KOTO", "reason": "Nephew is a kinship relation."}
+{"concept_id": "1064", "label": "MONO", "reason": "A shield is an artefact."}
+{"concept_id": "1065", "label": "BODY_NATURE", "reason": "A spider web is made by an animal, a natural object."}
+{"concept_id": "1066", "label": "KOTO", "reason": "Crime is an act defined by law."}
+{"concept_id": "1067", "label": "KOTO", "reason": "A judgment is a legal decision."}
+{"concept_id": "1068", "label": "KOTO", "reason": "A court is an institution."}
+{"concept_id": "1069", "label": "MONO", "reason": "Glue is a substance used as a material."}
+{"concept_id": "1070", "label": "MONO", "reason": "A bus is a vehicle, an artefact."}
+{"concept_id": "1071", "label": "MONO", "reason": "A hook is a bent rod, an artefact."}
+{"concept_id": "1072", "label": "KOTO", "reason": "A prisoner is defined by a legal status."}
+{"concept_id": "1074", "label": "MONO", "reason": "A fishhook is a tool, an artefact."}
+{"concept_id": "1075", "label": "MONO", "reason": "A trap is a device, an artefact."}
+{"concept_id": "1077", "label": "MONO", "reason": "Wheat is a plant."}
+{"concept_id": "1079", "label": "KOTO", "reason": "Feeling is being in an emotional state."}
+{"concept_id": "1081", "label": "KOTO", "reason": "A bill is a sum owed, an economic abstraction."}
+{"concept_id": "1082", "label": "KOTO", "reason": "A merchant is defined by an occupation."}
+{"concept_id": "1084", "label": "KOTO", "reason": "Calling is a social action."}
+{"concept_id": "1085", "label": "KOTO", "reason": "Following is an action."}
+{"concept_id": "1087", "label": "BODY_NATURE", "reason": "Becoming pregnant is a natural bodily process."}
+{"concept_id": "1088", "label": "KOTO", "reason": "Sinking or causing to sink is an action or process."}
+{"concept_id": "1090", "label": "BODY_NATURE", "reason": "Being born is a natural biological event."}
+{"concept_id": "1091", "label": "KOTO", "reason": "Salty is a property."}
+{"concept_id": "1093", "label": "UNCLEAR", "reason": "The middle of anything is a generic notion the definition does not place."}
+{"concept_id": "1095", "label": "KOTO", "reason": "Setting free is an action."}
+{"concept_id": "1096", "label": "KOTO", "reason": "A song is a musical piece, a cultural practice."}
+{"concept_id": "1098", "label": "KOTO", "reason": "Weighing is an action."}
+{"concept_id": "1100", "label": "KOTO", "reason": "Cooking is a practice."}
+{"concept_id": "1102", "label": "KOTO", "reason": "Climbing is an action."}
+{"concept_id": "1103", "label": "KOTO", "reason": "A sacrifice is defined by an act of surrendering for an objective."}
+{"concept_id": "1104", "label": "KOTO", "reason": "A nurse is defined by a profession."}
+{"concept_id": "1105", "label": "MONO", "reason": "A camp is defined as tents and cabins, concrete shelters."}
+{"concept_id": "1107", "label": "KOTO", "reason": "Going out is an action."}
+{"concept_id": "1109", "label": "BODY_NATURE", "reason": "A wound is a bodily injury."}
+{"concept_id": "1110", "label": "MONO", "reason": "A shark is an animal."}
+{"concept_id": "1111", "label": "MONO", "reason": "A car is a vehicle, an artefact."}
+{"concept_id": "1113", "label": "KOTO", "reason": "Wrapping is an action."}
+{"concept_id": "1115", "label": "KOTO", "reason": "A speech is a form of communication, a practice."}
+{"concept_id": "1116", "label": "KOTO", "reason": "Damaging is an action."}
+{"concept_id": "1119", "label": "KOTO", "reason": "Dividing is an action."}
+{"concept_id": "1121", "label": "KOTO", "reason": "Secret is an abstract property."}
+{"concept_id": "1122", "label": "KOTO", "reason": "Wages are an economic institution."}
+{"concept_id": "1123", "label": "KOTO", "reason": "Pregnant is given as a property or state."}
+{"concept_id": "1124", "label": "MONO", "reason": "A pipe is a device, an artefact."}
+{"concept_id": "1125", "label": "KOTO", "reason": "Bald is a property."}
+{"concept_id": "1126", "label": "MONO", "reason": "Citrus fruit is a plant product and food."}
+{"concept_id": "1127", "label": "KOTO", "reason": "Sending is an action."}
+{"concept_id": "1130", "label": "UNCLEAR", "reason": "A pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "1131", "label": "UNCLEAR", "reason": "A pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "1132", "label": "MONO", "reason": "A beam is a structural member of a building."}
+{"concept_id": "1133", "label": "MONO", "reason": "A match is a manufactured stick, an artefact."}
+{"concept_id": "1134", "label": "KOTO", "reason": "Divorce is a legal institution."}
+{"concept_id": "1135", "label": "KOTO", "reason": "Kicking is an action."}
+{"concept_id": "1136", "label": "MONO", "reason": "A rabbit is an animal."}
+{"concept_id": "1137", "label": "BODY_NATURE", "reason": "A tendon is a body part."}
+{"concept_id": "1141", "label": "KOTO", "reason": "Pity is an emotion."}
+{"concept_id": "1143", "label": "MONO", "reason": "An oven is an artefact."}
+{"concept_id": "1144", "label": "KOTO", "reason": "A witness is defined by a role."}
+{"concept_id": "1145", "label": "BODY_NATURE", "reason": "A swamp is a natural landscape."}
+{"concept_id": "1148", "label": "BODY_NATURE", "reason": "A bruise is a bodily condition."}
+{"concept_id": "1149", "label": "KOTO", "reason": "An orphan is defined by a kinship status."}
+{"concept_id": "1150", "label": "BODY_NATURE", "reason": "Thunder is a natural phenomenon."}
+{"concept_id": "1151", "label": "MONO", "reason": "A veil is a head covering, an artefact."}
+{"concept_id": "1152", "label": "KOTO", "reason": "Begetting is an action establishing parenthood."}
+{"concept_id": "1153", "label": "MONO", "reason": "Cattle are animals."}
+{"concept_id": "1154", "label": "MONO", "reason": "An olive is a fruit, a food."}
+{"concept_id": "1155", "label": "BODY_NATURE", "reason": "A cave is a natural cavity."}
+{"concept_id": "1156", "label": "KOTO", "reason": "Opening is an action."}
+{"concept_id": "1157", "label": "UNCLEAR", "reason": "A conjunction is a grammatical word the definitions do not decide."}
+{"concept_id": "1159", "label": "BODY_NATURE", "reason": "Farting is a bodily function."}
+{"concept_id": "1160", "label": "KOTO", "reason": "A thief is defined by a social act."}
+{"concept_id": "1161", "label": "MONO", "reason": "Thread is a manufactured material."}
+{"concept_id": "1162", "label": "KOTO", "reason": "Intention is a mental attitude."}
+{"concept_id": "1169", "label": "MONO", "reason": "An ox is an animal."}
+{"concept_id": "1170", "label": "KOTO", "reason": "Trapping is an action."}
+{"concept_id": "1171", "label": "MONO", "reason": "A mirror is an artefact."}
+{"concept_id": "1172", "label": "KOTO", "reason": "Shooting is an action."}
+{"concept_id": "1173", "label": "BODY_NATURE", "reason": "The eyebrow is a body part."}
+{"concept_id": "1174", "label": "KOTO", "reason": "Yesterday is a unit of time."}
+{"concept_id": "1175", "label": "KOTO", "reason": "A ghost is a matter of belief."}
+{"concept_id": "1176", "label": "MONO", "reason": "A spade is a tool, an artefact."}
+{"concept_id": "1178", "label": "BODY_NATURE", "reason": "The nostril is a body part."}
+{"concept_id": "1179", "label": "KOTO", "reason": "The day after tomorrow is a unit of time."}
+{"concept_id": "1180", "label": "KOTO", "reason": "The day before yesterday is a unit of time."}
+{"concept_id": "1181", "label": "MONO", "reason": "A palm tree is a plant."}
+{"concept_id": "1183", "label": "BODY_NATURE", "reason": "The palm of the hand is a body part."}
+{"concept_id": "1185", "label": "MONO", "reason": "A vulture is an animal."}
+{"concept_id": "1186", "label": "KOTO", "reason": "Lasting is an abstract temporal process."}
+{"concept_id": "1187", "label": "MONO", "reason": "A goose is an animal."}
+{"concept_id": "1188", "label": "MONO", "reason": "Charcoal is a produced material."}
+{"concept_id": "1190", "label": "MONO", "reason": "A hare is an animal."}
+{"concept_id": "1192", "label": "KOTO", "reason": "Threatening is a social action."}
+{"concept_id": "1193", "label": "BODY_NATURE", "reason": "Steam is a natural state of water."}
+{"concept_id": "1194", "label": "MONO", "reason": "A beaver is an animal."}
+{"concept_id": "1198", "label": "KOTO", "reason": "Many is an abstract quantity."}
+{"concept_id": "1199", "label": "KOTO", "reason": "Wife is a kinship relation through marriage."}
+{"concept_id": "1200", "label": "KOTO", "reason": "Husband is a kinship relation through marriage."}
+{"concept_id": "1201", "label": "BODY_NATURE", "reason": "A feather is an animal body part."}
+{"concept_id": "1202", "label": "KOTO", "reason": "Big is a property."}
+{"concept_id": "1203", "label": "KOTO", "reason": "Long is a property."}
+{"concept_id": "1204", "label": "MONO", "reason": "Bark is part of a plant."}
+{"concept_id": "1205", "label": "BODY_NATURE", "reason": "The tongue is a body part."}
+{"concept_id": "1207", "label": "KOTO", "reason": "Young is a property."}
+{"concept_id": "1208", "label": "MONO", "reason": "A cat is an animal."}
+{"concept_id": "1209", "label": "UNCLEAR", "reason": "A pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "1210", "label": "KOTO", "reason": "Heavy is a property."}
+{"concept_id": "1211", "label": "UNCLEAR", "reason": "A pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "1212", "label": "UNCLEAR", "reason": "A pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "1213", "label": "UNCLEAR", "reason": "A pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "1214", "label": "UNCLEAR", "reason": "A demonstrative is a grammatical word the definitions do not decide."}
+{"concept_id": "1215", "label": "UNCLEAR", "reason": "A pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "1216", "label": "KOTO", "reason": "Mother is a kinship relation."}
+{"concept_id": "1217", "label": "KOTO", "reason": "Father is a kinship relation."}
+{"concept_id": "1218", "label": "MONO", "reason": "A rope is an artefact."}
+{"concept_id": "1219", "label": "MONO", "reason": "A worm is an animal."}
+{"concept_id": "1220", "label": "BODY_NATURE", "reason": "A tail is an animal body part."}
+{"concept_id": "1221", "label": "BODY_NATURE", "reason": "The nose is a body part."}
+{"concept_id": "1222", "label": "BODY_NATURE", "reason": "The penis is a body part."}
+{"concept_id": "1223", "label": "BODY_NATURE", "reason": "The heart is a body part."}
+{"concept_id": "1224", "label": "BODY_NATURE", "reason": "The liver is a body part."}
+{"concept_id": "1225", "label": "KOTO", "reason": "Day is defined as a period of time."}
+{"concept_id": "1226", "label": "KOTO", "reason": "A year is a unit of time."}
+{"concept_id": "1227", "label": "MONO", "reason": "A board is a sawn piece of wood, a material."}
+{"concept_id": "1228", "label": "BODY_NATURE", "reason": "Soil is a natural substance of the Earth's surface."}
+{"concept_id": "1229", "label": "KOTO", "reason": "Old is a property."}
+{"concept_id": "1230", "label": "KOTO", "reason": "Dirty is a property."}
+{"concept_id": "1231", "label": "KOTO", "reason": "New is a property."}
+{"concept_id": "1232", "label": "KOTO", "reason": "Warm is a property."}
+{"concept_id": "1233", "label": "KOTO", "reason": "Night is defined as a period of time."}
+{"concept_id": "1234", "label": "KOTO", "reason": "Smooth is a property."}
+{"concept_id": "1235", "label": "UNCLEAR", "reason": "An interrogative is a grammatical word the definitions do not decide."}
+{"concept_id": "1236", "label": "UNCLEAR", "reason": "An interrogative is a grammatical word the definitions do not decide."}
+{"concept_id": "1237", "label": "UNCLEAR", "reason": "An interrogative is a grammatical word the definitions do not decide."}
+{"concept_id": "1238", "label": "UNCLEAR", "reason": "An interrogative is a grammatical word the definitions do not decide."}
+{"concept_id": "1239", "label": "UNCLEAR", "reason": "An interrogative is a grammatical word the definitions do not decide."}
+{"concept_id": "1240", "label": "UNCLEAR", "reason": "Negation is a grammatical word the definitions do not decide."}
+{"concept_id": "1241", "label": "KOTO", "reason": "Some is an abstract quantity."}
+{"concept_id": "1242", "label": "KOTO", "reason": "Few is an abstract quantity."}
+{"concept_id": "1243", "label": "KOTO", "reason": "Wide is a property."}
+{"concept_id": "1244", "label": "KOTO", "reason": "Thick is a property."}
+{"concept_id": "1245", "label": "MONO", "reason": "Butter is a food."}
+{"concept_id": "1246", "label": "KOTO", "reason": "Small is a property."}
+{"concept_id": "1247", "label": "BODY_NATURE", "reason": "The ear is a body part."}
+{"concept_id": "1248", "label": "BODY_NATURE", "reason": "The eye is a body part."}
+{"concept_id": "1250", "label": "MONO", "reason": "A jaguar is an animal."}
+{"concept_id": "1251", "label": "BODY_NATURE", "reason": "The belly is a body part."}
+{"concept_id": "1252", "label": "MONO", "reason": "A house is a dwelling, a building."}
+{"concept_id": "1256", "label": "BODY_NATURE", "reason": "The head is a body part."}
+{"concept_id": "1257", "label": "BODY_NATURE", "reason": "A wing is an animal body part."}
+{"concept_id": "1258", "label": "BODY_NATURE", "reason": "The fingernail is a body part."}
+{"concept_id": "1259", "label": "KOTO", "reason": "A wedding is a ceremony."}
+{"concept_id": "1260", "label": "KOTO", "reason": "A day is a unit of time."}
+{"concept_id": "1261", "label": "KOTO", "reason": "Singing is a practice."}
+{"concept_id": "1262", "label": "KOTO", "reason": "Brother is a kinship relation."}
+{"concept_id": "1263", "label": "KOTO", "reason": "Sister is a kinship relation."}
+{"concept_id": "1264", "label": "KOTO", "reason": "Changing is an action or process."}
+{"concept_id": "1265", "label": "KOTO", "reason": "High is a property."}
+{"concept_id": "1267", "label": "KOTO", "reason": "Narrow is a property."}
+{"concept_id": "1268", "label": "UNCLEAR", "reason": "An affirmation particle is a grammatical word the definitions do not decide."}
+{"concept_id": "1269", "label": "UNCLEAR", "reason": "A negation particle is a grammatical word the definitions do not decide."}
+{"concept_id": "1270", "label": "UNCLEAR", "reason": "An interrogative is a grammatical word the definitions do not decide."}
+{"concept_id": "1272", "label": "KOTO", "reason": "Aunt is a kinship relation."}
+{"concept_id": "1273", "label": "MONO", "reason": "A candle is an artefact."}
+{"concept_id": "1274", "label": "MONO", "reason": "Salt is defined as a condiment, a food substance."}
+{"concept_id": "1275", "label": "KOTO", "reason": "Answering is a communicative action."}
+{"concept_id": "1276", "label": "KOTO", "reason": "Autumn is a season, a unit of time."}
+{"concept_id": "1277", "label": "BODY_NATURE", "reason": "The hand is a body part."}
+{"concept_id": "1278", "label": "BODY_NATURE", "reason": "Vomiting is a bodily function."}
+{"concept_id": "1280", "label": "KOTO", "reason": "Falling is a motion event."}
+{"concept_id": "1281", "label": "KOTO", "reason": "A prison is defined by its function of confinement, an institution."}
+{"concept_id": "1283", "label": "KOTO", "reason": "Today is a unit of time."}
+{"concept_id": "1284", "label": "KOTO", "reason": "A bank is a financial institution."}
+{"concept_id": "1286", "label": "KOTO", "reason": "Hot is a property."}
+{"concept_id": "1287", "label": "KOTO", "reason": "Cold is a property."}
+{"concept_id": "1289", "label": "UNCLEAR", "reason": "A baby is a human being by age, which fits none of thing, practice or natural object clearly."}
+{"concept_id": "1290", "label": "MONO", "reason": "An elephant is an animal."}
+{"concept_id": "1291", "label": "BODY_NATURE", "reason": "The back is a body part."}
+{"concept_id": "1292", "label": "KOTO", "reason": "Bad is an abstract property."}
+{"concept_id": "1293", "label": "KOTO", "reason": "A mistake is an act or event."}
+{"concept_id": "1294", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1296", "label": "MONO", "reason": "A walking stick is an artefact."}
+{"concept_id": "1297", "label": "BODY_NATURE", "reason": "The leg is a body part."}
+{"concept_id": "1298", "label": "MONO", "reason": "A newspaper is a printed publication, an artefact."}
+{"concept_id": "1299", "label": "MONO", "reason": "Coffee is a beverage, a food."}
+{"concept_id": "1300", "label": "KOTO", "reason": "A country is a political entity."}
+{"concept_id": "1301", "label": "BODY_NATURE", "reason": "The foot is a body part."}
+{"concept_id": "1302", "label": "MONO", "reason": "A fork is a utensil, an artefact."}
+{"concept_id": "1303", "label": "BODY_NATURE", "reason": "The finger is a body part."}
+{"concept_id": "1304", "label": "UNCLEAR", "reason": "A child is a human being by age, which fits none of thing, practice or natural object clearly."}
+{"concept_id": "1305", "label": "MONO", "reason": "A chimney is part of a building."}
+{"concept_id": "1306", "label": "KOTO", "reason": "A queen is defined by a political office."}
+{"concept_id": "1307", "label": "KOTO", "reason": "Language is a system of communication, a social institution."}
+{"concept_id": "1308", "label": "KOTO", "reason": "Doubt is a mental attitude."}
+{"concept_id": "1309", "label": "KOTO", "reason": "Asking is a communicative action."}
+{"concept_id": "1310", "label": "KOTO", "reason": "Clever is an abstract property."}
+{"concept_id": "1312", "label": "MONO", "reason": "A fox is an animal."}
+{"concept_id": "1313", "label": "BODY_NATURE", "reason": "The moon is a natural object."}
+{"concept_id": "1314", "label": "KOTO", "reason": "Quiet is a property."}
+{"concept_id": "1315", "label": "MONO", "reason": "A radio is a device, an artefact."}
+{"concept_id": "1316", "label": "MONO", "reason": "A tent is a portable lodging, an artefact."}
+{"concept_id": "1318", "label": "MONO", "reason": "A chicken is an animal."}
+{"concept_id": "1321", "label": "MONO", "reason": "A bottle is a container, an artefact."}
+{"concept_id": "1322", "label": "KOTO", "reason": "Breakfast is a customary meal occasion tied to a time of day."}
+{"concept_id": "1323", "label": "MONO", "reason": "A clock is an instrument, an artefact."}
+{"concept_id": "1324", "label": "KOTO", "reason": "Slipping is a motion event."}
+{"concept_id": "1325", "label": "KOTO", "reason": "A friend is defined by a social relation."}
+{"concept_id": "1326", "label": "UNCLEAR", "reason": "A directional adverb is a grammatical relation the definitions do not decide."}
+{"concept_id": "1327", "label": "KOTO", "reason": "Uncle is a kinship relation."}
+{"concept_id": "1329", "label": "KOTO", "reason": "Tomorrow is a unit of time."}
+{"concept_id": "1330", "label": "KOTO", "reason": "Defending is an action."}
+{"concept_id": "1331", "label": "MONO", "reason": "A sheep is an animal."}
+{"concept_id": "1332", "label": "KOTO", "reason": "A neighbour is defined by a social relation."}
+{"concept_id": "1333", "label": "BODY_NATURE", "reason": "The neck is a body part."}
+{"concept_id": "1335", "label": "KOTO", "reason": "White is a property."}
+{"concept_id": "1336", "label": "KOTO", "reason": "Eating is an action."}
+{"concept_id": "1337", "label": "MONO", "reason": "A pig is an animal."}
+{"concept_id": "1338", "label": "KOTO", "reason": "Peace is a social state."}
+{"concept_id": "1339", "label": "KOTO", "reason": "Morning is a period of time."}
+{"concept_id": "1340", "label": "UNCLEAR", "reason": "A preposition is a grammatical word the definitions do not decide."}
+{"concept_id": "1342", "label": "KOTO", "reason": "Summer is a season, a unit of time."}
+{"concept_id": "1343", "label": "BODY_NATURE", "reason": "The sun is a natural object."}
+{"concept_id": "1344", "label": "MONO", "reason": "A ram is an animal."}
+{"concept_id": "1345", "label": "MONO", "reason": "A ewe is an animal."}
+{"concept_id": "1346", "label": "BODY_NATURE", "reason": "The throat is a body part."}
+{"concept_id": "1347", "label": "BODY_NATURE", "reason": "The nape is a body part."}
+{"concept_id": "1348", "label": "MONO", "reason": "A boar is an animal."}
+{"concept_id": "1349", "label": "MONO", "reason": "A church is defined as a building."}
+{"concept_id": "1350", "label": "MONO", "reason": "A monkey is an animal."}
+{"concept_id": "1351", "label": "MONO", "reason": "A sow is an animal."}
+{"concept_id": "1352", "label": "MONO", "reason": "A knife is a utensil, an artefact."}
+{"concept_id": "1353", "label": "KOTO", "reason": "An hour is a unit of time."}
+{"concept_id": "1354", "label": "KOTO", "reason": "Next is an abstract ordering in a sequence."}
+{"concept_id": "1355", "label": "KOTO", "reason": "Laughing is an expressive action."}
+{"concept_id": "1356", "label": "KOTO", "reason": "Number is an abstract entity."}
+{"concept_id": "1357", "label": "KOTO", "reason": "Daughter is a kinship relation."}
+{"concept_id": "1358", "label": "KOTO", "reason": "An enemy is defined by a social relation."}
+{"concept_id": "1359", "label": "KOTO", "reason": "Separating is an action."}
+{"concept_id": "1360", "label": "MONO", "reason": "A duck is an animal."}
+{"concept_id": "1361", "label": "MONO", "reason": "A tool is a device, an artefact."}
+{"concept_id": "1362", "label": "MONO", "reason": "A street is a paved, constructed thing."}
+{"concept_id": "1363", "label": "BODY_NATURE", "reason": "The voice is a sound produced by the body."}
+{"concept_id": "1364", "label": "KOTO", "reason": "Healthy is a property."}
+{"concept_id": "1366", "label": "UNCLEAR", "reason": "A boy is a human being by age and sex, which fits none of thing, practice or natural object clearly."}
+{"concept_id": "1367", "label": "KOTO", "reason": "A cross is defined as a geometrical figure, an abstract shape."}
+{"concept_id": "1368", "label": "MONO", "reason": "Bread is a food."}
+{"concept_id": "1369", "label": "MONO", "reason": "Gold is a metal of value, a material."}
+{"concept_id": "1370", "label": "KOTO", "reason": "A month is a unit of time."}
+{"concept_id": "1371", "label": "BODY_NATURE", "reason": "The knee is a body part."}
+{"concept_id": "1372", "label": "MONO", "reason": "Medicine is a concrete substance."}
+{"concept_id": "1373", "label": "MONO", "reason": "Tea is a drink, a food."}
+{"concept_id": "1374", "label": "MONO", "reason": "A ring is jewelry, an artefact."}
+{"concept_id": "1375", "label": "MONO", "reason": "A window is part of a building."}
+{"concept_id": "1376", "label": "KOTO", "reason": "Now is an abstract temporal notion."}
+{"concept_id": "1378", "label": "MONO", "reason": "A spoon is an implement, an artefact."}
+{"concept_id": "1379", "label": "MONO", "reason": "A telephone is a device, an artefact."}
+{"concept_id": "1380", "label": "BODY_NATURE", "reason": "A tooth is a body part."}
+{"concept_id": "1381", "label": "MONO", "reason": "A shoe is footwear, an artefact."}
+{"concept_id": "1382", "label": "MONO", "reason": "A needle is an implement, an artefact."}
+{"concept_id": "1383", "label": "KOTO", "reason": "Grandfather is a kinship relation."}
+{"concept_id": "1384", "label": "KOTO", "reason": "Second is an ordinal, an abstract quantity."}
+{"concept_id": "1385", "label": "MONO", "reason": "Pepper is a spice, a food."}
+{"concept_id": "1386", "label": "MONO", "reason": "A lion is an animal."}
+{"concept_id": "1387", "label": "KOTO", "reason": "Arriving is an action."}
+{"concept_id": "1388", "label": "BODY_NATURE", "reason": "Shade is a natural phenomenon of blocked light."}
+{"concept_id": "1389", "label": "BODY_NATURE", "reason": "The toe is a body part."}
+{"concept_id": "1390", "label": "KOTO", "reason": "Wrong is an abstract property."}
+{"concept_id": "1391", "label": "KOTO", "reason": "A town is defined as an area with amenities and its own local government, a social entity."}
+{"concept_id": "1393", "label": "BODY_NATURE", "reason": "A horn is an animal body part."}
+{"concept_id": "1394", "label": "BODY_NATURE", "reason": "A bone is a body part."}
+{"concept_id": "1395", "label": "KOTO", "reason": "Round is a property."}
+{"concept_id": "1396", "label": "KOTO", "reason": "Sharp is a property."}
+{"concept_id": "1398", "label": "KOTO", "reason": "Dry is a property."}
+{"concept_id": "1399", "label": "MONO", "reason": "Clay is described as a moldable material that is fired, a material for making things."}
+{"concept_id": "1401", "label": "KOTO", "reason": "Drinking is an action."}
+{"concept_id": "1402", "label": "BODY_NATURE", "reason": "The breast is a body part."}
+{"concept_id": "1403", "label": "KOTO", "reason": "Biting is an action."}
+{"concept_id": "1404", "label": "KOTO", "reason": "Straight is a property."}
+{"concept_id": "1405", "label": "KOTO", "reason": "A name is a linguistic and social convention."}
+{"concept_id": "1406", "label": "KOTO", "reason": "Far is a property."}
+{"concept_id": "1407", "label": "BODY_NATURE", "reason": "Breathing is a bodily function."}
+{"concept_id": "1408", "label": "KOTO", "reason": "Hearing is a perceptual act."}
+{"concept_id": "1409", "label": "KOTO", "reason": "Seeing is a perceptual act."}
+{"concept_id": "1410", "label": "KOTO", "reason": "Knowing is a mental state."}
+{"concept_id": "1413", "label": "KOTO", "reason": "Playing is an activity."}
+{"concept_id": "1414", "label": "KOTO", "reason": "Squeezing is an action."}
+{"concept_id": "1415", "label": "KOTO", "reason": "Thinking is a mental action."}
+{"concept_id": "1416", "label": "KOTO", "reason": "Sitting is an action or posture."}
+{"concept_id": "1417", "label": "KOTO", "reason": "Killing is an action."}
+{"concept_id": "1418", "label": "KOTO", "reason": "Digging is an action."}
+{"concept_id": "1420", "label": "KOTO", "reason": "Counting is an action."}
+{"concept_id": "1421", "label": "KOTO", "reason": "Sucking is an action."}
+{"concept_id": "1422", "label": "BODY_NATURE", "reason": "Being alive is a natural biological state."}
+{"concept_id": "1423", "label": "KOTO", "reason": "Fighting is an action."}
+{"concept_id": "1424", "label": "KOTO", "reason": "Yellow is a property."}
+{"concept_id": "1425", "label": "KOTO", "reason": "Green is a property."}
+{"concept_id": "1426", "label": "KOTO", "reason": "Expensive is an economic property."}
+{"concept_id": "1427", "label": "KOTO", "reason": "Beautiful is an abstract property."}
+{"concept_id": "1428", "label": "BODY_NATURE", "reason": "Being consumed by fire is a natural process."}
+{"concept_id": "1429", "label": "KOTO", "reason": "Full is a property."}
+{"concept_id": "1430", "label": "BODY_NATURE", "reason": "A star is a natural object."}
+{"concept_id": "1431", "label": "BODY_NATURE", "reason": "Freezing is a natural physical process."}
+{"concept_id": "1432", "label": "KOTO", "reason": "Cutting is an action."}
+{"concept_id": "1435", "label": "KOTO", "reason": "Hunting is a practice."}
+{"concept_id": "1436", "label": "KOTO", "reason": "Scratching is an action."}
+{"concept_id": "1437", "label": "KOTO", "reason": "Splitting is an action."}
+{"concept_id": "1439", "label": "KOTO", "reason": "Swimming is an action."}
+{"concept_id": "1440", "label": "KOTO", "reason": "Spitting is defined as a forceful, deliberate action."}
+{"concept_id": "1441", "label": "KOTO", "reason": "Flying is a motion action."}
+{"concept_id": "1442", "label": "KOTO", "reason": "Standing is an action or posture."}
+{"concept_id": "1443", "label": "KOTO", "reason": "Walking is an action."}
+{"concept_id": "1444", "label": "KOTO", "reason": "Turning around is an action."}
+{"concept_id": "1446", "label": "KOTO", "reason": "Coming is an action."}
+{"concept_id": "1447", "label": "KOTO", "reason": "Giving is a social action."}
+{"concept_id": "1448", "label": "KOTO", "reason": "Holding is an action."}
+{"concept_id": "1449", "label": "KOTO", "reason": "Rubbing is an action."}
+{"concept_id": "1450", "label": "MONO", "reason": "A room is part of a building."}
+{"concept_id": "1451", "label": "KOTO", "reason": "Smiling is an expressive action."}
+{"concept_id": "1452", "label": "KOTO", "reason": "Pushing is an action."}
+{"concept_id": "1453", "label": "KOTO", "reason": "Washing is an action."}
+{"concept_id": "1454", "label": "KOTO", "reason": "Wiping is an action."}
+{"concept_id": "1455", "label": "KOTO", "reason": "Pulling is an action."}
+{"concept_id": "1456", "label": "KOTO", "reason": "Throwing is an action."}
+{"concept_id": "1457", "label": "KOTO", "reason": "Sewing is a craft practice."}
+{"concept_id": "1458", "label": "KOTO", "reason": "Saying is a speech action."}
+{"concept_id": "1459", "label": "UNCLEAR", "reason": "A conjunction is a grammatical word the definitions do not decide."}
+{"concept_id": "1460", "label": "UNCLEAR", "reason": "A preposition is a grammatical word the definitions do not decide."}
+{"concept_id": "1461", "label": "UNCLEAR", "reason": "A preposition is a grammatical word the definitions do not decide."}
+{"concept_id": "1462", "label": "MONO", "reason": "A pot is a vessel, an artefact."}
+{"concept_id": "1463", "label": "KOTO", "reason": "Drunk is given as a property or state."}
+{"concept_id": "1464", "label": "MONO", "reason": "A ladder is an artefact."}
+{"concept_id": "1467", "label": "KOTO", "reason": "A circle is an abstract geometric shape."}
+{"concept_id": "1468", "label": "KOTO", "reason": "Looking for something is an action."}
+{"concept_id": "1469", "label": "KOTO", "reason": "A week is a unit of time."}
+{"concept_id": "1470", "label": "KOTO", "reason": "Folding is an action."}
+{"concept_id": "1471", "label": "KOTO", "reason": "Winter is a season, a unit of time."}
+{"concept_id": "1472", "label": "MONO", "reason": "A key is an artefact."}
+{"concept_id": "1474", "label": "BODY_NATURE", "reason": "The sea is a natural body of water."}
+{"concept_id": "1475", "label": "MONO", "reason": "A comb is an implement, an artefact."}
+{"concept_id": "1476", "label": "MONO", "reason": "A chair is furniture, an artefact."}
+{"concept_id": "1477", "label": "KOTO", "reason": "Keeping is a relation of possession."}
+{"concept_id": "1478", "label": "UNCLEAR", "reason": "A preposition is a grammatical word the definitions do not decide."}
+{"concept_id": "1479", "label": "MONO", "reason": "A dolphin is an animal."}
+{"concept_id": "1480", "label": "BODY_NATURE", "reason": "The body is the physical structure of a human or animal."}
+{"concept_id": "1481", "label": "MONO", "reason": "A hammer is a tool, an artefact."}
+{"concept_id": "1482", "label": "BODY_NATURE", "reason": "The shoulder is a body part."}
+{"concept_id": "1483", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1484", "label": "MONO", "reason": "Oil is fat obtained from animals or plants, a food material."}
+{"concept_id": "1485", "label": "UNCLEAR", "reason": "A spatial preposition is a grammatical relation the definitions do not decide."}
+{"concept_id": "1486", "label": "KOTO", "reason": "Planting is an agricultural practice."}
+{"concept_id": "1487", "label": "KOTO", "reason": "Pouring is an action."}
+{"concept_id": "1488", "label": "MONO", "reason": "A faucet is a device, an artefact."}
+{"concept_id": "1489", "label": "BODY_NATURE", "reason": "A cloud is a natural phenomenon."}
+{"concept_id": "1493", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1494", "label": "BODY_NATURE", "reason": "Dying is a natural biological event."}
+{"concept_id": "1495", "label": "KOTO", "reason": "Happiness is an emotion."}
+{"concept_id": "1496", "label": "KOTO", "reason": "Grandmother is a kinship relation."}
+{"concept_id": "1497", "label": "MONO", "reason": "A postcard is a piece of cardboard, an artefact."}
+{"concept_id": "1498", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1500", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1501", "label": "KOTO", "reason": "Boring a hole is an action."}
+{"concept_id": "1502", "label": "MONO", "reason": "A goat is an animal."}
+{"concept_id": "1504", "label": "MONO", "reason": "A fly is an animal."}
+{"concept_id": "1506", "label": "KOTO", "reason": "Measuring is an action."}
+{"concept_id": "1507", "label": "MONO", "reason": "Fruit is a plant product used as food."}
+{"concept_id": "1508", "label": "KOTO", "reason": "A king is defined by a political office."}
+{"concept_id": "1509", "label": "MONO", "reason": "A mosquito is an animal."}
+{"concept_id": "1510", "label": "BODY_NATURE", "reason": "The chin is a body part."}
+{"concept_id": "1511", "label": "MONO", "reason": "A rooster is an animal."}
+{"concept_id": "1513", "label": "KOTO", "reason": "Believing is a mental attitude."}
+{"concept_id": "1514", "label": "MONO", "reason": "A hen is an animal."}
+{"concept_id": "1515", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1517", "label": "MONO", "reason": "A wasp is an animal."}
+{"concept_id": "1518", "label": "KOTO", "reason": "Stupid is an abstract property."}
+{"concept_id": "1519", "label": "KOTO", "reason": "Running is an action."}
+{"concept_id": "1521", "label": "KOTO", "reason": "Seeming is an abstract state of appearance."}
+{"concept_id": "1523", "label": "KOTO", "reason": "Forgetting is a mental event."}
+{"concept_id": "1524", "label": "MONO", "reason": "Wine is a beverage, a food."}
+{"concept_id": "1526", "label": "KOTO", "reason": "A meal is defined as the act of eating at a specific time."}
+{"concept_id": "1527", "label": "MONO", "reason": "A tick is an animal."}
+{"concept_id": "1528", "label": "KOTO", "reason": "Forgiving is a social action."}
+{"concept_id": "1529", "label": "KOTO", "reason": "Last is an abstract ordering in a sequence."}
+{"concept_id": "1530", "label": "MONO", "reason": "A bowl is a container, an artefact."}
+{"concept_id": "1533", "label": "BODY_NATURE", "reason": "Hunger is a bodily state."}
+{"concept_id": "1534", "label": "BODY_NATURE", "reason": "Fever is a bodily condition."}
+{"concept_id": "1535", "label": "MONO", "reason": "A sword is a weapon, an artefact."}
+{"concept_id": "1536", "label": "KOTO", "reason": "Understanding is a mental state."}
+{"concept_id": "1537", "label": "KOTO", "reason": "Springtime is a season, a unit of time."}
+{"concept_id": "1538", "label": "MONO", "reason": "A scorpion is an animal."}
+{"concept_id": "1539", "label": "MONO", "reason": "A basket is a container, an artefact."}
+{"concept_id": "1540", "label": "BODY_NATURE", "reason": "An eyelash is a body part."}
+{"concept_id": "1541", "label": "KOTO", "reason": "Cultivating is an agricultural practice."}
+{"concept_id": "1543", "label": "MONO", "reason": "A snail is an animal."}
+{"concept_id": "1544", "label": "KOTO", "reason": "Sometimes is an abstract frequency in time."}
+{"concept_id": "1545", "label": "KOTO", "reason": "A host is defined by a social role."}
+{"concept_id": "1546", "label": "KOTO", "reason": "Twice is an abstract quantity."}
+{"concept_id": "1547", "label": "MONO", "reason": "Soup is a food."}
+{"concept_id": "1548", "label": "KOTO", "reason": "Ugly is an abstract property."}
+{"concept_id": "1550", "label": "KOTO", "reason": "Preventing is an action."}
+{"concept_id": "1554", "label": "UNCLEAR", "reason": "A man is a human being by sex and age, which fits none of thing, practice or natural object clearly."}
+{"concept_id": "1555", "label": "MONO", "reason": "A chameleon is an animal."}
+{"concept_id": "1556", "label": "MONO", "reason": "Yolk is part of an egg, an animal product and food."}
+{"concept_id": "1557", "label": "KOTO", "reason": "A beginning is an abstract temporal notion."}
+{"concept_id": "1558", "label": "KOTO", "reason": "Similar is an abstract property."}
+{"concept_id": "1559", "label": "KOTO", "reason": "Money as an amount in a currency is an economic institution."}
+{"concept_id": "1560", "label": "BODY_NATURE", "reason": "The face is a body part."}
+{"concept_id": "1561", "label": "KOTO", "reason": "An army is an institution."}
+{"concept_id": "1562", "label": "KOTO", "reason": "Mind is an abstract ability."}
+{"concept_id": "1564", "label": "KOTO", "reason": "Lazy is an attitude."}
+{"concept_id": "1565", "label": "BODY_NATURE", "reason": "Heaven is defined here as the visible sky, a natural object."}
+{"concept_id": "1566", "label": "MONO", "reason": "A gun is a weapon, an artefact."}
+{"concept_id": "1567", "label": "MONO", "reason": "A door is part of a building."}
+{"concept_id": "1569", "label": "MONO", "reason": "Cheese is a food."}
+{"concept_id": "1571", "label": "KOTO", "reason": "Selling is an economic action."}
+{"concept_id": "1572", "label": "KOTO", "reason": "Surprise is an emotion."}
+{"concept_id": "1574", "label": "KOTO", "reason": "Floating is a process or state of an object."}
+{"concept_id": "1575", "label": "MONO", "reason": "A cockroach is an animal."}
+{"concept_id": "1576", "label": "KOTO", "reason": "Piling up is an action."}
+{"concept_id": "1577", "label": "UNCLEAR", "reason": "A conjunction is a grammatical word the definitions do not decide."}
+{"concept_id": "1579", "label": "UNCLEAR", "reason": "The verb of existence is a grammatical notion the definitions do not decide."}
+{"concept_id": "1580", "label": "UNCLEAR", "reason": "A restrictive particle is a grammatical word the definitions do not decide."}
+{"concept_id": "1583", "label": "BODY_NATURE", "reason": "The brain is a body part."}
+{"concept_id": "1584", "label": "BODY_NATURE", "reason": "A blister is a bodily condition."}
+{"concept_id": "1585", "label": "BODY_NATURE", "reason": "Sleep is a physiological state."}
+{"concept_id": "1586", "label": "KOTO", "reason": "Smelling is a perceptual act."}
+{"concept_id": "1587", "label": "KOTO", "reason": "Giving off a smell is a property of something."}
+{"concept_id": "1591", "label": "UNCLEAR", "reason": "A directional adverb is a grammatical relation the definitions do not decide."}
+{"concept_id": "1592", "label": "BODY_NATURE", "reason": "The chest is a body part."}
+{"concept_id": "1593", "label": "KOTO", "reason": "Deep is a property."}
+{"concept_id": "1594", "label": "MONO", "reason": "Flour is a food material."}
+{"concept_id": "1595", "label": "KOTO", "reason": "South is a compass direction, an abstract convention."}
+{"concept_id": "1596", "label": "MONO", "reason": "A lock is a fastening device, an artefact."}
+{"concept_id": "1597", "label": "MONO", "reason": "An airplane is a vehicle, an artefact."}
+{"concept_id": "1598", "label": "KOTO", "reason": "North is a compass direction, an abstract convention."}
+{"concept_id": "1599", "label": "KOTO", "reason": "A word is a unit of language."}
+{"concept_id": "1600", "label": "MONO", "reason": "A skirt is clothing, an artefact."}
+{"concept_id": "1601", "label": "KOTO", "reason": "Weak is a property."}
+{"concept_id": "1602", "label": "BODY_NATURE", "reason": "Waking up is a physiological change of state."}
+{"concept_id": "1603", "label": "KOTO", "reason": "A mosque is defined by its function as a place of worship, an institution."}
+{"concept_id": "1604", "label": "BODY_NATURE", "reason": "The temples are a body part."}
+{"concept_id": "1605", "label": "BODY_NATURE", "reason": "The skull is a body part."}
+{"concept_id": "1606", "label": "UNCLEAR", "reason": "A spatial adverb is a grammatical relation the definitions do not decide."}
+{"concept_id": "1607", "label": "KOTO", "reason": "Hate is an emotion."}
+{"concept_id": "1608", "label": "KOTO", "reason": "Listening is a perceptual action."}
+{"concept_id": "1609", "label": "KOTO", "reason": "An idea is a mental notion."}
+{"concept_id": "1610", "label": "KOTO", "reason": "A prostitute is defined by an occupation."}
+{"concept_id": "1611", "label": "KOTO", "reason": "Inviting is a social action."}
+{"concept_id": "1612", "label": "MONO", "reason": "A letter is a written item sent by post, an artefact."}
+{"concept_id": "1613", "label": "KOTO", "reason": "Color is an attribute of things."}
+{"concept_id": "1616", "label": "MONO", "reason": "Cloth is a woven material."}
+{"concept_id": "1617", "label": "KOTO", "reason": "Grandchild is a kinship relation."}
+{"concept_id": "1618", "label": "KOTO", "reason": "Grandson is a kinship relation."}
+{"concept_id": "1619", "label": "KOTO", "reason": "Granddaughter is a kinship relation."}
+{"concept_id": "1620", "label": "KOTO", "reason": "Son is a kinship relation."}
+{"concept_id": "1621", "label": "BODY_NATURE", "reason": "Sneezing is a bodily reflex."}
+{"concept_id": "1622", "label": "MONO", "reason": "A shirt is clothing, an artefact."}
+{"concept_id": "1623", "label": "KOTO", "reason": "Speaking is a communicative action."}
+{"concept_id": "1624", "label": "KOTO", "reason": "Empty is a property."}
+{"concept_id": "1625", "label": "KOTO", "reason": "Dead is given as a property."}
+{"concept_id": "1626", "label": "KOTO", "reason": "Explaining is a communicative action."}
+{"concept_id": "1627", "label": "MONO", "reason": "A chain is an artefact."}
+{"concept_id": "1628", "label": "MONO", "reason": "A squirrel is an animal."}
+{"concept_id": "1629", "label": "KOTO", "reason": "Evening is a part of the day, a unit of time."}
+{"concept_id": "1631", "label": "KOTO", "reason": "Fast is a property."}
+{"concept_id": "1632", "label": "MONO", "reason": "A floor is part of a building."}
+{"concept_id": "1633", "label": "KOTO", "reason": "Flat is a property."}
+{"concept_id": "1634", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1635", "label": "KOTO", "reason": "Obeying is a social action."}
+{"concept_id": "1639", "label": "MONO", "reason": "Beer is a beverage, a food."}
+{"concept_id": "1640", "label": "KOTO", "reason": "Sibling is a kinship relation."}
+{"concept_id": "1641", "label": "MONO", "reason": "Silk is a textile, a material."}
+{"concept_id": "1642", "label": "KOTO", "reason": "Niece is a kinship relation."}
+{"concept_id": "1643", "label": "KOTO", "reason": "Cousin is a kinship relation."}
+{"concept_id": "1644", "label": "KOTO", "reason": "Relatives are a kinship relation."}
+{"concept_id": "1645", "label": "KOTO", "reason": "Short is a property."}
+{"concept_id": "1646", "label": "UNCLEAR", "reason": "A girl is a human being by age and sex, which fits none of thing, practice or natural object clearly."}
+{"concept_id": "1647", "label": "MONO", "reason": "A foal is an animal."}
+{"concept_id": "1648", "label": "MONO", "reason": "An anvil is a tool, an artefact."}
+{"concept_id": "1651", "label": "BODY_NATURE", "reason": "A tear is a bodily secretion."}
+{"concept_id": "1653", "label": "KOTO", "reason": "Blind is given as a property."}
+{"concept_id": "1654", "label": "BODY_NATURE", "reason": "Lightning is a natural phenomenon."}
+{"concept_id": "1655", "label": "KOTO", "reason": "Blinking is defined as making a wink, an action."}
+{"concept_id": "1656", "label": "KOTO", "reason": "Never is an abstract frequency in time."}
+{"concept_id": "1657", "label": "KOTO", "reason": "True is an abstract property."}
+{"concept_id": "1662", "label": "BODY_NATURE", "reason": "A cape is a natural landform."}
+{"concept_id": "1663", "label": "MONO", "reason": "A bed is furniture, an artefact."}
+{"concept_id": "1664", "label": "MONO", "reason": "A raft is an artefact."}
+{"concept_id": "1666", "label": "KOTO", "reason": "Mute is a property."}
+{"concept_id": "1667", "label": "UNCLEAR", "reason": "A hole in any solid is a generic notion the definition does not place."}
+{"concept_id": "1668", "label": "KOTO", "reason": "Grief is an emotion."}
+{"concept_id": "1669", "label": "KOTO", "reason": "Ancestors are a kinship relation."}
+{"concept_id": "1671", "label": "MONO", "reason": "A tower is a built structure."}
+{"concept_id": "1672", "label": "KOTO", "reason": "Writing is a cultural practice."}
+{"concept_id": "1673", "label": "BODY_NATURE", "reason": "The arm is a body part."}
+{"concept_id": "1674", "label": "KOTO", "reason": "Poor is a social and economic property."}
+{"concept_id": "1675", "label": "KOTO", "reason": "Promising is a social action."}
+{"concept_id": "1676", "label": "KOTO", "reason": "Always is an abstract frequency in time."}
+{"concept_id": "1677", "label": "MONO", "reason": "A workshop is defined as a room or building."}
+{"concept_id": "1678", "label": "MONO", "reason": "A hut is a shelter, a building."}
+{"concept_id": "1680", "label": "MONO", "reason": "A helmet is a head covering, an artefact."}
+{"concept_id": "1681", "label": "BODY_NATURE", "reason": "The waist is a body part."}
+{"concept_id": "1682", "label": "KOTO", "reason": "Guilty is a moral or legal property."}
+{"concept_id": "1685", "label": "UNCLEAR", "reason": "A preposition of time or space is a grammatical word the definitions do not decide."}
+{"concept_id": "1686", "label": "UNCLEAR", "reason": "A spatial preposition is a grammatical relation the definitions do not decide."}
+{"concept_id": "1687", "label": "KOTO", "reason": "Praise is a social act."}
+{"concept_id": "1689", "label": "KOTO", "reason": "Smoking is a practice."}
+{"concept_id": "1690", "label": "MONO", "reason": "A fence is a built delimitation."}
+{"concept_id": "1692", "label": "KOTO", "reason": "A day of the week is a unit of time."}
+{"concept_id": "1693", "label": "KOTO", "reason": "A day of the week is a unit of time."}
+{"concept_id": "1694", "label": "KOTO", "reason": "A day of the week is a unit of time."}
+{"concept_id": "1695", "label": "KOTO", "reason": "A day of the week is a unit of time."}
+{"concept_id": "1696", "label": "KOTO", "reason": "Surrendering is a social action."}
+{"concept_id": "1697", "label": "KOTO", "reason": "A day of the week is a unit of time."}
+{"concept_id": "1699", "label": "KOTO", "reason": "A day of the week is a unit of time."}
+{"concept_id": "1700", "label": "KOTO", "reason": "A day of the week is a unit of time."}
+{"concept_id": "1702", "label": "KOTO", "reason": "Holy is a property grounded in belief."}
+{"concept_id": "1703", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1704", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1705", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1706", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1707", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1709", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1710", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1711", "label": "KOTO", "reason": "Telling is a communicative action."}
+{"concept_id": "1712", "label": "KOTO", "reason": "An oath is a social act and institution."}
+{"concept_id": "1719", "label": "KOTO", "reason": "Burying is an action."}
+{"concept_id": "1725", "label": "KOTO", "reason": "Correct is an abstract property."}
+{"concept_id": "1726", "label": "KOTO", "reason": "Wet is a property."}
+{"concept_id": "1728", "label": "KOTO", "reason": "Rotten is a property."}
+{"concept_id": "1730", "label": "BODY_NATURE", "reason": "The cheek is a body part."}
+{"concept_id": "1731", "label": "MONO", "reason": "Mortar is a building material."}
+{"concept_id": "1732", "label": "BODY_NATURE", "reason": "The sky is a natural object."}
+{"concept_id": "1733", "label": "BODY_NATURE", "reason": "A rainbow is a natural phenomenon."}
+{"concept_id": "1735", "label": "KOTO", "reason": "Tearing is an action."}
+{"concept_id": "1740", "label": "MONO", "reason": "A pine is a plant."}
+{"concept_id": "1741", "label": "UNCLEAR", "reason": "A spatial preposition is a grammatical relation the definitions do not decide."}
+{"concept_id": "1743", "label": "KOTO", "reason": "Joining is an action."}
+{"concept_id": "1744", "label": "BODY_NATURE", "reason": "The spleen is a body part."}
+{"concept_id": "1745", "label": "BODY_NATURE", "reason": "The hip is a body part."}
+{"concept_id": "1747", "label": "KOTO", "reason": "A custom is a practice."}
+{"concept_id": "1749", "label": "KOTO", "reason": "Taking is an action."}
+{"concept_id": "1750", "label": "KOTO", "reason": "Choosing is an action."}
+{"concept_id": "1752", "label": "KOTO", "reason": "Leaving is an action."}
+{"concept_id": "1753", "label": "UNCLEAR", "reason": "The highest point of anything is a generic notion the definition does not place."}
+{"concept_id": "1754", "label": "MONO", "reason": "A bracelet is jewellery, an artefact."}
+{"concept_id": "1756", "label": "KOTO", "reason": "A widow is defined by a marital status."}
+{"concept_id": "1757", "label": "KOTO", "reason": "Tired is given as a property or state."}
+{"concept_id": "1758", "label": "KOTO", "reason": "Older sister is a kinship relation."}
+{"concept_id": "1759", "label": "KOTO", "reason": "Older brother is a kinship relation."}
+{"concept_id": "1760", "label": "KOTO", "reason": "Younger brother is a kinship relation."}
+{"concept_id": "1761", "label": "KOTO", "reason": "Younger sister is a kinship relation."}
+{"concept_id": "1763", "label": "MONO", "reason": "A club is a weapon, an artefact."}
+{"concept_id": "1764", "label": "KOTO", "reason": "Obscure is an abstract property."}
+{"concept_id": "1766", "label": "KOTO", "reason": "Finishing is an action."}
+{"concept_id": "1767", "label": "KOTO", "reason": "Scraping is an action."}
+{"concept_id": "1768", "label": "BODY_NATURE", "reason": "Foam is a natural physical phenomenon of bubbles."}
+{"concept_id": "1769", "label": "MONO", "reason": "An axle is part of a wheel, an artefact."}
+{"concept_id": "1770", "label": "BODY_NATURE", "reason": "A carcass is the dead body of an animal."}
+{"concept_id": "1772", "label": "MONO", "reason": "An elk is an animal."}
+{"concept_id": "1773", "label": "MONO", "reason": "A grave is a made physical site, commonly marked with a headstone."}
+{"concept_id": "1774", "label": "KOTO", "reason": "Stingy is an attitude."}
+{"concept_id": "1775", "label": "MONO", "reason": "A table is furniture, an artefact."}
+{"concept_id": "1776", "label": "KOTO", "reason": "Shame is an emotion."}
+{"concept_id": "1778", "label": "KOTO", "reason": "Approaching is an action."}
+{"concept_id": "1779", "label": "KOTO", "reason": "Daring is an attitude or action."}
+{"concept_id": "1781", "label": "BODY_NATURE", "reason": "The thumb is a body part."}
+{"concept_id": "1782", "label": "KOTO", "reason": "A guest is defined by a social role."}
+{"concept_id": "1783", "label": "BODY_NATURE", "reason": "Pain is a bodily sensation."}
+{"concept_id": "1784", "label": "KOTO", "reason": "Wanting is a mental attitude."}
+{"concept_id": "1787", "label": "MONO", "reason": "A loom is a machine, an artefact."}
+{"concept_id": "1788", "label": "MONO", "reason": "A television is a device, an artefact."}
+{"concept_id": "1789", "label": "KOTO", "reason": "Age is an amount of time, an abstract property."}
+{"concept_id": "1790", "label": "MONO", "reason": "A license plate is a metal sheet, an artefact."}
+{"concept_id": "1791", "label": "MONO", "reason": "A butterfly is an animal."}
+{"concept_id": "1792", "label": "KOTO", "reason": "Perjury is an act defined by law."}
+{"concept_id": "1793", "label": "MONO", "reason": "A bat is an animal."}
+{"concept_id": "1794", "label": "MONO", "reason": "A furrow is a man-made cut in a field."}
+{"concept_id": "1801", "label": "KOTO", "reason": "Offspring is a kinship relation."}
+{"concept_id": "1802", "label": "MONO", "reason": "A screw is a fastener, an artefact."}
+{"concept_id": "1803", "label": "MONO", "reason": "Wood is a material."}
+{"concept_id": "1804", "label": "MONO", "reason": "A bomb is a device, an artefact."}
+{"concept_id": "1805", "label": "KOTO", "reason": "An injection is defined as a method, a medical practice."}
+{"concept_id": "1806", "label": "KOTO", "reason": "Beginning is an action."}
+{"concept_id": "1807", "label": "KOTO", "reason": "Afternoon is a part of the day, a unit of time."}
+{"concept_id": "1808", "label": "BODY_NATURE", "reason": "Pus is a bodily substance."}
+{"concept_id": "1810", "label": "KOTO", "reason": "Danger is an abstract situation."}
+{"concept_id": "1811", "label": "BODY_NATURE", "reason": "Sound is a natural phenomenon."}
+{"concept_id": "1812", "label": "KOTO", "reason": "Trying is an action."}
+{"concept_id": "1814", "label": "KOTO", "reason": "Accusing is a social action."}
+{"concept_id": "1816", "label": "UNCLEAR", "reason": "A spatial preposition is a grammatical relation the definitions do not decide."}
+{"concept_id": "1817", "label": "KOTO", "reason": "West is a compass direction, an abstract convention."}
+{"concept_id": "1818", "label": "KOTO", "reason": "Adjudicating is a legal practice."}
+{"concept_id": "1819", "label": "KOTO", "reason": "Looking is a perceptual action."}
+{"concept_id": "1820", "label": "MONO", "reason": "A bear is an animal."}
+{"concept_id": "1821", "label": "MONO", "reason": "A brush is an implement, an artefact."}
+{"concept_id": "1823", "label": "KOTO", "reason": "Borrowing is a social and economic action."}
+{"concept_id": "1825", "label": "MONO", "reason": "Copper is a metal used as a material."}
+{"concept_id": "1828", "label": "KOTO", "reason": "Requesting is a social action."}
+{"concept_id": "1829", "label": "KOTO", "reason": "Jumping is an action."}
+{"concept_id": "1831", "label": "KOTO", "reason": "Meeting is a social action."}
+{"concept_id": "1832", "label": "KOTO", "reason": "Sibling-in-law is a kinship relation."}
+{"concept_id": "1833", "label": "KOTO", "reason": "Dinner is a customary meal occasion tied to a time of day."}
+{"concept_id": "1834", "label": "UNCLEAR", "reason": "A pronoun is a grammatical word the definitions do not decide."}
+{"concept_id": "1836", "label": "BODY_NATURE", "reason": "The vagina is a body part."}
+{"concept_id": "1837", "label": "BODY_NATURE", "reason": "The vulva is a body part."}
+{"concept_id": "1838", "label": "BODY_NATURE", "reason": "The navel is a body part."}
+{"concept_id": "1839", "label": "KOTO", "reason": "Crying is an expressive action tied to emotion."}
+{"concept_id": "1840", "label": "KOTO", "reason": "Building is an action."}
+{"concept_id": "1841", "label": "KOTO", "reason": "Suspecting is a mental attitude."}
+{"concept_id": "1843", "label": "KOTO", "reason": "A number is an abstract quantity."}
+{"concept_id": "1844", "label": "MONO", "reason": "A boat is a craft, an artefact."}
+{"concept_id": "1845", "label": "UNCLEAR", "reason": "Any spherical object is too generic for the definition to decide."}
+{"concept_id": "1846", "label": "KOTO", "reason": "Ruling is exercising authority, a social relation."}
+{"concept_id": "1847", "label": "KOTO", "reason": "Sick is given as a property or state."}
+{"concept_id": "1848", "label": "KOTO", "reason": "A quarrel is a social event."}
+{"concept_id": "1849", "label": "KOTO", "reason": "Rowing is an action."}
+{"concept_id": "1850", "label": "MONO", "reason": "Cotton is a fibre used as a material."}
+{"concept_id": "1851", "label": "MONO", "reason": "A pocket is part of clothing, an artefact."}
+{"concept_id": "1852", "label": "KOTO", "reason": "Often is an abstract frequency in time."}
+{"concept_id": "1853", "label": "MONO", "reason": "A dove is an animal."}
+{"concept_id": "1855", "label": "MONO", "reason": "A birch is a plant."}
+{"concept_id": "1856", "label": "KOTO", "reason": "Soft is a property."}
+{"concept_id": "1857", "label": "MONO", "reason": "A crocodile is an animal."}
+{"concept_id": "1858", "label": "KOTO", "reason": "A fisherman is defined by a profession."}
+{"concept_id": "1859", "label": "KOTO", "reason": "Third is an ordinal, an abstract quantity."}
+{"concept_id": "1860", "label": "UNCLEAR", "reason": "The gloss names an ornament while the definition describes a natural growth inside a mollusk."}
+{"concept_id": "1862", "label": "MONO", "reason": "A donkey is an animal."}
+{"concept_id": "1866", "label": "KOTO", "reason": "Stuttering is a manner of speaking, an action."}
+{"concept_id": "1867", "label": "MONO", "reason": "A coin is a metal piece, an artefact."}
+{"concept_id": "1869", "label": "KOTO", "reason": "Buying is an economic action."}
+{"concept_id": "1870", "label": "MONO", "reason": "An anchor is an artefact."}
+{"concept_id": "1871", "label": "MONO", "reason": "A camel is an animal."}
+{"concept_id": "1874", "label": "MONO", "reason": "A sausage is a food."}
+{"concept_id": "1875", "label": "KOTO", "reason": "Regret is an emotion."}
+{"concept_id": "1876", "label": "MONO", "reason": "A reindeer is an animal."}
+{"concept_id": "1877", "label": "KOTO", "reason": "East is a compass direction, an abstract convention."}
+{"concept_id": "1879", "label": "KOTO", "reason": "Dancing is a practice."}
+{"concept_id": "1881", "label": "KOTO", "reason": "Enough is an abstract quantity."}
+{"concept_id": "1882", "label": "UNCLEAR", "reason": "A temporal preposition is a grammatical word the definitions do not decide."}
+{"concept_id": "1883", "label": "UNCLEAR", "reason": "A spatial preposition is a grammatical relation the definitions do not decide."}
+{"concept_id": "1884", "label": "KOTO", "reason": "Hard is a property."}
+{"concept_id": "1886", "label": "BODY_NATURE", "reason": "The armpit is a body part."}
+{"concept_id": "1887", "label": "KOTO", "reason": "Cheap is an economic property."}
+{"concept_id": "1888", "label": "KOTO", "reason": "A pair is an abstract quantity."}
+{"concept_id": "1889", "label": "KOTO", "reason": "Arson is a crime, an act."}
+{"concept_id": "1890", "label": "KOTO", "reason": "Believing is a mental attitude."}
+{"concept_id": "1892", "label": "KOTO", "reason": "Touching is an action."}
+{"concept_id": "1893", "label": "MONO", "reason": "A quail is an animal."}
+{"concept_id": "1895", "label": "MONO", "reason": "Clothes are artefacts."}
+{"concept_id": "1897", "label": "KOTO", "reason": "Helping is a social action."}
+{"concept_id": "1898", "label": "MONO", "reason": "Spectacles are an artefact."}
+{"concept_id": "1899", "label": "KOTO", "reason": "Mad is given as a property or state."}
+{"concept_id": "1901", "label": "MONO", "reason": "A shovel is a tool, an artefact."}
+{"concept_id": "1902", "label": "KOTO", "reason": "Betraying is a social action."}
+{"concept_id": "1903", "label": "BODY_NATURE", "reason": "A swelling is a bodily condition."}
+{"concept_id": "1904", "label": "BODY_NATURE", "reason": "Drowning is perishing by suffocation, a natural bodily event."}
+{"concept_id": "1905", "label": "MONO", "reason": "An eagle is an animal."}
+{"concept_id": "1906", "label": "KOTO", "reason": "Sour is a property."}
+{"concept_id": "1909", "label": "KOTO", "reason": "Shaking something is an action."}
+{"concept_id": "1910", "label": "MONO", "reason": "A stingray is an animal."}
+{"concept_id": "1911", "label": "KOTO", "reason": "Drawing water is an action."}
+{"concept_id": "1913", "label": "KOTO", "reason": "Pressing is an action."}
+{"concept_id": "1914", "label": "KOTO", "reason": "Debt is a social obligation."}
+{"concept_id": "1915", "label": "MONO", "reason": "A fir is a plant."}
+{"concept_id": "1916", "label": "BODY_NATURE", "reason": "A gill is an animal body part."}
+{"concept_id": "1917", "label": "KOTO", "reason": "Tying is an action."}
+{"concept_id": "1920", "label": "KOTO", "reason": "Dreaming is a mental experience."}
+{"concept_id": "1921", "label": "KOTO", "reason": "Ploughing is an agricultural practice."}
+{"concept_id": "1922", "label": "KOTO", "reason": "Landing is an action."}
+{"concept_id": "1923", "label": "KOTO", "reason": "Rough is a property."}
+{"concept_id": "1926", "label": "MONO", "reason": "Ointment is a prepared substance."}
+{"concept_id": "1927", "label": "MONO", "reason": "Bamboo is a plant."}
+{"concept_id": "1928", "label": "KOTO", "reason": "Ceasing is an abstract process."}
+{"concept_id": "1929", "label": "KOTO", "reason": "Studying is an institutional practice."}
+{"concept_id": "1931", "label": "MONO", "reason": "Beeswax is an animal product used as a material."}
+{"concept_id": "1932", "label": "KOTO", "reason": "Guessing is a mental action."}
+{"concept_id": "1934", "label": "KOTO", "reason": "A beggar is defined by a social role."}
+{"concept_id": "1936", "label": "MONO", "reason": "A deer is an animal."}
+{"concept_id": "1937", "label": "UNCLEAR", "reason": "A spatial deictic is a grammatical word the definitions do not decide."}
+{"concept_id": "1938", "label": "MONO", "reason": "A fortress is a built fortification."}
+{"concept_id": "1939", "label": "KOTO", "reason": "Swearing is a formal social act."}
+{"concept_id": "1940", "label": "KOTO", "reason": "A guard is defined by a role."}
+{"concept_id": "1941", "label": "KOTO", "reason": "A soldier is defined by a role."}
+{"concept_id": "1942", "label": "KOTO", "reason": "Near is a property."}
+{"concept_id": "1945", "label": "MONO", "reason": "An idol is a statue or statuette, an artefact."}
+{"concept_id": "1946", "label": "KOTO", "reason": "An initiation ceremony is a ritual."}
+{"concept_id": "1948", "label": "MONO", "reason": "A saw is a tool, an artefact."}
+{"concept_id": "1950", "label": "MONO", "reason": "A beech is a plant."}
+{"concept_id": "1957", "label": "BODY_NATURE", "reason": "Goiter is a bodily condition."}
+{"concept_id": "1958", "label": "KOTO", "reason": "Unripe is a property."}
+{"concept_id": "1959", "label": "KOTO", "reason": "Raw is a property."}
+{"concept_id": "1961", "label": "MONO", "reason": "A necklace is jewelry, an artefact."}
+{"concept_id": "1963", "label": "KOTO", "reason": "Immediately is an abstract temporal notion."}
+{"concept_id": "1964", "label": "KOTO", "reason": "Alone is an abstract property."}
+{"concept_id": "1966", "label": "UNCLEAR", "reason": "A group of any things fastened or growing together is too generic for the definition to decide."}
+{"concept_id": "1967", "label": "MONO", "reason": "A calendar is defined as a table, an artefact."}
+{"concept_id": "1970", "label": "MONO", "reason": "A canoe is a boat, an artefact."}
+{"concept_id": "1971", "label": "MONO", "reason": "A fan is a device, an artefact."}
+{"concept_id": "1972", "label": "MONO", "reason": "A kid is an animal."}
+{"concept_id": "1973", "label": "KOTO", "reason": "A demon is a matter of belief."}
+{"concept_id": "1974", "label": "MONO", "reason": "A centipede is an animal."}
+{"concept_id": "1977", "label": "BODY_NATURE", "reason": "Dew is a natural phenomenon."}
+{"concept_id": "1979", "label": "MONO", "reason": "A chisel is a tool, an artefact."}
+{"concept_id": "1981", "label": "KOTO", "reason": "A widower is defined by a marital status."}
+{"concept_id": "1982", "label": "BODY_NATURE", "reason": "A whirlpool is a natural phenomenon."}
+{"concept_id": "1983", "label": "BODY_NATURE", "reason": "Snoring is an involuntary bodily process."}
+{"concept_id": "1985", "label": "KOTO", "reason": "Paternal uncle is a kinship relation."}
+{"concept_id": "1986", "label": "BODY_NATURE", "reason": "Disease is a natural bodily process."}
+{"concept_id": "1989", "label": "MONO", "reason": "A calf is an animal."}
+{"concept_id": "1990", "label": "KOTO", "reason": "Becoming is an abstract process."}
+{"concept_id": "1991", "label": "BODY_NATURE", "reason": "The intestines are a body part."}
+{"concept_id": "1992", "label": "UNCLEAR", "reason": "A comparative marker is a grammatical word the definitions do not decide."}
+{"concept_id": "1994", "label": "BODY_NATURE", "reason": "The collarbone is a body part."}
+{"concept_id": "1997", "label": "KOTO", "reason": "Preserving is an action."}
+{"concept_id": "1998", "label": "KOTO", "reason": "Commanding is a social action."}
+{"concept_id": "2001", "label": "KOTO", "reason": "Painting is an artistic practice."}
+{"concept_id": "2002", "label": "MONO", "reason": "A ditch is an artificially dug structure."}
+{"concept_id": "2003", "label": "BODY_NATURE", "reason": "Flowing of a fluid is a natural phenomenon."}
+{"concept_id": "2004", "label": "KOTO", "reason": "Bending is an action."}
+{"concept_id": "2007", "label": "BODY_NATURE", "reason": "A bolt of lightning is a natural phenomenon."}
+{"concept_id": "2008", "label": "KOTO", "reason": "Rescuing is an action."}
+{"concept_id": "2009", "label": "MONO", "reason": "A dog is an animal."}
+{"concept_id": "2012", "label": "MONO", "reason": "A collar is part of a garment, an artefact."}
+{"concept_id": "2013", "label": "UNCLEAR", "reason": "Anything serving as an enticement is too generic for the definition to decide."}
+{"concept_id": "2014", "label": "KOTO", "reason": "Going down is an action."}
+{"concept_id": "2017", "label": "KOTO", "reason": "Mixing is an action."}
+{"concept_id": "2018", "label": "KOTO", "reason": "Greedy is an attitude."}
+{"concept_id": "2019", "label": "MONO", "reason": "A hammock is an artefact."}
+{"concept_id": "2020", "label": "KOTO", "reason": "A plaintiff is defined by a legal role."}
+{"concept_id": "2022", "label": "KOTO", "reason": "Admitting is a speech action."}
+{"concept_id": "2023", "label": "KOTO", "reason": "A crowd is a social grouping of people."}
+{"concept_id": "2024", "label": "KOTO", "reason": "A plot is a secret agreement, a social act."}
+{"concept_id": "2118", "label": "BODY_NATURE", "reason": "A mountain or hill is a natural landform."}
+{"concept_id": "2125", "label": "BODY_NATURE", "reason": "Stone or rock is defined as a naturally occurring solid."}
+{"concept_id": "2130", "label": "MONO", "reason": "Headgear is clothing, an artefact."}
+{"concept_id": "2131", "label": "MONO", "reason": "A torch or lamp is a device, an artefact."}
+{"concept_id": "2132", "label": "MONO", "reason": "A sickle or scythe is a tool, an artefact."}
+{"concept_id": "2133", "label": "KOTO", "reason": "Striking is an action."}
+{"concept_id": "2135", "label": "KOTO", "reason": "Trading is an economic practice."}
+{"concept_id": "2136", "label": "MONO", "reason": "A brass instrument is a musical instrument, an artefact."}
+{"concept_id": "2137", "label": "KOTO", "reason": "A magician is defined by a practice."}
+{"concept_id": "2139", "label": "MONO", "reason": "A mouse or rat is an animal."}
+{"concept_id": "2144", "label": "UNCLEAR", "reason": "The definition covers both a natural and a human-made water source."}
+{"concept_id": "2146", "label": "KOTO", "reason": "Roasting or frying is a cooking practice."}
+{"concept_id": "2249", "label": "KOTO", "reason": "Thin is a property."}
+{"concept_id": "2252", "label": "MONO", "reason": "A path is a made way for walking, like a road."}
+{"concept_id": "2253", "label": "BODY_NATURE", "reason": "Dripping of liquid is a natural physical process."}
+{"concept_id": "2254", "label": "KOTO", "reason": "Father-in-law is a kinship relation."}
+{"concept_id": "2255", "label": "KOTO", "reason": "Father-in-law is a kinship relation."}
+{"concept_id": "2256", "label": "KOTO", "reason": "Mother-in-law is a kinship relation."}
+{"concept_id": "2257", "label": "KOTO", "reason": "Mother-in-law is a kinship relation."}
+{"concept_id": "2259", "label": "BODY_NATURE", "reason": "Flesh is a body substance."}
+{"concept_id": "2260", "label": "KOTO", "reason": "Female is given as a property."}
+{"concept_id": "2261", "label": "KOTO", "reason": "Male is given as a property."}
+{"concept_id": "2262", "label": "KOTO", "reason": "Female is given as a property."}
+{"concept_id": "2263", "label": "KOTO", "reason": "Male is given as a property."}
+{"concept_id": "2264", "label": "KOTO", "reason": "Daughter-in-law is a kinship relation."}
+{"concept_id": "2265", "label": "KOTO", "reason": "Daughter-in-law is a kinship relation."}
+{"concept_id": "2266", "label": "KOTO", "reason": "Son-in-law is a kinship relation."}
+{"concept_id": "2267", "label": "KOTO", "reason": "Son-in-law is a kinship relation."}
+{"concept_id": "2475", "label": "MONO", "reason": "A male goat is an animal."}
+{"concept_id": "2648", "label": "BODY_NATURE", "reason": "Head hair is part of the body."}
+{"concept_id": "2686", "label": "MONO", "reason": "Prawns or shrimp are animals."}
+{"concept_id": "2691", "label": "KOTO", "reason": "Paternal aunt is a kinship relation."}
+{"concept_id": "2692", "label": "KOTO", "reason": "Maternal uncle is a kinship relation."}
+{"concept_id": "2693", "label": "KOTO", "reason": "Maternal aunt is a kinship relation."}
+{"concept_id": "2866", "label": "KOTO", "reason": "Dropping something is an action."}
+{"concept_id": "3072", "label": "KOTO", "reason": "Misplacing is an action."}
+{"concept_id": "3137", "label": "MONO", "reason": "An oar is a tool, an artefact."}
+{"concept_id": "3189", "label": "KOTO", "reason": "Stabbing to death is an action."}
+{"concept_id": "3190", "label": "KOTO", "reason": "Broken is a property."}
+{"concept_id": "3199", "label": "KOTO", "reason": "Twisting around is an action."}
+{"concept_id": "3206", "label": "KOTO", "reason": "An elf or fairy is a mythical being, a matter of belief."}
+{"concept_id": "3210", "label": "MONO", "reason": "A table knife is a utensil, an artefact."}
+{"concept_id": "3212", "label": "KOTO", "reason": "Hoping is a mental attitude."}
+{"concept_id": "3217", "label": "MONO", "reason": "Tin or tinplate is a metal material."}
+{"concept_id": "3223", "label": "MONO", "reason": "A branch or twig is part of a plant."}
+{"concept_id": "3231", "label": "KOTO", "reason": "A deity is a matter of belief."}
+{"concept_id": "3294", "label": "KOTO", "reason": "Braiding or basket weaving is a craft practice."}
+{"concept_id": "3311", "label": "BODY_NATURE", "reason": "A river or stream is a natural body of water."}
+{"concept_id": "3448", "label": "KOTO", "reason": "Sieving is an action."}
+{"concept_id": "3450", "label": "UNCLEAR", "reason": "An interrogative is a grammatical word the definitions do not decide."}
+{"concept_id": "3456", "label": "KOTO", "reason": "Crawling is an action."}
+{"concept_id": "3457", "label": "MONO", "reason": "A headband is a strip of cloth, an artefact."}
+{"concept_id": "3474", "label": "BODY_NATURE", "reason": "Thirst is a bodily state."}
+{"concept_id": "3541", "label": "UNCLEAR", "reason": "The definition covers both the gathered crop and the season of harvesting."}
